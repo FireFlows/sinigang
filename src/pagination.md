@@ -7,6 +7,13 @@ permalink: /tags/{{ tag }}/
 ---
 {% extends "base.html" %}
 {% block content %}
+<style>
+main {
+li {
+    line-height:1.75rem;
+}
+}
+</style>
 <h1>Tagged "{{ tag }}"</h1>
 <ul>
 {% set taglist = collections[ tag ] %}
