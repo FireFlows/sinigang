@@ -4,6 +4,7 @@ layout: "post.html"
 date: 2026-11-22
 tags:
     - translation
+    - post
 ---
 <style>
 img {

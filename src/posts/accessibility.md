@@ -3,7 +3,8 @@ title: "Accessibility"
 layout: "post.html"
 date: 2026-11-22
 tags: 
-    - pinned
+    - website
+    - post
 ---
 I like to browse personal websites on Neocities. But sometimes, when I click on a website, I'm shown a warning like:
 

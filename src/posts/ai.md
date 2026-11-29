@@ -3,7 +3,8 @@ title: "Artifical Intelligence"
 layout: "post.html"
 date: 2026-11-17
 tags: 
-    - pinned
+    - website
+    - post
 ---
 ## My eternal promise
 All writing and code is done solely by me. All art is either done solely by me or drawn by other humans (who will be credited). 
