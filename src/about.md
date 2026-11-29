@@ -31,7 +31,7 @@ I like these but a bit less
 * Consoles: LCD 256GB Steam Deck and Nintendo Switch Lite
 * Drawing program: Procreate, rarely Clip Studio Paint (iPad), Krita or MSPaint (laptop)
 * Drawing tablet: Wacom Bamboo CTH-670 with OpenTabletDriver
-* Earbuds: Beats Flex (Black)
+* Earbuds: Airpods Pro 3
 * Laptop: Lenovo IdeaPad Slim 3
 * Microphone: RODE NT-USB Mini
 * Phone: iPhone 11
