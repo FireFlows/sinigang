@@ -13,13 +13,13 @@ I swear on occasion and there may be occasional suggestive themes.
 
 ## Now
 
-I've been obsessively playing The Mesage from Deep Space. It's so good. I think my favorite character is Bautista, I feel a real kinship towards him. I have to take actual notes on paper and bring out my calc (slang for calculator if you didn't know) for it LOL.
+Does the navigation menu look good on mobile? This is the main thing that's concerning me about my website.
 
-I never thought I would be excited to do math before, but I guess I kind of am now.
+I haven't been doing much, besides lazing about and playing games and such. LOL. My room's quite messy and I should get to cleaning it eventually.
 
-I can't stop messing around with the colors on my site; if you see it change a lot I apologize.
+The new stats menu is interesting.
 
-November 23, 2026
+Novemeber 29, 2026 
 
 <span class="d-js-required">
 
