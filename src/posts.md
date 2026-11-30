@@ -10,7 +10,7 @@ li {
 }
 </style>
 
-I like to write. A lot. Here's a very small fraction of the things I have written. Listed in reverse chronological order. 
+I like to write. A lot. Here's a very small fraction of the things I have written. Listed in reverse chronological order (from last updated date). 
 
 <ul>
 {%- for post in collections.post | reverse -%}

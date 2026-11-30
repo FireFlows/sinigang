@@ -200,10 +200,12 @@ One of my favorite parts of the MV isn't a part of the MV at all: it's how avoga
 <p>After this, you wake up! (Calogado was nice enough to give you an injection.) Was it&hellip; all a dream!? If you watch the video on Niconico Douga, many comments that ask "<a href="https://jisho.org/word/%E5%A4%A2%E3%82%AA%E3%83%81">&#22818;&#12458;&#12481;</a>&#65311;&#65281;" (<i>yumeochi</i>) will start to appear. As the Wiktionary article says, this is the term for a "was it all a dream?" ending.</p>
 <p>But then! Calogado appears right above you. It's an open-ended ending!</p>
 <p>Like, for example, how someone believes they have recovered from their addiction but then are dragged right back into it. Perhaps? Perchance? Or am I overthinking this one?</p>
-<p><b>Final Thoughts</b></p>
+
+### Final thoughts
 <p>I wish Calogado was MY NURSE!!! Gah! Calogado, wait for me, the hospital is not too far! If you see me in a hospital room locked up with Calogado, don't help me, I'm exactly where I want to be!!! </p>
 <p>We all can't get what we want in this life, though, and I'm unfortunately in the universe where Calogado is not real. Maybe next time.</p>
-<h2><b>An aside: why's DebitBit so popular!?</b></h2>
+
+## An aside: Why's DebitBit so popular!?
 <p>Okay. I want to talk about this. I need to talk about it so bad.&nbsp;</p>
 <p>Something that surprised me about DebitBit was its immediate popularity. The first preview has 76k likes on Twitter. <a href="https://x.com/avogado6/status/2088971666831577124?s=20">The second</a> has 46k; <a href="https://x.com/avogado6/status/2089695725508776122?s=20">the third</a> 40k; <a href="https://x.com/avogado6/status/2089695725508776122?s=20">the fourth</a> 24k; and <a href="https://x.com/avogado6/status/2090414209599410574?s=20">the "DebitBit WIP 1" 40 second audio</a> has 72k. It's mental. </p>
 <p>Even avogado6 is surprised at its popularity, particularly on TikTok, a platform they <a href="https://x.com/avogado6_vocalo/status/2093257069243797703?s=20">had to make an account on recently to prevent DebitBit reuploads</a>.</p>
