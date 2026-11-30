@@ -44,14 +44,15 @@ And… this is a little play on words using "debit" and "bit" (=small amount of 
 
 [Officially, the English title is DebitBit](https://avogado6.lnk.to/DebitBit), so that's how it's written here.
 
-<p>The title will make more sense to you once you finish this post (hopefully).</p>
+The title will make more sense to you once you finish this post (hopefully).
 
 ## Song and MV: in general
 <p>I love it. It reminds me of<a href="https://youtu.be/uXZkGWbyvcM"> Loveit? by biz and ZERA featuring LOLUET</a>.</p>
 
 The composition is strange and exactly the kind of music that I love to listen to, so when I heard it for the first time I was absolutely enamored with it. The MV is perfectly complementary in weirdness.
 
-<p>There's a lack of color, like in Ongentoro, with black, white (more of an off-white blue-greenish color), and red being the only colors used. It fits the song. After all, <span class="npf_color_pheobe">red </span>is the color of blood!</p>
+There's a lack of color, like in Ongentoro, with black, white (more of an off-white blue-greenish color), and red being the only colors used. It fits the song. After all, <span class="npf_color_pheobe">red </span>is the color of blood!
+
 <p>One word that I'd use to describe both the song and music video is <i>grotesque</i>.<a href="https://vocadb.net/S/1021885"> On VocaDB</a>, one of the tags for DebitBit is "<a href="https://vocadb.net/T/4753/ero-guro">eroguro</a>." I get this tag. It is a little erotic.</p>
 <p>And that's the reason why everyone has been freaking out about Calogado (Yamai) online. They're super sexy and<a href="https://en.wiktionary.org/wiki/%E5%8A%A9%E3%81%91%E5%B9%B3#Japanese"> </a><a href="https://en.wiktionary.org/wiki/%E5%8A%A9%E3%81%91%E5%B9%B3#Japanese"><i>dosukebe</i></a>*. A <i>dosukebe </i>nurse, if you will. </p>
 See, I've been saying Yamai was my favorite Calogado design for a while, but it took everyone else a couple months to catch up to me. That's no problem for me — I'm an early innovator.
@@ -142,8 +143,7 @@ One of my favorite parts of the MV isn't a part of the MV at all: it's how avoga
 <p>The dictionary will tell you &#21069;&#20511; is <i>zenshaku, </i>and normally that's true, but it's pronounced like <i>maegari </i>here. In other words, it's pronounced as if it was written &#21069;&#20511;&#12426;.</p>
 <p>Obviously, you can't get an advance on your health. Calogado's teasing you for not taking good care of your body.</p>
 <p><a href="https://www.youtube.com/watch?v=7O9PFfabVkk&amp;lc=UgwVYXmg77IWE5whcpB4AaABAg&amp;pp=0gcJCSIANpG00pGi">Here's an interesting comment that I saw</a>:</p>
-<div class="npf_row"><figure class="tmblr-full" data-orig-height="198" data-orig-width="934"><img src="https://64.media.tumblr.com/6b7c322fb42d2a08293b7ba034032209/c0f4117360640ed5-2e/s1280x1920/87ac141f4e6bd2b25ace7450d88fe1c5538b15bc.pnj" data-orig-height="198" data-orig-width="934" srcset="https://64.media.tumblr.com/6b7c322fb42d2a08293b7ba034032209/c0f4117360640ed5-2e/s1280x1920/87ac141f4e6bd2b25ace7450d88fe1c5538b15bc.pnj 934w" sizes="(max-width: 934px) 100vw, 934px"></figure>
-</div>
+<img src="https://64.media.tumblr.com/6b7c322fb42d2a08293b7ba034032209/c0f4117360640ed5-2e/s1280x1920/87ac141f4e6bd2b25ace7450d88fe1c5538b15bc.pnj">
 <blockquote class="npf_indented"><p>&#12487;&#12499;&#12483;&#12488;&#12399;&#37504;&#34892;&#21475;&#24231;&#12394;&#12393;&#12398;&#12300;&#24341;&#12365;&#33853;&#12392;&#12375;&#12301;&#12289;&#12499;&#12483;&#12488;&#12399;&#12300;&#26368;&#23567;&#21336;&#20301;&#12301;&#12434;&#24847;&#21619;&#12375;&#12390;&#12390; &#12300;&#20581;&#24247;&#12434;&#21069;&#20511;&#12375;&#12390;&#29983;&#12365;&#12390;&#12356;&#12427;&#29366;&#24907;&#12364;&#12356;&#12378;&#12428;&#21475;&#24231;&#12363;&#12425;&#24341;&#12365;&#33853;&#12392;&#12373;&#12428;&#12427;&#12301;&#12387;&#12390;&#24863;&#12376;&#12391;<a href="https://www.youtube.com/watch?v=7O9PFfabVkk&amp;t=65s">1:05</a>&#12398;&#27468;&#35422;&#12395;&#12354;&#12387;&#12390;&#12390;&#22909;&#12365;</p>
 </blockquote>
 <p><i>A "debit" is a withdrawal from a bank account, and "bit" is "the smallest amount," so I like the lyrics' feeling at 1:05 of "living by borrowing health will eventually put your account into debt."</i></p>
@@ -157,8 +157,8 @@ One of my favorite parts of the MV isn't a part of the MV at all: it's how avoga
 <p>&#20182;&#20154; is spelled as <i>tanin</i> (other people), but pronounced as <i>hito</i> (people).</p>
 <p>During this part in the MV, Calogado goes ahead and circles<a href="https://en.wiktionary.org/wiki/%E6%AC%A0%E5%B8%AD"> &#12372;&#27424;&#24109;</a> (<i>gokesseki</i>, not attending)* for you. </p>
 <p>I touched on it previously, but this is another social isolation thing. You can't attend weddings, nor can you be happy for others. </p>
-<div class="npf_row"><figure class="tmblr-full" data-orig-height="597" data-orig-width="486"><img src="https://64.media.tumblr.com/c30fb3fdfb4cb2200939f8e87c5db67b/c0f4117360640ed5-5e/s500x750/cbe125698f8f80f3250f27f4a8cde28a849dc311.pnj" data-orig-height="597" data-orig-width="486" srcset="https://64.media.tumblr.com/c30fb3fdfb4cb2200939f8e87c5db67b/c0f4117360640ed5-5e/s500x750/cbe125698f8f80f3250f27f4a8cde28a849dc311.pnj 486w" sizes="(max-width: 486px) 100vw, 486px"></figure>
-</div>
+<img src="https://64.media.tumblr.com/c30fb3fdfb4cb2200939f8e87c5db67b/c0f4117360640ed5-5e/s500x750/cbe125698f8f80f3250f27f4a8cde28a849dc311.pnj">
+
 <p>*&#12372; (go) or &#12362; (<i>o</i>) before a word (&#24481; in kanji for both)<a href="https://en.wikipedia.org/wiki/Honorific_speech_in_Japanese#Honorific_prefixes"> just makes the word more formal</a>.&nbsp;</p>
 <p><span class="npf_color_ross">&#37326;&#33756;&#12288;&#12362;&#39770;&#12288;&#12396;&#12427;&#12414;&#28271;&#12288;&#34220;</span><br><span class="npf_color_ross">&#23244;&#12356;&#12391;&#12375;&#12423;&#12358;&#65311;&#12397;&#12360;&#23244;&#12356;&#12391;&#12375;&#12423;&#12358;&#65311;</span></p>
 <p><span class="npf_color_ross"><i>yasai osakana nurumayu kusuri</i></span><br><span class="npf_color_ross"><i>kirai deshou? nee kirai deshou?</i></span></p>
@@ -219,8 +219,9 @@ One of my favorite parts of the MV isn't a part of the MV at all: it's how avoga
 <p>It really fucking is.</p>
 <p>2a. It's exactly the kind of song TikTokers like</p>
 <p>Let me draw your attention to a YouTube comment I saw. (can't find the link RIP but it existed at some point please believe me)</p>
-<div class="npf_row"><figure class="tmblr-full" data-orig-height="210" data-orig-width="892"><img src="https://64.media.tumblr.com/623c7cdabc860366912652b062d50ed8/c0f4117360640ed5-56/s1280x1920/c4f247d6d7ffc74afeb7e5ba66c6e7b797b90def.pnj" data-orig-height="210" data-orig-width="892" srcset="https://64.media.tumblr.com/623c7cdabc860366912652b062d50ed8/c0f4117360640ed5-56/s1280x1920/c4f247d6d7ffc74afeb7e5ba66c6e7b797b90def.pnj 892w" sizes="(max-width: 892px) 100vw, 892px"></figure>
-</div>
+
+<img src="https://64.media.tumblr.com/623c7cdabc860366912652b062d50ed8/c0f4117360640ed5-56/s1280x1920/c4f247d6d7ffc74afeb7e5ba66c6e7b797b90def.pnj">
+
 <blockquote class="npf_indented"><p>&#20840;&#20307;&#30340;&#12395;&#38899;&#12364;&#12378;&#12387;&#12392;&#32118;&#12360;&#12394;&#12367;&#12390;&#30011;&#38754;&#12418;&#24773;&#22577;&#37327;&#12364;&#22810;&#12356;&#12489;&#12497;&#12460;&#12461;&#21521;&#12369;&#12398;&#21205;&#30011;&#12384;&#12363;&#12425;&#12300;&#12371;&#12398;&#26354;&#22909;&#12365;&#12391;&#12375;&#12423;&#12358;&#65311;&#12301;&#12387;&#12390;&#35328;&#12431;&#12428;&#12390;&#12427;&#27671;&#12364;&#12375;&#12390;&#33391;&#12365;</p>
 </blockquote>
 <p><i>Generally, this is a bunch of constant noise and overstimulating images, it's a video that's geared towards </i><i><a href="https://en.wiktionary.org/wiki/%E3%83%89%E3%83%91%E3%82%AC%E3%82%AD#Japanese">dopagaki</a></i><i> so "you like this song, right?" is basically what it's saying and it's so good</i></p>
@@ -236,28 +237,37 @@ One of my favorite parts of the MV isn't a part of the MV at all: it's how avoga
 
 ## Questions I've never been asked
 ### Can I use this translation?
-<p>Yes, just credit me (by fire7541) or link back to this post. Use in things like translyrics is also OK.&nbsp;</p>
+
+Yes, just credit me or link back to this post. Use in things like translyrics is also OK.
 
 ### Can I have a version without your yapping and just the English lyrics
+
 <p><a href="https://sinigang.neocities.org/assets/txt/debitbit.txt">Yes!</a></p>
 
 ### What's the point of translating this song if 50 billion people have already done it?
-<p>What's the point of doing anything? Ever? I'm doing it because it's fun. Also I started working on this as soon as the first 40 seconds of DebitBit came out and it's too late to abandon it now.</p>
-<p>Also also, I already translated Ongentoro, so it'd be awkward if I used someone else's translation for DebitBit. I swear on my life I have not purposefully viewed even a single verse of a DebitBit translation.</p>
-<p><b>There's an issue with the translation/romanization!</b></p>
-<p>Please feel free to reply or send an ask.</p>
+
+What's the point of doing anything? Ever? I'm doing it because it's fun. Also I started working on this as soon as the first 40 seconds of DebitBit came out and it's too late to abandon it now.
+
+Also also, I already translated Ongentoro, so it'd be awkward if I used someone else's translation for DebitBit. I swear on my life I have not purposefully viewed even a single verse of a DebitBit translation.
+
+### There's an issue with the translation/romanization!
+
+Please feel free to [send a message](/elsewhere.html)
 
 ### I have an issue with you.
 
-<p>That's not my problem.</p>
+That's not my problem.
 
 ### You're late.
-<p>I KNOWWWWW I KNOW OKAY? I'm sorry. It's not my fault I have ADHD! </p>
+
+I KNOWWWWW I KNOW OKAY? I'm sorry. It's not my fault I have ADHD! 
 
 ### I have other questions...
 
-<p>Please feel free to reply or <a href="https://www.tumblr.com/new/ask/fire7541">send an ask</a>.</p>
-<h2><b>Conclusory statements</b></h2>
-<p>A big thank you forever and ever to the people who supported my Ongentoro post back in May (holy shit! it was seriously that long ago!). Without the support, I would not have wasted my time making this. </p>
-<p>And thank you for reading my post! I hope you liked it! Rate 1-10? Haha. No. Don't rate it.&nbsp;</p>
-<p>While I was writing this, a <a href="https://vocadb.net/S/1030364">Calogado original song came out</a> and it's very good. Please listen. It has Yamai and Calogado's VCV.</p>
+Please feel free to send a message!
+
+## Conclusory Statements
+A big thank you forever and ever to the people who supported my Ongentoro post back in May (holy shit! it was seriously that long ago!). Without the support, I would not have wasted my time making this.
+
+And thank you for reading my post! I hope you liked it! Rate 1-10? Haha. No. Don't rate it
+
