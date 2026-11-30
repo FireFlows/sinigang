@@ -19,7 +19,7 @@ li {
 {% set taglist = collections[ tag ] %}
 {% for post in taglist | reverse %}
   <li><a href="{{ post.url }}">{{ post.data.title }}</a>
-  <br><span style="font-size:.9rem;"> {{ post.date.toDateString() }} </span>
+  <br><span style="font-size:.9rem;"> {{ post.date.toDateString() }} in {% set comma = joiner() %} {% for tag in post.data.tags -%}  {{comma()}} <a href="../../tags/{{ tag }}/">{{ tag }}</a>  {%- endfor %}</span>
   </li>
 {% endfor %}
 </ul>

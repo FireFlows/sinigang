@@ -16,7 +16,7 @@ I like to write. A lot. Here's a very small fraction of the things I have writte
 {%- for post in collections.post | reverse -%}
   <li>
   <a href="{{ post.url }}"> {{ post.data.title }}</a> 
-  <br> <span style="font-size:.9rem;"> {{ post.date.toDateString() }} {% set comma = joiner() %} {% for tag in post.data.tags -%}  {{comma()}} <a href="../../tags/{{ tag }}/">{{ tag }}</a>  {%- endfor %}</span>
+  <br> <span style="font-size:.9rem;"> {{ post.date.toDateString() }} in {% set comma = joiner() %} {% for tag in post.data.tags -%}  {{comma()}} <a href="../../tags/{{ tag }}/">{{ tag }}</a>  {%- endfor %}</span>
 </li>
 {%- endfor %}
 
