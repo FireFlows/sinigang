@@ -39,7 +39,7 @@ These links are all free, have little/no ads, are browser-based, and are mobile 
 * [TabF5](https://tabf5.com/)
 * [Yataragasu's site](https://yatagarasu.nekoweb.org/)
 
-*Honestly, I was thinking about making a "Calogado" section on my website too, but then I thought "maybe that's too embarrassing..." But maybe.... Fuck... I'm thinking about it real hard.
+*~~Honestly, I was thinking about making a "Calogado" section on my website too, but then I thought "maybe that's too embarrassing..." But maybe.... Fuck... I'm thinking about it real hard.~~ [The calogado section of my website](calogado.html)
 
 ### Resources
 * [32-bit cafe](https://32bit.cafe/)
