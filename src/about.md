@@ -39,9 +39,11 @@ I like these but a bit less
     * 1st gen Apple Pencil
 * UTAU: OpenUTAU, OREMO, RecStar
 * Web browser: Firefox
+* Word processor: Ellipsus
 
 <!--
-make a table?-->
+make a table?
+-->
 
 ## About the Website
 *Also see: [100 Questions, Answered](100q.html)*

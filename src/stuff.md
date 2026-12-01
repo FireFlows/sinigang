@@ -83,6 +83,11 @@ Fave Vocaloid Producers : d.j. xaneiro, FLAVOR FOLEY, frog96, iyowa, john, Masar
     <a href="https://sinigang.neocities.org/webring?action=next">→ </a>
 </div>  
 <br>
+<div id='fujoringout'>
+    <script type="text/javascript" src="https://pawpyrus.art/fujoringout/onionring/onionring-widget.js"></script>
+    <script>document.getElementById('otp-1').src="/assets/img/frleft.png";</script> 
+    <script>document.getElementById('otp-2').src="/assets/img/frright.png";</script>
+</div>
 
 <img usemap="#win7widget-compact" src="https://baccyflap.com/noai/win7widget-compact.gif" alt="a Windows 7 style dialog box titled 'The No AI Webring' with a little icon showing a computer chip in a rubbish bin. beside it are three clickable buttons, labeled Previous, Random and Next"> 
 
@@ -94,3 +99,4 @@ Fave Vocaloid Producers : d.j. xaneiro, FLAVOR FOLEY, frog96, iyowa, john, Masar
 <iframe src="https://evehibi.nekoweb.org/doodlering/widget.html?theme=default" frameborder=0 margin=0 width=180 height=110></iframe>
 
 <div id="wwbtn"><a href="https://webmasterwebring.netlify.app"><img src="https://file.garden/ZrZSgsrYfQXsO7QH/ww/50x50.png"></a><br><a href="https://webmasterwebring.netlify.app?sinigang-previous">prev</a> <a href="https://webmasterwebring.netlify.app?sinigang-random">?</a> <a href="https://webmasterwebring.netlify.app?sinigang-next">next</a>
+

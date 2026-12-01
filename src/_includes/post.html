@@ -1,11 +1,16 @@
 {% extends "base.html" %}
+{% set regExpCode = r/<pre class=(.|\n)*?<\/pre>/gm %}
+{% set fixedContent = content | replace(regExpCode, "") | striptags %}
+{% set wordCount = fixedContent | wordcount %}
 {% block content %}
 	<h1>{{ title }}</h1>
     <p>Tagged: 
 {% set comma = joiner() %}
 {% for tag in tags -%}
 {{ comma() }} <a href="../../tags/{{ tag }}/">{{ tag }}</a></span>
-{%- endfor %} <br> Dated: {{ date.toDateString() }}<hr>
+{%- endfor %} <br> Dated: {{ date.toDateString() }}<br>{{ wordCount | numCommas }} words<hr>
 </p>
+<article>
 	{{ content | safe }}
+</article>
 {% endblock %}

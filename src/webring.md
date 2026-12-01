@@ -17,7 +17,6 @@ Please [send me an email](elsewhere.html) with:
 
 1. the link to your website
 2. what you would like your title to be
-2. **a link to** your website button (if you have one)
 
 ## Code
 
