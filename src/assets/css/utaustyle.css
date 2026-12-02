@@ -2,62 +2,22 @@
 body {
     font-family: Inter, sans-serif
 }
-/* OpenUTAU theme 
-backgroundcolor #FFFFFFFF
-backgroundcolorpointerover #F0F0F0FF
-backgroudcolorpressed #E0E0E0FF
-backgroundcolordisabled #D0D0D0FF
-
-foregroundcolor #000000FF 
-foregroundcolorpointerover #000000FF
-foregroundcolorpressed #202020FF
-foregroundcolordisabled #808080FF
-
-bordercolor #707070FF
-bordercolorpointedover #B0B0B0FF
-
-systemaccentcolor #4EA6EAFF
-systemaccentcolorlight1 #90CAF9FF
-systemaccentcolordark1 #1E88E5FF
-
-neutralaccentcolor #ADA1B3FF
-neutralaccentcolorpointerover #948A99FF
-accentcolor1 #4EA6EAFF
-accentcolor2 #FF679DFF
-accentcolor3 #E62E6EFF
-
-ticklinecolor #AFA3B5FF
-barnumbercolor #AFA3B5FF
-finalpitchcolor #C0C0C0FF
-trackbackgroundaltcolor #F0F0F0FF
-
-whitekeycolorleft #FFFFFF00
-whitekeycolorright #FFFFFF00
-whitekeynamecolor #FF347CFF
-
-centerkeycolorleft #FFDDE6FF
-centerkeycolorright #FFCEDCFF
-centerkeynamecolor #FF347CFF
-
-blackkeycolorleft #FF71A3FF
-blackkeycolorright #FF347CFF
-blackkeynamecolor #FFFFFFFF
-*/
 
 body {
-    padding: 5% 20%;
-  max-width: 800px;
+    margin: 5% 20% auto;
+    max-width: 800px;
   font-family: Inter, Arial;
 }
 header {
     font-weight:700;
-    font-size:1.5rem;
+    font-size:1.75rem;
     padding-bottom:2%;
 }
 h1 {
     font-size:1.55rem;
     padding:5px;
-    border-bottom: 2px dashed #4EA6EAFF;
+    border-bottom: 2px solid red;
+    width:fit-content;
 }
 h2 {
     font-size:1.4rem;
@@ -67,12 +27,13 @@ footer {
   padding:2%;
   max-width: 65s0px;  
 }
-
+nav { display:flex;flex-wrap:wrap;
+}
 nav a {
-    padding:10px;
+    padding:15px;
 }
 @media screen and (max-width:1000px){
-    body {padding:5%;}
+    body {margin:5%;}
 }
 .side {
     float:right;

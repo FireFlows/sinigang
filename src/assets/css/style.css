@@ -292,16 +292,14 @@ Responsiveness
     max-width:100%;
     position:initial;
     height:15vh;
-    ul {
-       
+    ul {       
         gap: 7px;
         font-size:1.25rem;
         display:flex;
         align-items:center;
         justify-content:center;
         flex-wrap:wrap;
-        margin:0;
-        padding:0;
+
     }
 }
   header {
@@ -320,7 +318,7 @@ Responsiveness
     display: contents;
   }
 }
-@media screen and (max-width:850px){
+@media screen and (max-width:950px){
     aside {
         height:110%;
     }
