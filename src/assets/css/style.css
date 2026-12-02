@@ -13,10 +13,10 @@ Ok u can convert it to normal
 INSPIRED BY OBSIDIAN 
 */
 :root {
-    --main: #131318;
+    --main: #333;
     --bg: #fafafa;
     --aside: #ebebeb;
-    --accent:#8652FF;
+    --accent:#825CDB;
     --bq:#606A7B;
 }
 [theme="dark"]{
@@ -156,8 +156,8 @@ a:hover {
 
 }
 a:visited {
-    color:#d337d3;
-    text-decoration-color:#d337d3;
+    color:#ad36ad;
+    text-decoration-color:#ad36ad;
 }
 a:visited:hover {
     color:var(--main);
