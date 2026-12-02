@@ -13,7 +13,8 @@ I swear on occasion and there may be occasional suggestive themes.
 
 ## Now
 
-I cleaned my room.
+I cleaned my room. Also remind me when I finish The Message From Deep Space to look up Akers x Bautista fanart
+
 
 December 2nd, 2026
 
