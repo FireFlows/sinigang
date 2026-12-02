@@ -13,13 +13,9 @@ I swear on occasion and there may be occasional suggestive themes.
 
 ## Now
 
-Does the navigation menu look good on mobile? This is the main thing that's concerning me about my website.
+I cleaned my room.
 
-I haven't been doing much, besides lazing about and playing games and such. LOL. My room's quite messy and I should get to cleaning it eventually.
-
-The new stats menu is interesting.
-
-Novemeber 29, 2026 
+December 2nd, 2026
 
 <span class="d-js-required">
 
