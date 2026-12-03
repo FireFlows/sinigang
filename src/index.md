@@ -14,6 +14,11 @@ My website:
 * contains some swearing and suggestive themes, but nothing beyond a teen ESRB rating
 * is run by an adult (me!)
 
+If you're interested in keeping up with website updates, you can [subscribe to my RSS feed](feed.xml) or [follow me on Neocities](https://neocities.org/site/sinigang).
+
+<div id="wcb" class="carbonbadge"></div>
+<script src="https://unpkg.com/website-carbon-badges@1.1.3/b.min.js" defer></script>
+
 ## Now
 
 I cleaned my room. Also remind me when I finish The Message From Deep Space to look up Akers x Bautista fanart

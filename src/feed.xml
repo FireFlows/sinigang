@@ -4,24 +4,23 @@
 	<id>https://sinigang.neocities.org/</id>
 	<link rel="alternate" href="https://sinigang.neocities.org/"/>
 	<link rel="self" href="https://sinigang.neocities.org/feed.xml"/>
-	<updated>2026-11-18T05:16:49+00:00</updated>
+	<updated>2026-12-03T16:44:54-0500</updated>
 	<author>
 		<name>Fire</name>
 	</author>
-
-
 	<entry>
-		<title>Changelog 2026/11/18</title>
+		<title>December 3 2026</title>
 		<link rel="alternate" type="text/html" href="https://sinigang.neocities.org"/>
 		<id>https://sinigang.neocities.org</id>
-		<published>2026-11-18T05:16:49+00:00</published>
-		<updated>2026-11-18T05:16:49+00:00</updated>
+		<published>2026-12-03T16:44:54-0500</published>
+		<updated>2026-12-03T16:44:54-0500</updated>
 		<content type="html">
-		Added rss feed / added comments widget 
-		(again; it's back and better than ever); 
-		miscellaneous formatting; new links in /links
+		<p>Merry Christmas! Well, no. Merry Early Christmas. The Holiday Spirit has already infected me!! In the Philippines, apparently, Christmas season starts during September. How exciting. I'm Filipino-AMERICAN and have lived in AMERICA my whole life but I guess you could say I've been spiritually celebrating since September. Say that three times fast.</p>
+		<p>Um, anyway. (clasps hands together) I've been doing a bunch of updates to this site, but forgot to update this feed LOL. The main update I want to talk about: I added a Calogado section to my website! Yay. It's <a href="calogado.html">aptly named Calogado dot html</a>, so feel free (I say that phrase too much) to check it out. Though, I'd say it's still a major work in progress.</p>
+		<p>Additionally, I improved the posts section, changed the footer to display the month in letters instead of numbers, changed the theme colors like 50 times again, added some links, and other miscellaneous things. See if you can, um, find them all!</p>
+		<p>I want to make the feed less ugly by adding XSL but I don't quite understand how...I'm very intelligent so I'll figure it out somehow, I guess.<p>The main reason I haven't been updating this is because it's super ugly. Yeah. Okay. Well. For Christmas, I think I might be getting a new phone. Thank you mom. I am nineteen years old.</p>
+		<p>Can you do like automatic timestamps for xml feeds
 		</content>
 	</entry>
-
 
 </feed>

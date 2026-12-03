@@ -414,9 +414,9 @@ the witch's house lies in wait</p>
 <i>seitai o bun dorare</i><br>
 My vocal cords are being ripped out</blockquote>
 
-<p>&#12406;&#12435; (<i>bun</i>) is <a href="https://en.wiktionary.org/wiki/%E3%81%B6%E3%82%93#Prefix">another way of saying &#12406;&#12385;</a>. BTW: these are not synonyms, they are different versions of the same word, like "don't" vs "do not."</p>
+ぶん (*bun*) is [another way of saying ぶち](https://en.wiktionary.org/wiki/%E3%81%B6%E3%82%93#Prefix). BTW: these are not synonyms, they are different versions of the same word, like "don't" vs "do not."
 
-<p>Here, <i>torare</i> is being pronounced like <i>dorare</i>. (This is not standard at all and never happens<sup><a href="#fn7" id="r7">[7]</a></sup>.) Along with the aforementioned <i>bun</i>, this makes ぶん盗られ sound like <a href="https://jisho.org/word/%E5%88%86%E6%8D%95%E3%82%8B">分捕られ</a> (being plundered/captured/seized). </p>
+Here, *torare* is being pronounced like *dorare*. (This is not standard at all and never happens<sup><a href="#fn7" id="r7">[7]</a></sup>.) Along with the aforementioned <i>bun</i>, this makes ぶん盗られ sound like <a href="https://jisho.org/word/%E5%88%86%E6%8D%95%E3%82%8B">分捕られ</a> (being plundered/captured/seized).
 
 It's probably just in English, but the word "plundered" sort of connects with The Little Mermaid (plunder > ship > prince was on a ship, and that's how the little mermaid meets the prince).
 
@@ -605,7 +605,7 @@ In the background of this part, there are multiple UTAU-related things shown (al
 * OREMO
 * frqeditor
 * various reclists
-    * Kurosi's 8 morae one
+    * Kurosu's 8 morae one
     * consonant sounds
     * breathy vowels
 
@@ -629,7 +629,7 @@ I'll make it by following the recipe</p>
 
 ![Calogado dressed as a butler, holding a plate of oto.ini.](/assets/img/ongentoro/calobutler.jpg)
 
-<p>This time, Calogado dresses like a butler, serving you a plate of oto.ini. Luckily I've already explained what an oto.ini is, so you can get this one!</p>
+This time, Calogado dresses like a butler, serving you a plate of oto.ini. Luckily I've already explained what an oto.ini is, so you can get this one!
 
 <p class="npf_color_rachel">
 来ないで！<br>
