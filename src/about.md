@@ -35,6 +35,7 @@ I like these but a bit less
 * Laptop: Lenovo IdeaPad Slim 3
 * Microphone: RODE NT-USB Mini
 * Phone: iPhone 11
+* RSS reader: NetNewsWire
 * Tablet: iPad A16 (2025)
     * 1st gen Apple Pencil
 * UTAU: OpenUTAU, OREMO, RecStar
