@@ -9,7 +9,6 @@ Hi! My name is Fire and I like websites so much I made my own. Please make yours
 
 My website:
 * is responsive, mobile-friendly, and [accessible](posts/accessibility.html)
-* works on any web browser
 * works best with Javascript enabled
 * contains some swearing and suggestive themes, but nothing beyond a teen ESRB rating
 * is run by an adult (me!)
