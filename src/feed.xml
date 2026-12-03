@@ -1,32 +1,32 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<feed xmlns="http://www.w3.org/2005/Atom">
-	<title>Site Updates</title>
-	<id>https://sinigang.neocities.org/</id>
-	<link rel="alternate" href="https://sinigang.neocities.org/"/>
-	<link rel="self" href="https://sinigang.neocities.org/feed.xml"/>
-	<updated>2026-12-03T16:44:54-05:00</updated>
-	<author>
-		<name>Fire</name>
-	</author>
-	<entry>
+<?xml version="1.0" encoding="utf-8"?>
+<?xml-stylesheet href="/assets/styles.xslt" type="text/xml"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <atom:link href="https://sinigang.neocities.org/feed.xml" rel="self" type="application/rss+xml" />
+    <title>Bechno Kid&#39;s Hideout - RSS Feed</title>
+    <link>https://sinigang.neocities.org/</link>
+    <language>en-us</language>
+    <lastBuildDate>Mon, 20 Jul 2026 00:00:00 GMT</lastBuildDate>
+    <docs>https://www.rssboard.org/rss-specification</docs>
+	<item>
 		<title>December 3 2026</title>
 		<link rel="alternate" type="text/html" href="https://sinigang.neocities.org/"/>
 		<id>https://sinigang.neocities.org/</id>
 		<published>2026-12-03T16:44:54-05:00</published>
 		<updated>2026-12-03T16:44:54-05:00</updated>
-		<content type="html">
-		Merry Christmas! Well, no. Merry Early Christmas. The Holiday Spirit has already infected me!! In the Philippines, apparently, Christmas season starts during September. How exciting. I'm Filipino-AMERICAN and have lived in AMERICA my whole life but I guess you could say I've been spiritually celebrating since September. Say that three times fast.
+		<description type="html">
+		<p>Merry Christmas! Well, no. Merry Early Christmas. The Holiday Spirit has already infected me!! In the Philippines, apparently, Christmas season starts during September. How exciting. I'm Filipino-AMERICAN and have lived in AMERICA my whole life but I guess you could say I've been spiritually celebrating since September. Say that three times fast.</p>
 
-		Um, anyway. (clasps hands together) I've been doing a bunch of updates to this site, but forgot to update this feed LOL. The main update I want to talk about: I added a Calogado section to my website! Yay. It's <a href="calogado.html">aptly named Calogado dot html</a>, so feel free (I say that phrase too much) to check it out. Though, I'd say it's still a major work in progress.
+		<p>Um, anyway. (clasps hands together) I've been doing a bunch of updates to this site, but forgot to update this feed LOL. The main update I want to talk about: I added a Calogado section to my website! Yay. It's <a href="calogado.html">aptly named Calogado dot html</a>, so feel free (I say that phrase too much) to check it out. Though, I'd say it's still a major work in progress.</p>
 
-		Additionally, I improved the posts section, changed the footer to display the month in letters instead of numbers, changed the theme colors like 50 times again, added some links, and other miscellaneous things. See if you can, um, find them all!
+		<p>Additionally, I improved the posts section, changed the footer to display the month in letters instead of numbers, changed the theme colors like 50 times again, added some links, and other miscellaneous things. See if you can, um, find them all!</p>
 
-		I want to make the feed less ugly by adding XSL but I don't quite understand how...I'm very intelligent so I'll figure it out somehow, I guess.
+		<p>I want to make the feed less ugly by adding XSL but I don't quite understand how...I'm very intelligent so I'll figure it out somehow, I guess.</p>
 		
-		The main reason I haven't been updating this is because it's super ugly. Yeah. Okay. Well. For Christmas, I think I might be getting a new phone. Thank you mom. I am nineteen years old.
+		<p>The main reason I haven't been updating this is because it's super ugly. Yeah. Okay. Well. For Christmas, I think I might be getting a new phone. Thank you mom. I am nineteen years old.</p>
 
-		Can you do like automatic timestamps for xml feeds
-		</content>
-	</entry>
+		<p>Can you do like automatic timestamps for xml feeds</p>
+		</description>
+	</item>
 
 </feed>
