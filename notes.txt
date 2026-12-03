@@ -18,7 +18,6 @@ PROTECTION DO NOT ENABLE HOTLINK PROTECTION. THANKS
 * mobile burger menu?
 * create better bookmarks setcion ?? (https://osteophage.neocities.org/projects/templates/bibliodex),
 but is then reminded about the philosophy behind brutalist web design
-* finish feed.xml page
 * draw self portrait for your about page
 * buy custom domain sinigang.net ?
 * get custom domain utau.sinigang.net ?
@@ -81,3 +80,5 @@ https://smoothsailing.asclaria.org/
 https://ranmpy.neocities.org/misc/urls
 https://flashpointarchive.org/
 https://pudding.cool/
+
+https://www.boia.org/blog/no-you-dont-need-a-separate-accessible-version-of-your-website

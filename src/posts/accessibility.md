@@ -8,34 +8,31 @@ tags:
 ---
 I like to browse personal websites on Neocities. But sometimes, when I click on a website, I'm shown a warning like:
 
-_This website is not mobile-friendly and never will be._  
-_This website has autoplay._  
-_This website has flashing colors._  
-etc.
+_This website is not mobile-friendly and never will be._   
 
-I am glad the warning is there, but I think more websites should strive to be accessibility-friendly even if it is annoying or ruins your aesthetic; seeing these warnings makes me honestly a bit sad. 
+And it's great the warning is there, and I acknowledge that some websites can never be mobile-friendly no matter how hard someone tries. But the core feature of a website is its text, and (most)(personal) websites can become mobile accessible with just a few lines of code.
 
-Making your website accessible to as many people as possible should be one of the top priorities in a personal website. It is one of my top priorities, in a world where [most websites are not accessible to disabled users](https://webaim.org/projects/million/).
+It really isn't as impossible as you might think. A global language attribute, alt text, and semantic HTML, are incredibly easy to add to your website. Websites are accessible by default!
+
+Making my website accessible to as many people as possible is one of my top priorities, in a world where [most websites are not accessible to disabled users](https://webaim.org/projects/million/). 
 
 ## How my website is accessible
 
-
-* Colors tested for contrast 
+* colors tested for contrast 
     * with WebAIM's color contrast checker
     * my eyesight is also just not very good so the colors are also tested against my eyeballs
-* *Most* images have alt text 
+* *most* images have alt text 
     * currently the images on [Extensive DebitBit analysis](debitbit.html) do *not* have alt text but I am working on it
-* Language text set to "en" on all pages
-* Legible text at 200% zoom (and beyond)
-* Minimal distractions
+* language text set to "en-US" on all pages
+* legible text at 200% zoom (and beyond)
+* minimal distractions
     * no flashing images
     * no popups
     * no autoplaying audio, videos, GIFs, etc.
-* Navigable using the tab and arrow keys
-* Semantic HTML whenever possible
-* Skip to main content link
+* navigable using the tab and arrow keys
+* semantic HTML whenever possible
+* skip to main content link
 * Works on any resolution and mobile
-* Works with Javascript disabled
 
 I plan to add more accessibility features in the future.
 

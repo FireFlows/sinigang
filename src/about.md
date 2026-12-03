@@ -78,13 +78,13 @@ The content of this site is under [CC-BY-SA](https://creativecommons.org/license
 
 <details><summary>Examples of proper credit</summary>
 
-> I am glad the warning is there, but I think more websites should strive to be accessibility-friendly even if it is annoying or ruins your aesthetic; seeing these warnings makes me honestly a bit sad.   
+> And it's great the warning is there, and I acknowledge that some websites can never be mobile-friendly no matter how hard someone tries. But the core feature of a website is its text, and (most)(personal) websites can become mobile accessible with just a few lines of code.   
 >
 > I wrote this BTW
 
 **This is not OK.** No you didn't
 
-> "I am glad the warning is there, but I think more websites should strive to be accessibility-friendly even if it is annoying or ruins your aesthetic; seeing these warnings makes me honestly a bit sad."   
+> "And it's great the warning is there, and I acknowledge that some websites can never be mobile-friendly no matter how hard someone tries. But the core feature of a website is its text, and (most)(personal) websites can become mobile accessible with just a few lines of code."   
 >
 > Whoever wrote this is an absolute genius
 
@@ -92,23 +92,23 @@ The content of this site is under [CC-BY-SA](https://creativecommons.org/license
 
 > Fire says on their website: 
 > 
-> "I am glad the warning is there, but I think more websites should strive to be accessibility-friendly even if it is annoying or ruins your aesthetic; seeing these warnings makes me honestly a bit sad."
+> "And it's great the warning is there, and I acknowledge that some websites can never be mobile-friendly no matter how hard someone tries. But the core feature of a website is its text, and (most)(personal) websites can become mobile accessible with just a few lines of code."
 
 **This is also not OK.** Please link to the page you got it from, or at least just my website. No one knows who "Fire" is automatically.
 
 > Fire says [on his website](/posts/accessibility.html): 
 > 
-> "I am glad the warning is there, but I think more websites should strive to be accessibility-friendly even if it is annoying or ruins your aesthetic; seeing these warnings makes me honestly a bit sad." 
+> "And it's great the warning is there, and I acknowledge that some websites can never be mobile-friendly no matter how hard someone tries. But the core feature of a website is its text, and (most)(personal) websites can become mobile accessible with just a few lines of code." 
 
 **This is also not OK.** My pronouns are not he/him
 
 > Fire says [on their website](/posts/accessibility.html): 
 > 
-> "I am glad the warning is there, but I think more websites should strive to be accessibility-friendly even if it is annoying or ruins your aesthetic; seeing these warnings makes me honestly a bit sad." 
+> "And it's great the warning is there, and I acknowledge that some websites can never be mobile-friendly no matter how hard someone tries. But the core feature of a website is its text, and (most)(personal) websites can become mobile accessible with just a few lines of code." 
 
 **This is OK!**
 
-> I saw a post that was like "even if it's annoying more websites should have accessibility features" and I am inclined to agree
+> I saw a post that was like "more personal websites should have accessibility features" and I am inclined to agree
 
 **This is also OK!** As long as you're not directly quoting me, I am fine with being vaguely gestured at. We can't all have photographic memory.
 
