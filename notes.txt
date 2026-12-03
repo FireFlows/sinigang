@@ -66,6 +66,9 @@ https://www.reddit.com/r/rss/comments/xl7f7r/how_do_i_create_a_rss_feed_from_my_
 https://sqvrltastic.art/writing/full-guide-to-rss/
 https://kevincox.ca/2022/05/06/rss-feed-best-practices/
 
+<?xml-stylesheet href="/assets/styles.xslt" type="text/xml"?>
+
+
 ### Dictionaries
 * jisho.org Japanese/English dictionary. Best out there
 * wiktionary.org universal dictionary
