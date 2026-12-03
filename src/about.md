@@ -30,7 +30,7 @@ I like these but a bit less
 ### Uses
 * Consoles: LCD 256GB Steam Deck and Nintendo Switch Lite
 * Drawing program: Procreate, rarely Clip Studio Paint (iPad), Krita or MSPaint (laptop)
-* Drawing tablet: Wacom Bamboo CTH-670 with OpenTabletDriver
+* Drawing tablet: Wacom Bamboo CTH-670
 * Earbuds: Airpods Pro 3
 * Laptop: Lenovo IdeaPad Slim 3
 * Microphone: RODE NT-USB Mini
