@@ -14,8 +14,6 @@ My website:
 * contains some swearing and suggestive themes, but nothing beyond a teen ESRB rating
 * is run by an adult (me!)
 
-
-
 ## Now
 
 I cleaned my room. Also remind me when I finish The Message From Deep Space to look up Akers x Bautista fanart

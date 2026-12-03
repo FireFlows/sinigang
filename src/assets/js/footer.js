@@ -33,7 +33,7 @@ var xhttp = new XMLHttpRequest();
 		weekday: "short",
 		hour:'2-digit',
 		minute:"2-digit",
-		month:"numeric",
+		month:"short",
 		day:"numeric",
 		year:"numeric"
 	  })
@@ -52,7 +52,7 @@ const pageUpdate = new Date(document.lastModified).toLocaleString([],{
 	weekday:"short",
 	hour:"2-digit",
 	minute:"2-digit",
-	month:"numeric",
+	month:"short",
 	day:"numeric",
 	year:"numeric",
 });

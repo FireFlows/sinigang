@@ -6,6 +6,7 @@
 	<link rel="icon" type="image/x-icon" href="/assets/img/favicon.ico">
 	<meta name="viewport" content="width=device-width, initial-scale=1.0">
 <style>
+
 body {
     background-color: rgb(255, 253, 251);
     font-family:sans-serif;
@@ -30,8 +31,9 @@ h2 {
     width:fit-content;
 }
 img, video {
-    max-height:100%;
-    max-width:90%;
+    max-height:90%;
+    max-width:60%;
+    border: 5px solid #444;
 }
 footer {
     font-size:1rem;
@@ -43,40 +45,50 @@ a{
 a:hover {
     background-color: lightgreen;
 }
+nav {float:left;}
+@media screen and (max-width: 500px) {
+img {max-height:100%;max-width:100%;}
+}
 </style>
 </head>
 <body>
+<main>
 <h1>The Calzone</h1>
 <p> It's the Calogado Zone of my website. Or, as I like to call it, the Calzone. IDRK what to put here but I needed to put more Caloslop on my website. <strong>Work in progress.</strong></p>
 
 <h2>Who?</h2>
-<p><a href="https://avogado6.wixsite.com/calogado/calogado-001">Calogado</a> is an UTAU created by avogado6 who I've been obsessed with for way too long. All I can think about is Calogado all day. Please helpm</p>
-<p>
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Donec porta tortor dui, sed aliquam tellus vulputate sit amet. Suspendisse vel ex ut lacus rhoncus dictum in quis mauris. Integer dignissim, arcu non sagittis malesuada, est lacus vestibulum augue, convallis blandit quam purus vel sapien. Nulla tempor dolor sit amet consequat venenatis. Praesent gravida felis non lectus sodales, non volutpat sapien convallis. Nulla facilisi. Fusce quis eros elementum, semper purus eu, finibus ante. Aliquam facilisis varius faucibus.
-</p>
+<p><a href="https://avogado6.wixsite.com/calogado/calogado-001">Calogado</a> is an UTAU created by avogado6 who I've been obsessed with for way too long. All I can think about is Calogado all day. Please help!</p>
 
 <h2>My drawings</h2>
-<img src="https://file.garden/alh0moWNqEglM4TP/IMG_2585.PNG" alt="Heki and Calogado in maid dresses.">
-<img src="https://file.garden/alh0moWNqEglM4TP/IMG_2562.jpg" alt="Calogado (Yamai) as a cat.">
-<img src="https://file.garden/alh0moWNqEglM4TP/IMG_2529.PNG" alt="Calogado dressed as a chef, cooking a wave of .wav files.">
-<img src="https://file.garden/alh0moWNqEglM4TP/IMG_2649.PNG" alt="Sketches of Calogado (Yamai). One is neutral and the other is surprised.">
+<div class="gallery">
+<img id="galimg" src="https://file.garden/alh0moWNqEglM4TP/IMG_2585.PNG" alt="Heki and Calogado in maid dresses.">
+<img id="galimg" src="https://file.garden/alh0moWNqEglM4TP/IMG_2562.jpg" alt="Calogado (Yamai) as a cat.">
+<img id="galimg" src="https://file.garden/alh0moWNqEglM4TP/IMG_2529.PNG" alt="Calogado dressed as a chef, cooking a wave of .wav files.">
+<img id="galimg"src="https://file.garden/alh0moWNqEglM4TP/IMG_2649.PNG" alt="Sketches of Calogado (Yamai). One is neutral and the other is surprised.">
+</div>
 <p>Some drawings I did recently that I wanted to show. I don't have a lot of my art on here because it's already on tumblr and twitter but also a lot of people don't have social media (real shit), so.</p>
 <p>Eventually, I'll definitely draw some exclusive Calogado fanart for this website but not rn cuz I am laaazyyyy</p>
 <p> I don't want to post official Calogado art on here (feels weird) so all art for this page will be drawn by me!! </p>
 
 <h2>Calogado ACE</h2>
 <p>I saw it. I barely use social media but I saw it.</p>
+
 <b>Website exclusive drawing</b>
+
 <p>I drew Calogado ACE (Low)</p>
 <img src="https://file.garden/alh0moWNqEglM4TP/IMG_2671.PNG" alt="Calogado Ace (Low)">
+<br>
+<b>Not website exclusive but I still like it</b>
 
+<p>I drew Calogado ACE (High) and Calogado ACE (Low)</p>
+<img src="https://file.garden/alh0moWNqEglM4TP/IMG_2683.PNG" alt="Calogado ACE (High) touches Low's bunny ears">
 <h2>To-do</h2>
 <ul>
     <li>put calogado covers you like</li>
     <li>more drawings! exclusive drawings!</li>
     <li>add links?</li>
     <li>exclusive...covers!? </li>
-    <li>item 5</li>
+    <li>better organization</li>
     <li>item 6</li>
     <li>item seveeeennn</li>
 </ul>
@@ -105,7 +117,7 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit. Donec porta tortor dui,
 		<span class="d-js-required"><br>Page last updated: <span id="lu"></span><br>
 		Site last updated: <span id="wlu"></span></span>
 	</footer>
-
+</main>
 <script src="/assets/js/footer.js"></script>
 </body>
 </html>
