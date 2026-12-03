@@ -15,7 +15,7 @@ It's mostly UTAU fanart; the older drawings are Hundred Line fanart; I basically
 
 Alternatively, take a look through [my Tumblr #my art tag](https://www.tumblr.com/fire7541/tagged/my%20art).
 
-Unless otherwise specified, the drawings on this website are mine!
+Unless otherwise specified, the drawings on this website are all mine!!!
 
 #### Guidelines
 * Personal use OK 
@@ -52,7 +52,7 @@ I am an [EDM/drum and bass](https://reef.kingdra.net/) connoisseur
 
 [OTF](https://cliqued.wings.nu/fandom.php) / Vocaloid 
 
-[rainbow](https://cliqued.wings.nu/various.php) 🌈 PURPLE!!! all shades, but the one used on this website is #8652FF
+[rainbow](https://cliqued.wings.nu/various.php) 🌈 PURPLE!!! all shades, but the one used on this website is #825CDB
 
 [scented](https://scented.minty.nu/) / ube
 

@@ -5,16 +5,20 @@ layout: "main.html"
 
 ## Introduction
 
-Hi! My name is Fire and I like websites so much I made my own.
+Hi! My name is Fire and I like websites so much I made my own. Please make yourself at home.
 
-My website is mobile-friendly and accessible. Works best with Javascript enabled (but works fine without it too). Mainly tested on Firefox, but also tested on Chrome and Safari so it should work on basically anything.
+My website:
+* is responsive, mobile-friendly, and [accessible](posts/accessibility.html)
+* works on any web browser
+* works best with Javascript enabled
+* contains some swearing and suggestive themes, but nothing beyond a teen ESRB rating
+* is run by an adult (me!)
 
-I swear on occasion and there may be occasional suggestive themes. 
+
 
 ## Now
 
 I cleaned my room. Also remind me when I finish The Message From Deep Space to look up Akers x Bautista fanart
-
 
 December 2nd, 2026
 
