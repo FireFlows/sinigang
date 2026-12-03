@@ -71,13 +71,11 @@ The favicon is [Toss Face's rabbit face emoji](https://emojipedia.org/toss-face/
 
 ### License
 
-Do whatever you want with my code and website layout. Take a few ideas for inspiration, steal it completely, I don't care. Credit is not required but much appreciated. 
+My code is "licensed" under [CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.en); it's completely public domain. Take a few ideas for inspiration, steal it completely, commercialize it, I don't care. While it is appreciated to give credit, it's absolutely not required.
 
-As for the content of this site, you may also do basically whatever, but please credit me and link back if you're copying/pasting chunks of my writing/art.
+The content of this site is under [CC-BY-SA](https://creativecommons.org/licenses/by-sa/4.0/); you may do basically whatever as long as I'm given credit (and you allow others to do the same!). Please also link back to my website.
 
-<details><summary>Example</summary>
-
-
+<details><summary>Examples of proper credit</summary>
 
 > I am glad the warning is there, but I think more websites should strive to be accessibility-friendly even if it is annoying or ruins your aesthetic; seeing these warnings makes me honestly a bit sad.   
 >
