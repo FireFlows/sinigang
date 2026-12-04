@@ -153,6 +153,7 @@ a {
     text-decoration-style:line;
 }
 a:hover {
+    text-decoration:none;
     background-color:var(--accent); 
     color:var(--bg);  
 
