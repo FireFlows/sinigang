@@ -17,14 +17,14 @@ INSPIRED BY OBSIDIAN
     --bg: #fafafa;
     --aside: #ebebeb;
     --accent:#6632e0;
-    --bq:#71607b;
+    --bq:#594e63;
 }
 [theme="dark"]{
     --main:#f2f2f9;
     --bg: #18151b;
     --aside: #221e25;
     --accent:#8857fc;
-    --bq: #B4B4BB;
+    --bq: #b3aab9;
 }
 /* these are specifically for things that i've 
 reposted from Tumblr like my ongentoro and debitbit 
@@ -126,9 +126,8 @@ details[open] summary {
     dt{line-height:1.5rem;margin-top:8px;}
     dd{
         margin-top:8px;
-        line-height:1.75rem;
         padding-left:8px;
-        border-left: 3px solid var(--bq);
+        border-left: 2px solid var(--bq);
     }
 button {
     font-size:90%;
@@ -143,7 +142,7 @@ button:hover {
 }
 
 blockquote {
-    border-left: 3px solid var(--bq);
+    border-left: 2px solid var(--bq);
     padding-left:10px;
 }
 

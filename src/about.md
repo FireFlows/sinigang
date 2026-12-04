@@ -61,7 +61,7 @@ Nope.
 
 ### Avatar
 
-My avatar is Nurse Robot Type T. The illustration is by SuteinuA for the album SOAP.
+My avatar is my UTAU, Hanabi Shiro. I drew it myself! They have a Santa hat because it's Christmas!
 
 </span>
 

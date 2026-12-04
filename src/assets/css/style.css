@@ -126,9 +126,8 @@ details[open] summary {
     dt{line-height:1.5rem;margin-top:8px;}
     dd{
         margin-top:8px;
-        line-height:1.75rem;
         padding-left:8px;
-        border-left: 3px solid var(--bq);
+        border-left: 2px solid var(--bq);
     }
 button {
     font-size:90%;
@@ -143,7 +142,7 @@ button:hover {
 }
 
 blockquote {
-    border-left: 3px solid var(--bq);
+    border-left: 2px solid var(--bq);
     padding-left:10px;
 }
 
