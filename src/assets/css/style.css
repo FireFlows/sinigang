@@ -16,13 +16,14 @@ INSPIRED BY OBSIDIAN
     --main: #333;
     --bg: #fafafa;
     --aside: #ebebeb;
-    --accent:#825CDB;
+    --accent:#6f41da;
     --bq:#606A7B;
 }
 [theme="dark"]{
     --main:#f2f2f9;
     --bg: #18151b;
     --aside: #221e25;
+    --accent:#9B7DE3;
     --bq: #B4B4BB;
 }
 /* these are specifically for things that i've 
@@ -100,7 +101,7 @@ h1 {
 }
 h2 {
     width: fit-content;
-    border-bottom: 2px solid var(--accent);
+    border-bottom: 4px solid var(--accent);
 }
 
 details {
