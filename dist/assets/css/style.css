@@ -152,15 +152,16 @@ a {
     text-decoration-style:line;
 }
 a:hover {
-    color:var(--main);    
+    background-color:var(--accent); 
+    color:var(--bg);  
 
 }
 a:visited {
-    color:#ad36ad;
-    text-decoration-color:#ad36ad;
+    color: var(--bq);
+    text-decoration-color: var(--bq);
 }
 a:visited:hover {
-    color:var(--main);
+    color:var(--bg);
 }
 ::marker {
     color:var(--accent);
@@ -207,8 +208,9 @@ nav {
         color: var(--main);
         text-decoration:none;
     }
-    li a:hover {
+    li a:hover, li a:visited:hover {
     background-color: var(--bg);
+    color: var(--main);
 }
 
 }
