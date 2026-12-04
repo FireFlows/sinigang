@@ -163,6 +163,7 @@ a:visited {
 }
 a:visited:hover {
     color:var(--bg);
+    text-decoration:none;
 }
 ::marker {
     color:var(--accent);
