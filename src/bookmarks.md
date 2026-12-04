@@ -229,6 +229,12 @@ Games that change their answer every day and end in "-le"
 ### Misc
 <dl>
 
+<dt><a href="https://thomaswc.com/2025.html">2025</a>
+<dd>Sort 2025 things into 45 categories of 45
+
+<dt><a href="https://28awesomebugs.org/">28 Awesome Bugs</a>
+<dd>Fun bug-themed enrichment activities
+
 <dt><a href="https://www.coderelay.io/fontemon.html#player">Fontemon</a>
 <dd>The World's First Video Game in a Font. Pokemon fan game
 
@@ -256,11 +262,6 @@ Games that change their answer every day and end in "-le"
 <dt><a href="https://direkris.itch.io/you-are-jeff-bezos">You are Jeff Bezos</a>
 <dd>Text-based roleplaying game where you pretend to be Jeff Bezos and spend all his money
 
-<dt><a href="https://thomaswc.com/2025.html">2025</a>
-<dd>Sort 2025 things into 45 categories of 45
-
-<dt><a href="https://28awesomebugs.org/">28 Awesome Bugs</a>
-<dd>Fun bug-themed enrichment activities
 
 </dl>
 
