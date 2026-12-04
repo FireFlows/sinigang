@@ -3,6 +3,7 @@ title: "Bookmarks"
 layout: "main.html"
 ---
 
+
 *Also see: [UTAU resources](/utau/resources.html)*  
 *Also see: [Accessibility links](/posts/accessibility.html#links)*
 
@@ -83,7 +84,7 @@ These links are all free, have little/no ads, are browser-based, and are mobile 
 
 ### Meta
 * [Finding the Neocities "Algorithm"](https://mew151.neocities.org/cyber/neocities)
-* [r/neocities frequently asked questions and (my) answers](https://mevdik.nekoweb.org/guides/r-neocities-faq-and-my-answers) (by Mevdik)
+* [r/neocities frequently asked questions and (my) answers](https://mevdik.net/guides/r-neocities-faq-and-my-answers) (by Mevdik)
 * [Some Undocumented Neocities Mechanics](https://suboptimalism.neocities.org/writings/undocumented)
 
 ## Fun and Games
