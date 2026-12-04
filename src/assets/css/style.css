@@ -17,14 +17,14 @@ INSPIRED BY OBSIDIAN
     --bg: #fafafa;
     --aside: #ebebeb;
     --accent:#6632e0;
-    --bq:#606A7B;
+    --bq:#594e63;
 }
 [theme="dark"]{
     --main:#f2f2f9;
     --bg: #18151b;
     --aside: #221e25;
     --accent:#8857fc;
-    --bq: #B4B4BB;
+    --bq: #b3aab9;
 }
 /* these are specifically for things that i've 
 reposted from Tumblr like my ongentoro and debitbit 
@@ -155,7 +155,7 @@ a {
 }
 a:hover {
     background-color:var(--accent); 
-    color:var(--bg)  
+    color:var(--bg);  
 
 }
 a:visited {
