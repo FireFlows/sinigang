@@ -61,7 +61,7 @@ analyses. actually thoses are the only 2 for now */
   position:relative
 }
 body{
-    margin-left: 4.25rem;
+    margin-left: 2.25rem;
     margin-right:10rem;
     line-height:1.65rem;
     background-color: var(--bg);
@@ -268,14 +268,8 @@ Responsiveness
 */
 @media screen and (max-width:1300px){
     body {
-        margin-left:1.75rem;
+        margin-left:.75rem;
     }
-}
-@media screen and (max-width:1200px){
-    body {
-        margin-left:0.75rem;
-    }
-
 }
 @media screen and (max-width: 1000px) {
     /* entering "mobile mode" */
