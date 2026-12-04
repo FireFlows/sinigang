@@ -53,15 +53,26 @@
 <p>My website:</p>
 <ul>
 <li>is responsive, mobile-friendly, and <a href="posts/accessibility.html">accessible</a></li>
-<li>works best with Javascript enabled</li>
 <li>contains some swearing and suggestive themes, but nothing beyond a teen ESRB rating</li>
 <li>is run by an adult (me!)</li>
+<li>uses Javascript to:
+<ul>
+<li>display &quot;site last updated&quot; and &quot;page last updated&quot; time in the footer <span class="nomobile">and local time in the sidebar</span></li>
+<li>display the status.cafe widget</li>
+<li>display some webrings</li>
+<li>switch themes (light/dark)</li>
+<li>operate the guestbook</li>
+<li>choose a random song from my Vocaloid playlist (below)</li>
+</ul>
+</li>
 </ul>
 <p>If you're interested in keeping up with website updates, you can <a href="feed.xml">subscribe to my RSS feed</a> or <a href="https://neocities.org/site/sinigang">follow me on Neocities</a>.</p>
 <h2>Now</h2>
 <p>I cleaned my room. Also remind me when I finish The Message From Deep Space to look up Akers x Bautista fanart</p>
 <p>December 2nd, 2026</p>
 <span class="d-js-required">
+<h2>status.cafe widget</h2>
+<div id="statuscafe"><div id="statuscafe-username"></div><div id="statuscafe-content"></div></div>
 <h2>Random song from my Vocaloid playlist</h2>
 <div style=" top: 0; left: 0; width: 95%; height: 53.5vh" 
 id='player'></div>
@@ -69,11 +80,72 @@ id='player'></div>
     <button onclick="shuff_list()">Shuffle again</button>
   </div>
 <p>Plays a (randomized) song from my <a href="https://www.youtube.com/playlist?list=PLFCCsWwB4Mxk">playlist</a>. The playlist starts shuffled, but you can always click &quot;shuffle again.&quot;</p>
-<h2>status.cafe widget</h2>
-<div id="statuscafe"><div id="statuscafe-username"></div><div id="statuscafe-content"></div></div>
 </span>
+<script>
+  
+/* 
+This is not my code; I'm not good at Javascript.
+ I found it after a very long time searching 
+for something that would work. Here is a link to the code 
+and the Stack Overflow exchange I found it from:
+// https://codepen.io/jcb01/pen/ZEKpYgV 
+// https://stackoverflow.com/a/66088633
+*/ 
+
+//your playlist here
+var plist = "PLFCCsWwB4Mxk";
+
+// 2. This code loads the IFrame Player API code asynchronously.
+var tag = document.createElement("script");
+
+tag.src = "https://www.youtube.com/iframe_api";
+
+var firstScriptTag = document.getElementsByTagName("script")[0];
+firstScriptTag.parentNode.insertBefore(tag, firstScriptTag);
+
+// 3. This function creates an <iframe> (and YouTube player)
+//    after the API code downloads.
+var player;
+
+function onYouTubeIframeAPIReady() {
+  player = new YT.Player("player", {
+    playerVars: {
+      autoplay: 1,
+      enablejsapi: 1,
+      loop: 1,
+      controls: 1,
+      showinfo: 1,
+      modestbranding: 1,
+      listType: "playlist",
+      list: plist
+    },
+
+    events: {
+      onReady: onPlayerReady,
+      onStateChange: onPlayerStateChange
+    }
+  });
+}
+
+// 4. The API will call this function when the video player is ready.
+
+function onPlayerReady(event) {
+  shuff_list(); /*disable this line if you not want it to be shuffled onload*/
+  player.stopVideo(); //autoplay off doesnt work with some browsers this allows you to embed multpile players on same page not starting all at once
+}
+
+function onPlayerStateChange(event) {
+  const player = event.target;
+}
+// 5. very simple YT shuffle command.
+function shuff_list() {
+  player.setShuffle(true);
+  // starts at first video in the new list sequence. index 0
+  player.playVideoAt(0);
+}
+</script>
 <script src="https://status.cafe/current-status.js?name=fire" defer></script>
-<script src="assets/js/music.js"></script>
+
 
 	</main>
 	<footer>
@@ -82,7 +154,6 @@ id='player'></div>
 		Site last updated: <span id="wlu"></span></span>
 	</footer>
 
-<script src="/assets/js/time.js"></script>
-<script src="/assets/js/footer.js"></script>
+<script src="/assets/js/base.js"></script>
 </body>
 </html>
