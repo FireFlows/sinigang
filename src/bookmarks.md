@@ -58,7 +58,8 @@ These links are all free, have little/no ads, are browser-based, and are mobile 
 * [Responsive YouTube Shuffled Playlist Player](https://codepen.io/jcb01/pen/ZEKpYgV)
 * [slash.pages](https://slashpages.net/)
 * [Styling external links, yea or nay?](https://mina86.com/2026/styling-external-links/)
-* [w3 markup validation service](https://validator.w3.org/)
+* [The W3 Markup Validation service](https://validator.w3.org/)
+* [W3C Feed Validation Service](https://validator.w3.org/feed/)
 * [w3schools](https://www.w3schools.com/html/)
 * [Widget Star](https://widget.st)
 
