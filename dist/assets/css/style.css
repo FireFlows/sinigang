@@ -184,7 +184,7 @@ aside {
     img {
         border: 5px solid var(--aside);
     }
-    height: 750px;
+    height: 725px;
     grid-area: aside;    
     max-width:250px;
     position: sticky;
