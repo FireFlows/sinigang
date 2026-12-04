@@ -151,6 +151,7 @@ a {
     text-decoration-color: var(--accent);
     text-decoration-thickness: 2px;
     text-decoration-style:line;
+    text-underline-offset: 4px;
 }
 a:hover {
     text-decoration:none;
