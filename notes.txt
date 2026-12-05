@@ -117,10 +117,9 @@ i also really need to organize my webrings better kyuh
 	});
 
 ^ how do i make git last commit work and also have the date display correctly without thsi? hm. will have to look into this. 
+* figure out how to fix created date cuz its one day backwardsy
 
-https://magaliechetrit.com/blog/how-to-get-latest-commit-date-using-11ty/
-https://magaliechetrit.com/blog/how-to-get-latest-commit-date-using-11ty/
-https://magaliechetrit.com/blog/how-to-get-latest-commit-date-using-11ty/
-https://magaliechetrit.com/blog/how-to-get-latest-commit-date-using-11ty/
-https://magaliechetrit.com/blog/how-to-get-latest-commit-date-using-11ty/
-https://magaliechetrit.com/blog/how-to-get-latest-commit-date-using-11ty/
+https://www.w3schools.com/jsref/jsref_tolocalestring.asp
+tf is asp
+
+AND FUCK ELEVENTY THIS SHIT IS NOT SIMPLE AT ALL

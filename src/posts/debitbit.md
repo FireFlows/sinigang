@@ -326,7 +326,7 @@ are your rash.</p>
 
 他人 is spelled as *tanin* (other people), but pronounced as *hito* (people).
 
-During this part in the MV, Calogado goes ahead and circles [ご欠席](https://en.wiktionary.org/wiki/%E6%AC%A0%E5%B8%AD) (gokesseki, not attending)<sup><a href="#fn2" id="r2">[2]</a></sup> for you, in a big black marker. 
+During this part in the MV, Calogado goes ahead and circles [ご欠席](https://en.wiktionary.org/wiki/%E6%AC%A0%E5%B8%AD) (*gokesseki*, not attending)<sup><a href="#fn2" id="r2">[2]</a></sup> for you, in a big black marker. 
 
 I touched on it previously, but this is another social isolation thing. You can't attend weddings, nor can you be happy for others. 
 

@@ -14,6 +14,8 @@
 		<link>https://sinigang.neocities.org</link>
 		<description>
 		&lt;p> Happy Saturday. I fixed some things with posts/debitbit and posts/ongentoro. Stylized block quotes. Added a new link. /calogado now has a gallery instead of just me haphazardly putting images on there. DebitBit page had a lot of internal adjustments so I should be able to edit it easier now.
+
+		&lt;p> I fixed a major issue I had with the footer (but you'll never understand my pain; I don't know how to use Eleventy). Anyway, this removed some Javascript but now the dates are FUGLY again. When I just fixed it. Whatever. I'm sure I'll fix it again.
 		</description>
 		</item>
 
