@@ -5,13 +5,11 @@ date: git Last Modified
 ---
 * [Art Fight](https://artfight.net/~0430)
 * [Ko-fi](https://ko-fi.com/fire7541)
-* [Neocities site profile](https://neocities.org/site/sinigang)
 * [Tumblr](https://fire7541.tumblr.com)
 * [Twitter](https://twitter.com/fire7541)
 * [VocaDB](https://vocadb.net/profile/sinigang)
 * [realfire7541@gmail.com](mailto:realfire7541@gmail.com) 
 
 Preferred contact method: Tumblr or email  
-I also have Instagram and Discord but I don't give those out, and TBH I barely use Discord
 
 If you need to contact me but can't do it through any of the above methods you can use [my guestbook](guestbook.html)

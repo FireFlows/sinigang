@@ -287,7 +287,7 @@ This is *also* taken from the tweet in question, besides the "UTAU県警から�
 
 The idea of an "UTAU prefecture" is one that shows up frequently in avogado6's illustrations, [like in this tweet with Nurse Robot Type T and Dr. Dareka](https://x.com/avogado6_vocalo/status/1984115616224358558).
 
-<p>If you're curious, Calogado's voice lines are: <span class="npf_color_ross">はじめまして  (<i>hajimemashite</i>, nice to meet you)</span>, <span class="npf_color_ross">えへへ (</span><span class="npf_color_ross"><i>ehehe</i></span><span class="npf_color_ross">)</span>, <span class="npf_color_ross">&#12394;&#12435;&#12392; (</span><span class="npf_color_ross"><i>nanto</i></span><span class="npf_color_ross">, well&hellip;)</span>, <span class="npf_color_ross">&#12411;&#12540;&#12425; (</span><span class="npf_color_ross"><i>hoora</i></span><span class="npf_color_ross">, look)</span>, <span class="npf_color_ross">&#12405;&#12405;&#12405; (</span><span class="npf_color_ross"><i>fufufu</i></span><span class="npf_color_ross">)</span>, <span class="npf_color_ross">&#12362;&#12435;&#12370;&#12435;&#12392;&#12429; (</span><span class="npf_color_ross"><i>ongentoro</i></span><span class="npf_color_ross">)</span>.</p>
+<p>If you're curious, Calogado's voice lines are: <span class="npf_color_ross">はじめまして  (<i>hajimemashite</i>, nice to meet you)</span>, <span class="npf_color_ross">えへへ (</span><span class="npf_color_ross"><i>ehehe</i></span><span class="npf_color_ross">)</span>, <span class="npf_color_ross">なんと (</span><span class="npf_color_ross"><i>nanto</i></span><span class="npf_color_ross">, well…)</span>, <span class="npf_color_ross">ほーら (</span><span class="npf_color_ross"><i>hoora</i></span><span class="npf_color_ross">, look)</span>, <span class="npf_color_ross">ふふふ (</span><span class="npf_color_ross"><i>fufufu</i></span><span class="npf_color_ross">)</span>, <span class="npf_color_ross">おんげんとろ (</span><span class="npf_color_ross"><i>ongentoro</i></span><span class="npf_color_ross">)</span>.</p>
 
 Technically, these aren't voice lines: they're [voice *barks*](https://sarah-beaulieu.com/en/writing-barks-for-video-games), but whenever I search up the term "voice barks" I get like, 90% actual dog barking, so I'm assuming this is a very obscure term. We're going to keep using "voice lines," okay?
 
@@ -967,13 +967,13 @@ Let's all enjoy UTAU together~~
 
 <p id="fn2"><a href="#r2">[2]</a> For clarity, I'll use they/them for Calogado and he/him for Heki. <a href="https://avogado6.wixsite.com/calogado/qa"> Calogado has no pronoun preference, but Mayoi Heki uses he/him (officially)</a>.
 
-<p id="fn3"><a href="#r3">[3]</a> which exists. I was surprised at first but I guess it makes sense… YouTube has YouTube Shorts, after all. By the way, (if you don't know already,) on NND creators can leave a little message to people who like their video. When you like <a href="https://www.nicovideo.jp/watch/ss46193726">the video on NND</a>, avogado6 comments that it's a "shitty BeatMania." (&#12459;&#12473;&#12398;&#12499;&#12540;&#12488;&#12510;&#12491;&#12450;)</p>
+<p id="fn3"><a href="#r3">[3]</a> which exists. I was surprised at first but I guess it makes sense… YouTube has YouTube Shorts, after all. By the way, (if you don't know already,) on NND creators can leave a little message to people who like their video. When you like <a href="https://www.nicovideo.jp/watch/ss46193726">the video on NND</a>, avogado6 comments that it's a "shitty BeatMania." (カスのビートマニア)</p>
 
 And if you're curious about <a href="https://www.nicovideo.jp/watch/sm46062437">Ongentoro's like message</a>, it says: "At first, I had plans to make this a duet with <a href="https://avogado6.wixsite.com/calogado/caloon-001">Caloon</a>, but the adults didn't allow me to, so Mayoi Heki was sacrificed instead." (当初カローンとのデュエット予定だったが大人の許可が下りず真宵ヘキが犠牲になった)
 
 In an alternate universe, perhaps people are shipping Calogado and Caloon. Caloon is literally a folder with an eye on it, so this would be really funny. Damn, I was born in the wrong universe.
 
-<p id="fn4"><a href="#r4">[4]</a> Their name is &#12367;&#12429;&#24030; which would more accurately be Kuroshuu, but <a href="https://vocadb.net/Ar/53298">VocaDB has it as Kurosu</a>, so I'll use that instead. 
+<p id="fn4"><a href="#r4">[4]</a> Their name is くろ州 which would more accurately be Kuroshuu, but <a href="https://vocadb.net/Ar/53298">VocaDB has it as Kurosu</a>, so I'll use that instead. 
 
 
 <p id="fn5"><a href="#r5">[5]</a> I came up with that definition myself, but I really wanted to link that website since it has a lot of useful definitions and other fun UTAU stuff too.
