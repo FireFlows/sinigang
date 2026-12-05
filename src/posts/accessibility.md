@@ -9,7 +9,7 @@ tags:
 ---
 I like to browse personal websites on Neocities. But sometimes, when I click on a website, I'm shown a warning like:
 
-_This website is not mobile-friendly and never will be._   
+> This website is not mobile-friendly and never will be. 
 
 And it's great the warning is there, and I acknowledge that some websites can never be mobile-friendly no matter how hard someone tries. But the core feature of a website is its text, and (most)(personal) websites can become mobile accessible with just a few lines of code.
 

@@ -1,12 +1,9 @@
 export default function(eleventyConfig) {
-  eleventyConfig.addFilter("numCommas", function(value) {
-		return value.toLocaleString()
-	});
+  	eleventyConfig.addFilter("numCommas", function(value) {return value.toLocaleString()});
   	eleventyConfig.addPassthroughCopy("src/assets");
 	eleventyConfig.addPassthroughCopy("src/feed.xml");
 	eleventyConfig.setInputDirectory('src');
 	eleventyConfig.setOutputDirectory('dist');
-  // This will stop the default behaviour of foo.html being turned into foo/index.html
   	eleventyConfig.addGlobalData("permalink", "{{ page.filePathStem }}.html");
 }
 export const config = {

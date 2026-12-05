@@ -19,7 +19,7 @@ My favorite HTML tag is the anchor tag, so here are a bunch of anchor tags, all 
 
 ### Sites I like
 * [Aid's site](https://zhongvie.neocities.org/)
-* [Axetrax1's Calogado Dungeon](https://axetrax1.neocities.org/calogado/home)* not mobile compatible
+* [Axetrax1's Calogado Dungeon](https://axetrax1.neocities.org/calogado/home)* (not mobile compatible)
 * [Brennan's Weblog](https://brennan.day)
 * [Bechno Kid's site](https://bechnokid.com)
 * [How soon is now?](https://howsoonisnow.org/)
@@ -31,8 +31,8 @@ My favorite HTML tag is the anchor tag, so here are a bunch of anchor tags, all 
 * [Layercake](https://layercake.moe/)
 * [Nonexistent Fandoms Fandom](https://nonexistentfandomsfandom.neocities.org/index.html)
 * [nomnomnami's site](https://nomnomnami.com)
-* [Poopfart's Place](https://iizpoopfart.neocities.org/) not yet mobile compatible 
-* [reigen.moe](https://reigen.moe) flashing lights
+* [Poopfart's Place](https://iizpoopfart.neocities.org/) (not mobile compatible)
+* [reigen.moe](https://reigen.moe) (flashing lights)
 * [Skep's Place](https://skep.place/)
 * [Slushie's site](https://slushiecafe.neocities.org/)
 * [squirrelz.xyz](https://squirrelz.xyz/)

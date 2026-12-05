@@ -121,3 +121,5 @@ how tf do i make filters
 https://dev.to/psypher1/lets-learn-11ty-part-4-data-in-eleventy-6mo
 
 reverse by front matter in eleventy
+
+https://mtm.dev/eleventy-date-off-by-one-day

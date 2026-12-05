@@ -8,7 +8,7 @@ tags:
     - post
 ---
 ## My eternal promise
-All writing and code is done solely by me. All art is either done solely by me or drawn by other humans (who will be credited). 
+All writing and code is done solely by me. All art is either done solely by me or drawn by other humans (who will be credited). All ideas are mine.
 
 I will never ever ever use an AI model for any part of this website, since it's a personal project; as we all know, artificial intelligence is deeply *im*personal.
 

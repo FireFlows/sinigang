@@ -69,7 +69,11 @@ My avatar is my UTAU, Hanabi Shiro. I drew it myself! They have a Santa hat beca
 ### Colophon
 Built with [Eleventy](https://www.11ty.dev/) (and LOVE) using VSCode on a 1920 x 1200 display. 
 
-The favicon is [Toss Face's rabbit face emoji](https://emojipedia.org/toss-face/1.6/rabbit-face). I use the font Roboto for the header and Inter for the body. My website's design was inspired by brutalism and minimalism; the most important part of my website is the words written on it.
+The favicon is [Toss Face's rabbit face emoji](https://emojipedia.org/toss-face/1.6/rabbit-face). I use the font Roboto for the header and Inter for the body. 
+
+### Design
+
+Inspired by brutalism and minimalism, but I still had a little fun with it. 
 
 ### License
 
