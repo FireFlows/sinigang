@@ -1,6 +1,8 @@
 ---
 title: "Extra"
 layout: "utaumain.html"
+date: git Last Modified
+
 ---
 ## Hanabi Shiro Creation Notes
 ### Name

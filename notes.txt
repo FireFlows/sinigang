@@ -13,10 +13,6 @@ PROTECTION DO NOT ENABLE HOTLINK PROTECTION. THANKS
 
 ## to add
 
-* ## FIX DATES ##
-* page last updated should show only whwen the material was last udpated not when da layotu was last udpated
-* last updated/ created dates for posts
-
 * remove the tag post
 *default to uesr's preferred light/dark mode
 * draw self portrait for your about page
@@ -100,11 +96,6 @@ https://www.aleksandrhovhannisyan.com/blog/eleventy-build-info/
 
 https://saneef.com/blog/fix-dates-on-eleventy-rss-feeds/
 
-## Basically...
-I got as far as "oh, the reason why git Last Commit and git Created always shows today's date is because I kept rebuilding my site every time I pushed my site to Neocities (LOL)" ( at least i think )
-I am still not entirely sure how to display the dates correctly though
-Hopefully i can chop off more Javascript from my website
-
 i also really need to organize my webrings better kyuh
 	eleventyConfig.addDateParsing(function(dateValue) {
 		let localDate;
@@ -123,3 +114,10 @@ https://www.w3schools.com/jsref/jsref_tolocalestring.asp
 tf is asp
 
 AND FUCK ELEVENTY THIS SHIT IS NOT SIMPLE AT ALL
+
+https://www.aleksandrhovhannisyan.com/blog/eleventy-build-info/
+
+how tf do i make filters
+https://dev.to/psypher1/lets-learn-11ty-part-4-data-in-eleventy-6mo
+
+reverse by front matter in eleventy

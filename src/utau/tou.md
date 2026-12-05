@@ -1,6 +1,8 @@
 ---
 title: "UTAU Terms of Use"
 layout: "utaumain.html"
+date: git Last Modified
+
 ---
 
 ## What's okay

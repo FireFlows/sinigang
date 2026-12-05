@@ -1,6 +1,8 @@
 ---
 title: "Voicebanks"
 layout: "utaumain.html"
+date: git Last Modified
+
 ---
 ## <ruby>花火<rt>はなび</rt></ruby>シロ / Hanabi Shiro</h2> 
 
