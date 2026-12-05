@@ -65,7 +65,9 @@ body{
         " aside main main  "
         " . footer footer ";
     grid-template-columns: 275px 60% 10%;
-
+}
+main {
+    margin-left:1.5rem;
 }
 sup{
     line-height:1
