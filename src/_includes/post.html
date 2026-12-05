@@ -8,7 +8,7 @@
 {% set comma = joiner() %}
 {% for tag in tags -%}
 {{ comma() }} <a href="../../tags/{{ tag }}/">{{ tag }}</a></span>
-{%- endfor %} <br> Posted: {{ page.date.toDateString() }} <br> Updated: {{ updated }}<br>{{ wordCount | numCommas }} words<hr>
+{%- endfor %} <br> Posted: {{ page.date.toDateString() }} <br>{{ wordCount | numCommas }} words<hr>
 </p>
 <article>
 	{{ content | safe }}
