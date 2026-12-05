@@ -26,6 +26,7 @@ My favorite HTML tag is the anchor tag, so here are a bunch of anchor tags, all 
 * [Ismail's website](https://ismile.neocities.org/)
 * [jb's site](https://jbc.lol)
 * [John Doe's page](https://john-doe.neocities.org/)
+* [Kalechips](https://kalechips.net/)
 * [Layercake](https://layercake.moe/)
 * [Nonexistent Fandoms Fandom](https://nonexistentfandomsfandom.neocities.org/index.html)
 * [nomnomnami's site](https://nomnomnami.com)
