@@ -6,6 +6,7 @@ var xhttp = new XMLHttpRequest();
     if (this.readyState == 4 && this.status == 200) {
       var site_data = JSON.parse(this.responseText);
 	  const websiteUpdate = new Date(site_data.pushed_at).toLocaleString([],{
+        
         timeZoneName: "short"
 	  })
 	  document.getElementById("wlu").innerHTML = websiteUpdate;
