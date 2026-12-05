@@ -14,7 +14,7 @@ And it's great the warning is there, and I acknowledge that some websites can ne
 
 It really isn't as impossible as you might think. It's the same with accessibility in general: a global language attribute, alt text, and semantic HTML, are incredibly easy to add to your website. Websites are accessible by default!
 
-Making my website accessible to as many people as possible is one of my top priorities, in a world where [most websites are not accessible to disabled users](https://webaim.org/projects/million/). 
+Despite that fact, [most websites are not accessible to disabled users](https://webaim.org/projects/million/). I might be just a drop in the bucket
 
 ## Accessibility and me
 

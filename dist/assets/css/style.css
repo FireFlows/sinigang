@@ -53,8 +53,6 @@ https://coolors.co/generate
 .skip-to-content-link:focus {
     top: 0;
 }
-
-
 header{
     grid-area:header;
     background-color: var(--bg);
@@ -172,7 +170,6 @@ li {
 main {
     grid-area: main;
 }
-
 aside {
     img {
         border: 5px solid var(--aside);
@@ -258,10 +255,9 @@ Responsiveness
         "footer";
   }
   aside {
-    min-height:70px;
     max-width:100%;
     position:initial;
-    height:15vh;
+    height:110%;
     ul {       
         gap: 7px;
         font-size:1.25rem;
@@ -286,11 +282,6 @@ Responsiveness
   .showmobile {
     display: contents;
   }
-}
-@media screen and (max-width:950px){
-    aside {
-        height:110%;
-    }
 }
 @media screen and (max-width: 500px) {
     /*phone sizes and such*/
