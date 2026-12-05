@@ -1,7 +1,7 @@
 ---
 title: "Extensive Ongentoro Overanalysis"
 layout: "post.html"
-date: 2026-11-16
+date: git Created
 updated: 2026-12-05
 tags:
     - translation

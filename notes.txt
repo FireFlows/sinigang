@@ -17,6 +17,7 @@ PROTECTION DO NOT ENABLE HOTLINK PROTECTION. THANKS
 * page last updated should show only whwen the material was last udpated not when da layotu was last udpated
 * last updated/ created dates for posts
 
+*default to uesr's preferred light/dark mode
 * draw self portrait for your about page
 * buy custom domain sinigang.net ?
 * get custom domain utau.sinigang.net ?
@@ -95,3 +96,10 @@ https://karlynelson.com/posts/how-to-handle-dates-in-11ty/
 https://meiert.com/blog/eleventy-git-last-modified/
 
 https://saneef.com/blog/fix-dates-on-eleventy-rss-feeds/
+
+## Basically...
+I got as far as "oh, the reason why git Last Commit and git Created always shows today's date is because I kept rebuilding my site every time I pushed my site to Neocities (LOL)" ( at least i think )
+I am still not entirely sure how to display the dates correctly though
+Hopefully i can chop off more Javascript from my website
+
+i also really need to organize my webrings better kyuh
