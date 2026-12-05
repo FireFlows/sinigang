@@ -1,7 +1,6 @@
 ###################################
 WELCOME TO MY NOTES.txt
 This is a very extensive collection of links to websites that interest me. I love collecting links.
-Please also see src/links.html and src/utau/resources.html and /src/posts/accessibility.html for more links
 Additionally it is the house of a to do list for this website
 I don't use my actual notes app on my phone or anything so this is the next best thing
 Thanks for viewing
@@ -55,6 +54,8 @@ https://hndrline.gg8473.com/fanlisting/
 https://digishellvtuber.neocities.org/
 https://moogleboogles.neocities.org
 https://komaeda.neocities.org/
+
+paracosm
 https://tofutush.neocities.org/about/
 https://numbersstory.com/
 
@@ -63,9 +64,6 @@ https://www.kingdomofloathing.com/
 
 About making an rss feed
 https://aboutfeeds.com/
-https://www.reddit.com/r/rss/comments/xl7f7r/how_do_i_create_a_rss_feed_from_my_own_website/
-https://sqvrltastic.art/writing/full-guide-to-rss/
-https://kevincox.ca/2022/05/06/rss-feed-best-practices/
 
 <?xml-stylesheet href="/assets/styles.xslt" type="text/xml"?>
 
@@ -96,3 +94,8 @@ https://btxx.org/posts/planning-ahead/
 https://changemymind.neocities.org/expires
 https://heart143.love-dissection.cc/pages/2026/12/04/linkshake-1
 https://brisray.com/web/webring-list.htm
+
+https://dev.to/iarehilton/dates-in-11ty-used-in-templates-9md
+https://code.mendhak.com/eleventy-satisfactory/set-date-of-post/
+Y;all...DebitBit Calogado-chan too erotic...Euuuehhh...*nosebleeds everywhere*
+https://www.11ty.dev/docs/dates/

@@ -6,29 +6,6 @@ var xhttp = new XMLHttpRequest();
     if (this.readyState == 4 && this.status == 200) {
       var site_data = JSON.parse(this.responseText);
 	  const websiteUpdate = new Date(site_data.pushed_at).toLocaleString([],{
-		/* 
-		NOTE:
-		By default, time is displayed HH:MM:SS.
-		However, the "website last updated" script 
-		gets data from GitHub, while "page last updated"
-		gets data from Neocities.
-		
-		The "deploy to neocities" script 
-		(.github/workflows/deploy.yml) always runs after
-		the GitHub repo is updated, so the time always 
-		shows that the page was updated a few seconds 
-		after the GitHub repo, which makes no sense.
-		My "solution" to this is just hiding the seconds
-		from the date.
-
-		For some reason, calling the Neocities API does not work,
-		so I have to call the GitHub repository for my website instead.
-		Like I tried and it really doesn't work.
-		But I'm bad at Javascript and CSS and HTML so
-		if you found out a solution that works
-		you can let me know
-		- Fire
-		*/
 		hour12: true,
 		weekday: "short",
 		hour:'2-digit',

@@ -1,7 +1,6 @@
 ---
 title: "Extensive DebitBit Overanalysis"
 layout: "post.html"
-date: 2026-11-20
 tags: 
     - translation
     - post
@@ -54,7 +53,7 @@ The composition is strange and exactly the kind of music that I love to listen t
 
 There's a lack of color, like in Ongentoro, with black, white (more of an off-white blue-greenish color), and red being the only colors used. It fits the song. After all, <span class="npf_color_pheobe">red </span>is the color of blood!
 
-One word that I'd use to describe both the song and music video is grotesque. On [VocaDB(https://vocadb.net/S/1021885)], one of the tags for DebitBit is "[eroguro](https://vocadb.net/T/4753/ero-guro)." I get this tag. The video is a little erotic.
+One word that I'd use to describe both the song and music video is grotesque. On [VocaDB](https://vocadb.net/S/1021885), one of the tags for DebitBit is "[eroguro](https://vocadb.net/T/4753/ero-guro)." I get this tag. The video is a little erotic.
 
 And that's the reason why everyone has been freaking out about Calogado (Yamai) online. They're super sexy and [dosukebe](https://en.wiktionary.org/wiki/%E5%8A%A9%E3%81%91%E5%B9%B3#Japanese)<sup><a href="#fn1" id="r1">[1]</a></sup>. A *dosukebe nurse*, if you will. 
 
