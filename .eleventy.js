@@ -10,17 +10,7 @@ export default function(eleventyConfig) {
 	eleventyConfig.setOutputDirectory('dist');
   // This will stop the default behaviour of foo.html being turned into foo/index.html
   eleventyConfig.addGlobalData("permalink", "{{ page.filePathStem }}.html");
-	eleventyConfig.addDateParsing(function(dateValue) {
-		let localDate;
-		if(dateValue instanceof Date) { // and YAML
-			localDate = DateTime.fromJSDate(dateValue, { zone: "utc" }).setZone(TIME_ZONE, { keepLocalTime: true });
-		} else if(typeof dateValue === "string") {
-			localDate = DateTime.fromISO(dateValue, { zone: TIME_ZONE });
-		}
-		return localDate;
-	});
 }
-
 export const config = {
 	markdownTemplateEngine: 'njk',
 	htmlTemplateEngine: 'njk',

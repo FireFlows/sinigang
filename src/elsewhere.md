@@ -1,6 +1,7 @@
 ---
 title: "Elsewhere"
 layout: "main.html"
+date: Last Modified
 ---
 * [Art Fight](https://artfight.net/~0430)
 * [Ko-fi](https://ko-fi.com/fire7541)

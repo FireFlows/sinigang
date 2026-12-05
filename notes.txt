@@ -25,8 +25,6 @@ but is then reminded about the philosophy behind brutalist web design
 * # header links
 * couldn't i reformat the <nav> so it only uses <nav> and nav a for css styling like
 * figure out a better way to do last updated that does not reset every time i try to update bast.html
-https://www.11ty.dev/docs/dates/
-https://www.raymondcamden.com/2020/02/06/adding-a-last-edited-field-to-eleventy
 
 Desperately need to fix sorting in /posts because wtf is this seriously what is this HOW DO YOU FIX IT
 
@@ -95,7 +93,10 @@ https://changemymind.neocities.org/expires
 https://heart143.love-dissection.cc/pages/2026/12/04/linkshake-1
 https://brisray.com/web/webring-list.htm
 
-https://dev.to/iarehilton/dates-in-11ty-used-in-templates-9md
-https://code.mendhak.com/eleventy-satisfactory/set-date-of-post/
-Y;all...DebitBit Calogado-chan too erotic...Euuuehhh...*nosebleeds everywhere*
+
+
+
+    
 https://www.11ty.dev/docs/dates/
+https://www.raymondcamden.com/2020/02/06/adding-a-last-edited-field-to-eleventy
+https://karlynelson.com/posts/how-to-handle-dates-in-11ty/

@@ -5,6 +5,7 @@ pagination:
   alias: tag
   filter: ['all', 'post',]
 permalink: /tags/{{ tag }}/
+date: Last Modified
 ---
 {% extends "base.html" %}
 {% block content %}

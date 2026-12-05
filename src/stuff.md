@@ -1,6 +1,7 @@
 ---
 title: "Web Stuff"
 layout: "main.html"
+date: Last Modified
 ---
 Anything that isn't words. IDK. I'll think more about how to sort this later but for now this is how it is 
 
