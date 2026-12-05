@@ -82,29 +82,33 @@ kitanai kotoba no shiseki ga torenai nee</i></p>
 Okay, keep your mouth agape.<br>
 I can't scrape tartar off dirty words you say, eh?</p>
 
-<p>I wanted to see if l I could keep the flow and meaning intact, so I've <b>tried my best</b> to make it work as well in English as it does in Japanese. </p>
-<p>For example, to preserve flow, <a href="https://en.wiktionary.org/wiki/eh#Interjection">I've made Calogado Canadian</a>. Us Americans can't always be the center (or should I say centre?) of attention.</p>
-<p>The font in DebitBit is kind of strange, and it makes 歯 look like the <a href="https://en.wikipedia.org/wiki/Ky%C5%ABjitai">archaic kanji (kyuujitai form)</a>齒. </p>
-<p>Both are pronounced the same and mean the same thing (tooth). 齒 is still used in Chinese (both traditional and simplified; simplification is different in Japan and China).</p>
+I wanted to see if l I could keep the flow and meaning intact, so I've **tried my best** to make it work as well in English as it does in Japanese.
 
-<img src="https://64.media.tumblr.com/324122280caff442391e0c0e479ffd33/c0f4117360640ed5-6f/s1280x1920/c4fa0ea991dfde57277e38913cf79c04a4412683.pnj">
+For example, to preserve flow, I've [made Calogado Canadian](https://en.wiktionary.org/wiki/eh#Interjection). Us Americans can't always be the center (or should I say centre?) of attention.
+
+The font in DebitBit is kind of strange, and it makes 歯 look like the [archaic kanji (kyuujitai form)](https://en.wikipedia.org/wiki/Ky%C5%ABjitai) 齒.
+
+Both are pronounced the same and mean the same thing (tooth). 齒 is still used in Chinese (both traditional and simplified; simplification is different in Japan and China).
+
+![Calogado inspects your mouth with the old teeth kanji visible in the background](/assets/img/debitbit/caloteeth.jpg)
 
 This song is about bad habits/addictions. More specifically, it's about how they break down your body and mental state to the point of no return. Calogado's simultaneously your nurse and a representation of your addictions/bad habits taking control of your life.
 
 While some things listed in this song aren't addictive, just bad for you, I'll use "addiction" as a shorthand.
 
-<p>The reason you (I'm going to say "you" are the guy shackled to the bed) are in the hospital is because you are recovering from addiction. You're shackled to the bed, like how people are "shackled" to their addictions.
+The reason you (I'm going to say "you" are the guy shackled to the bed) are in the hospital is because you are recovering from addiction. You're shackled to the bed, like how people are "shackled" to their addictions.
 
 Money is used as a metaphor for your health. So a "debit," here, is something that costs you your health.
 
-While the song has a sickness/illness theme, you aren't actually (that) sick. <a href="https://www.youtube.com/watch?v=7O9PFfabVkk&amp;lc=UgwkLz_YSzbgFtz7yaN4AaABAg">As one commenter says</a>
+While the song has a sickness/illness theme, you aren't actually (that) sick. <a href="https://www.youtube.com/watch?v=7O9PFfabVkk&amp;lc=UgwkLz_YSzbgFtz7yaN4AaABAg">As one commenter says</a>:
 
-<img src="https://64.media.tumblr.com/5be737888208b3aa727dd2fd368b2802/c0f4117360640ed5-02/s1280x1920/100e775b184d772225990aff0367aab95c5abb78.pnj">
+![YouTube comment in Japanese](/assets/img/debitbit/comment1.jpg)
 
 > ずっと病院のベッドにいる主人公に咳以外の病気要素？が見つからないのが、「些細なことで休む権利がほしい(または些細なことをおおごとにする)」みたいな感じがあって、個人的にはとても面白いなと感じた。 
 
-<p><i>The bed-bound protagonist doesn't seem to have any other illness besides a cough, so the "I want the right to rest for trivial things (or to make a huge deal out of trivialities)" sort of feeling, personally I found it very interesting.</i></p>
-<p><span class="npf_color_ross">I can't scrape tartar off dirty words you say, eh?</span> is Calogado saying "your words can never be taken back once you say them." (Tartar can easily be removed by a dentist, but memories? not so easily!) If you've ever been alive, you'll know addicts tend to lie and say hurtful things.</p>
+*The bed-bound protagonist doesn't seem to have any other illness besides a cough, so the "I want the right to rest for trivial things (or to make a huge deal out of trivialities)" sort of feeling, personally I found it very interesting.*
+
+<span class="npf_color_ross">I can't scrape tartar off dirty words you say, eh?</span> is Calogado saying "your words can never be taken back once you say them." (Tartar can easily be removed by a dentist, but memories? not so easily!) If you've ever been alive, you'll know addicts tend to lie and say hurtful things.
 
 <p class="npf_color_ross">
 はーい遠く見てー<br>
@@ -118,12 +122,14 @@ kanashii genjitsu choukushi dekitenai nee</i></p>
 Okay, look far away.<br>
 You can't gaze at your pitiful reality, eh?</p>
 
-<p>The font makes &#35222; look like &#35222;. This is another older variant of the same kanji.</p>
+<p>The font makes 視 look like 視. This is another older variant of the same kanji.</p>
 
-<img src="https://64.media.tumblr.com/d480199a131c29820e5686e2f46c44dd/c0f4117360640ed5-29/s1280x1920/cb6d396a61d0562c916b23610955bb6464ccb4b3.pnj">
+![Calogado points to a blurry "reality" with a pointer. Text above them shows the older variant kanji.](/assets/img/debitbit/caloreality.jpg)
 
-<p>If you can't make out the text on the eye test, it's &#29694;&#23455; (<i>genjitsu</i>, reality).</p>
-<p>Dissociation from reality is another theme of this song that's shown through its lyrics, composition, and music video. Even the font is weird!</p>
+If you can't make out the text on the eye test, it's 現実 (*genjitsu*, reality).
+
+Dissociation from reality is another theme of this song that's shown through its lyrics, composition, and music video. Even the font is weird!
+
 <p><span class="npf_color_ross">&#12399;&#12540;&#12356;&#25163;&#38283;&#12356;&#12390;&#12540;</span><br><span class="npf_color_ross"><i>&#12473;&#12510;&#12507;&#12392;&#23396;&#29420;&#12434;&#25569;&#12387;&#12390;&#38626;&#12373;&#12394;&#12356;&#12397;&#65374;</i></span></p>
 <p><i><span class="npf_color_ross">haai te hiraitee</span></i><br><i><span class="npf_color_ross">sumaho to kodaku o nigitte hanasenai nee</span></i><br><br><span class="npf_color_ross">Okay, open your hands.</span><br><span class="npf_color_ross">Your phone and loneliness are held and won't separate, eh?</span></p>
 <p>Phones make you lonely despite being made to connect people. Many people also have a phone addiction, so they can't separate themselves from their phones. <strike>I'm addicted to my laptop, which is different.</strike></p>
@@ -170,22 +176,40 @@ You can't gaze at your pitiful reality, eh?</p>
 <p><span class="npf_color_ross">&#12399;&#12540;&#12356;&#32771;&#12360;&#12390;&#12540;</span><br><span class="npf_color_ross">&#21069;&#20511;&#20581;&#24247;&#36820;&#21364;&#32771;&#12360;&#12390;&#65374;</span><br><br><span class="npf_color_ross"><i>haai kangaetee</i></span><br><span class="npf_color_ross"><i>maegari kenkou henkyaku kangaetee</i></span></p>
 <p><span class="npf_color_ross">Okay, go and contemplate</span><br><span class="npf_color_ross">Contemplate getting an advance on your health</span></p>
 <p>The dictionary will tell you &#21069;&#20511; is <i>zenshaku, </i>and normally that's true, but it's pronounced like <i>maegari </i>here. In other words, it's pronounced as if it was written &#21069;&#20511;&#12426;.</p>
-<p>Obviously, you can't get an advance on your health. Calogado's teasing you for not taking good care of your body.</p>
+
+Obviously, you can't get an "advance on your health." Calogado's teasing you for not taking good care of your body.
+
 <p><a href="https://www.youtube.com/watch?v=7O9PFfabVkk&amp;lc=UgwVYXmg77IWE5whcpB4AaABAg&amp;pp=0gcJCSIANpG00pGi">Here's an interesting comment that I saw</a>:</p>
 <img src="https://64.media.tumblr.com/6b7c322fb42d2a08293b7ba034032209/c0f4117360640ed5-2e/s1280x1920/87ac141f4e6bd2b25ace7450d88fe1c5538b15bc.pnj">
-<blockquote class="npf_indented"><p>&#12487;&#12499;&#12483;&#12488;&#12399;&#37504;&#34892;&#21475;&#24231;&#12394;&#12393;&#12398;&#12300;&#24341;&#12365;&#33853;&#12392;&#12375;&#12301;&#12289;&#12499;&#12483;&#12488;&#12399;&#12300;&#26368;&#23567;&#21336;&#20301;&#12301;&#12434;&#24847;&#21619;&#12375;&#12390;&#12390; &#12300;&#20581;&#24247;&#12434;&#21069;&#20511;&#12375;&#12390;&#29983;&#12365;&#12390;&#12356;&#12427;&#29366;&#24907;&#12364;&#12356;&#12378;&#12428;&#21475;&#24231;&#12363;&#12425;&#24341;&#12365;&#33853;&#12392;&#12373;&#12428;&#12427;&#12301;&#12387;&#12390;&#24863;&#12376;&#12391;<a href="https://www.youtube.com/watch?v=7O9PFfabVkk&amp;t=65s">1:05</a>&#12398;&#27468;&#35422;&#12395;&#12354;&#12387;&#12390;&#12390;&#22909;&#12365;</p>
-</blockquote>
-<p><i>A "debit" is a withdrawal from a bank account, and "bit" is "the smallest amount," so I like the lyrics' feeling at 1:05 of "living by borrowing health will eventually put your account into debt."</i></p>
-<p>Health is money, your account is your life...and "debt" is death. You'll die if you keep indulging yourself. Even small amounts add up. Something like that.</p>
+
+> デビットは銀行口座などの「引き落とし」、ビットは「最小単位」を意味してて 「健康を前借して生きている状態がいずれ口座から引き落とされる」って感じで[1:05](https://www.youtube.com/watch?v=7O9PFfabVkk&t=65s)の歌詞にあってて好き
+
+*A "debit" is a withdrawal from a bank account, and "bit" is "the smallest amount," so I like the lyrics' feeling at 1:05 of "living by borrowing health will eventually put your account into debt."*
+
+Health is money, your account is your life...and "debt" is death. You'll die if you keep indulging yourself. Even small amounts add up. Something like that.
+
 <img src="https://64.media.tumblr.com/9263c98223a691542ea8b2920d0b098e/c0f4117360640ed5-98/s1280x1920/ec5430ef08030e0d2f1eca9680df337526f9222b.pnj">
-</div>
-<p>(This is 1:05, by the way.)</p>
-<p><span class="npf_color_ross">&#20182;&#20154;&#12398;&#24341;&#12365;&#20986;&#29289;</span><br><span class="npf_color_ross">&#21531;&#12398;&#21561;&#12365;&#20986;&#29289;</span></p>
-<p><span class="npf_color_ross"><i>hito no hikidemono</i></span><br><span class="npf_color_ross"><i>kimi no fukidemono</i></span></p>
-<p><span class="npf_color_ross">People's wedding favors</span><br><span class="npf_color_ross">are your rash.</span></p>
-<p>&#20182;&#20154; is spelled as <i>tanin</i> (other people), but pronounced as <i>hito</i> (people).</p>
-<p>During this part in the MV, Calogado goes ahead and circles<a href="https://en.wiktionary.org/wiki/%E6%AC%A0%E5%B8%AD"> &#12372;&#27424;&#24109;</a> (<i>gokesseki</i>, not attending)* for you. </p>
-<p>I touched on it previously, but this is another social isolation thing. You can't attend weddings, nor can you be happy for others. </p>
+
+(This is 1:05, by the way.)
+
+<p class="npf_color_ross">
+他人の引き出物<br>
+君の吹き出物</p>
+
+<p class="npf_color_ross"><i>
+hito no hikidemono<br>
+kimi no fukidemono</i></p>
+
+<p class="npf_color_ross">
+People's wedding favors<br>
+are your rash.</p>
+
+他人 is spelled as *tanin* (other people), but pronounced as *hito* (people).
+
+During this part in the MV, Calogado goes ahead and circles [ご欠席](https://en.wiktionary.org/wiki/%E6%AC%A0%E5%B8%AD) (gokesseki, not attending)* for you. 
+
+I touched on it previously, but this is another social isolation thing. You can't attend weddings, nor can you be happy for others. 
+
 <img src="https://64.media.tumblr.com/c30fb3fdfb4cb2200939f8e87c5db67b/c0f4117360640ed5-5e/s500x750/cbe125698f8f80f3250f27f4a8cde28a849dc311.pnj">
 
 <p>*ご (go) or お (<i>o</i>) before a word (御 in kanji for both) <a href="https://en.wikipedia.org/wiki/Honorific_speech_in_Japanese#Honorific_prefixes"> just makes the word more formal</a>.</p>
@@ -291,11 +315,11 @@ you hate those, right? Hey. You hate those, right?</p>
 「splurging, gambling, efficiency, vultures, strong people, honor, justice, destruction」<br>
 (You love those, right? Hey. You like those, right?)</p>
 
-養生 (<i>youjou</i>, taking care of one's health) is pronounced here as ようせい (<i>yousei</i>) which has<a href="https://en.wiktionary.org/wiki/%E3%82%88%E3%81%86%E3%81%9B%E3%81%84"> multiple different definitions</a>, but I'd say "positive" is the most likely one (as in "positive result").
+養生 (*youjou*, taking care of one's health) is pronounced here as ようせい (*yousei*) which has [multiple different definitions](https://en.wiktionary.org/wiki/%E3%82%88%E3%81%86%E3%81%9B%E3%81%84), but I'd say "positive" is the most likely one (as in "positive result").
 
 ぬ is an archaic way of negating, so I used "shan't" here.
 
-In Japanese, the word <a href="https://ja.wiktionary.org/wiki/%E3%83%8F%E3%82%A4%E3%82%A8%E3%83%8A">hyena</a> can be used to mean "a person who swarms around defenseless people or organizations to use them for profit." Vulture is a similar word (they're both animals!) that conveys a similar meaning in English.
+In Japanese, the word [hyena](https://ja.wiktionary.org/wiki/%E3%83%8F%E3%82%A4%E3%82%A8%E3%83%8A) can be used to mean "a person who swarms around defenseless people or organizations to use them for profit." Vulture is a similar word (they're both animals!) that conveys a similar meaning in English.
 
 Even though you quit, it's too late (<span class="npf_color_ross">a positive result too late</span>). You've already dug your own grave: your mental state is exhausted, and you can't continue further.
 
