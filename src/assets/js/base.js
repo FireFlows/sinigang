@@ -6,13 +6,7 @@ var xhttp = new XMLHttpRequest();
     if (this.readyState == 4 && this.status == 200) {
       var site_data = JSON.parse(this.responseText);
 	  const websiteUpdate = new Date(site_data.pushed_at).toLocaleString([],{
-		hour12: true,
-		weekday: "short",
-		hour:'2-digit',
-		minute:"2-digit",
-		month:"short",
-		day:"numeric",
-		year:"numeric"
+	
 	  })
 	  document.getElementById("wlu").innerHTML = websiteUpdate;
 
@@ -21,20 +15,6 @@ var xhttp = new XMLHttpRequest();
   
   xhttp.open("GET", "https://api.github.com/repos/FireFlows/sinigang", true);
   xhttp.send();
-/* 
-Page last updated 
-*/
-const pageUpdate = new Date(document.lastModified).toLocaleString([],{
-	hour12: true,
-	weekday:"short",
-	hour:"2-digit",
-	minute:"2-digit",
-	month:"short",
-	day:"numeric",
-	year:"numeric",
-});
-document.getElementById("lu").innerHTML = pageUpdate;
-
 // Thank you to https://squirrelz.xyz/ for letting me steal.
 // Basically, all I did was change the timezones.
 
@@ -87,4 +67,4 @@ function getTime() {
 
 setTheme();
 getTime();
-setInterval(getTime, 10000);
+setInterval(getTime, 20000);

@@ -1,5 +1,3 @@
-import { DateTime } from "luxon";
-const TIME_ZONE = "America/New_York";
 export default function(eleventyConfig) {
   eleventyConfig.addFilter("numCommas", function(value) {
 		return value.toLocaleString()

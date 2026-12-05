@@ -17,6 +17,7 @@ PROTECTION DO NOT ENABLE HOTLINK PROTECTION. THANKS
 * page last updated should show only whwen the material was last udpated not when da layotu was last udpated
 * last updated/ created dates for posts
 
+* remove the tag post
 *default to uesr's preferred light/dark mode
 * draw self portrait for your about page
 * buy custom domain sinigang.net ?
@@ -94,6 +95,8 @@ https://www.11ty.dev/docs/dates/
 https://www.raymondcamden.com/2020/02/06/adding-a-last-edited-field-to-eleventy
 https://karlynelson.com/posts/how-to-handle-dates-in-11ty/
 https://meiert.com/blog/eleventy-git-last-modified/
+https://magaliechetrit.com/blog/how-to-get-latest-commit-date-using-11ty/
+https://www.aleksandrhovhannisyan.com/blog/eleventy-build-info/
 
 https://saneef.com/blog/fix-dates-on-eleventy-rss-feeds/
 
@@ -112,3 +115,12 @@ i also really need to organize my webrings better kyuh
 		}
 		return localDate;
 	});
+
+^ how do i make git last commit work and also have the date display correctly without thsi? hm. will have to look into this. 
+
+https://magaliechetrit.com/blog/how-to-get-latest-commit-date-using-11ty/
+https://magaliechetrit.com/blog/how-to-get-latest-commit-date-using-11ty/
+https://magaliechetrit.com/blog/how-to-get-latest-commit-date-using-11ty/
+https://magaliechetrit.com/blog/how-to-get-latest-commit-date-using-11ty/
+https://magaliechetrit.com/blog/how-to-get-latest-commit-date-using-11ty/
+https://magaliechetrit.com/blog/how-to-get-latest-commit-date-using-11ty/

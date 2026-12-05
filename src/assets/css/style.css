@@ -27,7 +27,7 @@ https://coolors.co/generate
     color: #d48429;
 }
 .npf_color_ross {
-    color: #1ebe46;
+    color: #21c54a;
 }
 .npf_color_rachel {
     color: #299bc9;
@@ -141,14 +141,15 @@ button:hover {
 blockquote {
     border-left: 5px solid var(--bq);
     background-color: var(--aside);
-    padding: 5px 20px 5px 20px;
+    padding: 8px 20px 8px 20px;
+    margin-left:30px;
     width:fit-content;
 }
 
 a {
     color: var(--accent);
     text-decoration: var(--accent) underline 2px;
-    text-underline-offset: 4px;
+    text-underline-offset: 3px;
 }
 a:hover {
     background-color:var(--accent); 
@@ -183,10 +184,9 @@ aside {
     text-align: center;
     top:1rem;
     background-color: var(--aside);
-}
+} 
 nav {    
     font-weight:600;
-    
     ul {
         list-style-type: none;
         padding:0;
