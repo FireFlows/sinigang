@@ -173,8 +173,6 @@ So, we've already established something here: Calogado's the sea witch, and Heki
 
 While Ariel doesn't know Ursula is stalking her, Heki is well aware he's being stalked by Calogado. Interestingly, like Ursula, Calogado also has a mole on the right side of their face. This could mean nothing.
 
-![An image of Ursula and Calogado side-by-side. Both their moles are circled in red. I've written "is it worth it!?"](/assets/img/ongentoro/isitworthit.jpg)
-
 <p class="npf_color_rachel">
 来ないで！<br>
 そうやって押しかけて<br>  
@@ -270,21 +268,21 @@ This whole segment is a reference to [a tweet on avogado6's vocalsynth account](
 
 Calogado's saying the "Won't you become an UTAU, too? / … / How's this design?" part; the text below them is "<span class="npf_color_pheobe">The Ongentoro youkai is always after you!</span>" and the text below that is "<span class="npf_color_pheobe">let </span><span class="npf_color_monica">yourself </span><span class="npf_color_ross">be </span><span class="npf_color_rachel">tricked </span><span class="npf_color_niles">by </span><span class="npf_color_chandler">it </span><span class="npf_color_pheobe">(</span><span class="npf_color_monica">but </span><span class="npf_color_ross">not </span><span class="npf_color_rachel">too </span><span class="npf_color_niles">much</span><span class="npf_color_chandler">)</span><span class="npf_color_pheobe">!</span>" So, once again, Calogado's being portrayed as an Ongentoro youkai.
 
-<p>That tweet's a bit old, now. I wonder how long Ongentoro's been cooking. Has avogado6 had this idea for a year? or did they just think referencing a tweet they made was funny? Is Hasegawa Maigo the unnamed Voca-P here!? (<a href="https://x.com/hourouhekiheki/status/1901695391919415386">That might be true, since Mayoi Heki was conceptualized before that tweet.</a> In December 2025, <a href="https://x.com/avogado6_vocalo/status/2000891601623883903">Mayoi Heki's recording had been completed</a>, so it took around nine months, like a pregnancy.)</p>
-<p>I am inclined to say, honestly, that it is a possibility avogado6 was already thinking about Ongentoro even as early back as April 2025. </p>
-<p>In the background of this part, there's some text scrolling horizontally (what I like to call "<a href="https://en.wikipedia.org/wiki/Marquee_element">marqueeing</a>") behind Calogado: </p>
+That tweet's a bit old, now. I wonder how long Ongentoro's been cooking. Has avogado6 had this idea for a year? or did they just think referencing a tweet they made was funny? Is Hasegawa Maigo the unnamed Voca-P here!? 
+
+I mean, maybe. Mayoi Heki [was conceptualized before that tweet (at least before March 2025)](https://x.com/hourouhekiheki/status/1901695391919415386), after all. In December 2025, [Heki's recording had been completed](https://x.com/avogado6_vocalo/status/2000891601623883903), so conceptulization to recording took around nine months. Honestly, I'm inclined to believe it isn't coincidence.
+
+In the background of this part, there's some text scrolling horizontally (what I like to call "<a href="https://en.wikipedia.org/wiki/Marquee_element">marqueeing</a>") behind Calogado:
 
 > UTAU県警からお知らせ　  
-ギ○ファイル便 ・g○○gle drive・Dropb○xなどでWAV送れは詐欺です！※場合に寄ります　   
-勧誘に注意しましょう！
+> ギ○ファイル便 ・g○○gle drive・Dropb○xなどでWAV送れは詐欺です！※場合に寄ります　   
+> 勧誘に注意しましょう！
 
-This is *also* taken from the tweet in question, besides the "UTAU県警からお知らせ" part, which is new!
+*Announcement from UTAU Prefectural police:*   
+*Sending .wav files via Gigafile-bin<sup><a href="#fn6" id="r6">[6]</a></sup>, Google Drive, Dropbox, etc., is a scam! (on a case-by-case basis)*    
+*Let's exercise caution around solicitations!*
 
-Here's my translation:
-
-> Announcement from UTAU Prefectural police:  
-Sending .wav files via Gigafile-bin<sup><a href="#fn6" id="r6">[6]</a></sup>, Google Drive, Dropbox, etc., is a scam! (on a case-by-case basis)  
-Let's exercise caution around solicitations!
+This is *also* taken from the tweet in question, besides the "UTAU県警からお知らせ" (announcement from UTAU Prefectural police) part, which is new!
 
 The idea of an "UTAU prefecture" is one that shows up frequently in avogado6's illustrations, [like in this tweet with Nurse Robot Type T and Dr. Dareka](https://x.com/avogado6_vocalo/status/1984115616224358558).
 
@@ -791,7 +789,7 @@ fueeen</i></p>
 <p class="npf_color_rachel">
 Nooo!</p>
 
-<p>If you're curious, the voice lines are: <span class="npf_color_ross">やっほー (</span><span class="npf_color_ross"><i>yahhoo</i></span><span class="npf_color_ross">, hey!)</span>, <span class="npf_color_ross">かくにん (</span><span class="npf_color_ross"><i>kakunin</i></span><span class="npf_color_ross">, confirmation)</span>, <span class="npf_color_ross">むむむ (</span><span class="npf_color_ross"><i>mumumu</i></span><span class="npf_color_ross">)</span>, <span class="npf_color_ross">どれどれ  (</span><span class="npf_color_ross"><i>doredore</i></span><span class="npf_color_ross">, let's see)</span>, <span class="npf_color_ross">&#12384;&#12356;&#12376; (</span><span class="npf_color_ross"><i>daiji</i></span><span class="npf_color_ross">, important)</span>, <span class="npf_color_ross">&#12420;&#12387;&#12383; (</span><span class="npf_color_ross"><i>yatta</i></span><span class="npf_color_ross">, it's done!)</span>, <span class="npf_color_ross">&#12405;&#12353;&#12415;&#12426; (</span><span class="npf_color_ross"><i>famiri</i></span><span class="npf_color_ross">, family)</span>, <span class="npf_color_rachel">&#12362;&#12424;&#12424; (</span><span class="npf_color_rachel"><i>oyoyo</i></span><span class="npf_color_rachel">)</span>, <span class="npf_color_ross">&#12435; (</span><span class="npf_color_ross"><i>n</i></span><span class="npf_color_ross">)</span>, <span class="npf_color_ross">&#12424;&#12358;&#12371;&#12381; (</span><span class="npf_color_ross"><i>youkoso</i></span><span class="npf_color_ross">, welcome)</span>, <span class="npf_color_rachel">はわ (</span><span class="npf_color_rachel"><i>hawa</i></span><span class="npf_color_rachel">)</span>, <span class="npf_color_ross">&#12356;&#12387;&#12375;&#12423; (</span><span class="npf_color_ross"><i>issho</i></span><span class="npf_color_ross">, together)</span>, <span class="npf_color_rachel">ふぇ～～ん  (</span><span class="npf_color_rachel"><i>fueeen</i></span><span class="npf_color_rachel">)</span>.</p>
+<p>If you're curious, the voice lines are: <span class="npf_color_ross">やっほー (</span><span class="npf_color_ross"><i>yahhoo</i></span><span class="npf_color_ross">, hey!)</span>, <span class="npf_color_ross">かくにん (</span><span class="npf_color_ross"><i>kakunin</i></span><span class="npf_color_ross">, confirmation)</span>, <span class="npf_color_ross">むむむ (</span><span class="npf_color_ross"><i>mumumu</i></span><span class="npf_color_ross">)</span>, <span class="npf_color_ross">どれどれ  (</span><span class="npf_color_ross"><i>doredore</i></span><span class="npf_color_ross">, let's see)</span>, <span class="npf_color_ross">だいじ (</span><span class="npf_color_ross"><i>daiji</i></span><span class="npf_color_ross">, important)</span>, <span class="npf_color_ross">やった (</span><span class="npf_color_ross"><i>yatta</i></span><span class="npf_color_ross">, it's done!)</span>, <span class="npf_color_ross">ふぁみり (</span><span class="npf_color_ross"><i>famiri</i></span><span class="npf_color_ross">, family)</span>, <span class="npf_color_rachel">およよ (</span><span class="npf_color_rachel"><i>oyoyo</i></span><span class="npf_color_rachel">)</span>, <span class="npf_color_ross">ん (</span><span class="npf_color_ross"><i>n</i></span><span class="npf_color_ross">)</span>, <span class="npf_color_ross">ようこそ (</span><span class="npf_color_ross"><i>youkoso</i></span><span class="npf_color_ross">, welcome)</span>, <span class="npf_color_rachel">はわ (</span><span class="npf_color_rachel"><i>hawa</i></span><span class="npf_color_rachel">)</span>, <span class="npf_color_ross">いっしょ (</span><span class="npf_color_ross"><i>issho</i></span><span class="npf_color_ross">, together)</span>, <span class="npf_color_rachel">ふぇ～～ん  (</span><span class="npf_color_rachel"><i>fueeen</i></span><span class="npf_color_rachel">)</span>.</p>
 
 Calogado forced Heki to become an UTAU, thereby trapping him forever in Calogado's PC! Wow. Calogado really is quite terrifying.
 
@@ -804,14 +802,13 @@ And that's the end of the song Ongentoro! There's still more I have to say thoug
 > みんなもUTAUになろう！！！！！！！
 >
 > 歌　カロガド(連続音)、真宵ヘキ  
-https://avogado6.wixsite.com/calogado  
-多分カロガド(連続音)と真宵ヘキのデモソングです。
+> https://avogado6.wixsite.com/calogado  
+> 多分カロガド(連続音)と真宵ヘキのデモソングです。
 
-Let's all become UTAU too!!!!!!!  
+*Let's all become UTAU too!!!!!!!*
 
-Singers: Calogado (VCV), Mayoi Heki  
-https://avogado6.wixsite.com/calogado    
-This is Calogado (VCV) and Mayoi Heki's demo song (kind of).
+*Singers: Calogado (VCV), Mayoi Heki* 
+*This is Calogado (VCV) and Mayoi Heki's demo song (kind of).*
 
 <details><summary>What's a VCV?</summary>
 
@@ -832,51 +829,52 @@ This is more time-consuming but it does sound smoother. We need that *nameraka* 
 
 > 想定される質問
 
-Questions I might get asked
+*Questions I might get asked*  
 
-> Q. OREMOはMacだと起動できないので録音できません！
+> Q. OREMOはMacだと起動できないので録音できません！  
 > A. RecStarがあります。逃げるな。
 
-Q. OREMO doesn't work on my Mac so I can't record anything!
-A. There's RecStar. Don't run away.
+*Q. OREMO doesn't work on my Mac so I can't record anything!*  
+*A. There's RecStar. Don't run away.*
 
-> Q. 連続音の録音は大変でできません！
+> Q. 連続音の録音は大変でできません！  
 > A. 単独音やCVVC、または早いBPMの録音だと比較的楽です。逃げるな。
 
-Q. It's way too hard to record a VCV so I can't do it!
-A. There's CV and CVVC, and recording with a fast BPM isn't too difficult. Don't run away.
+*Q. It's way too hard to record a VCV so I can't do it!*  
+*A. There's CV and CVVC, and recording with a fast BPM isn't too difficult. Don't run away.*
 
-<p>Surprisingly, CVVC is seem easier to record than VCV despite there being more letters in CVVC. </p>
+Surprisingly, CVVC is easier to record than VCV despite there being more letters in CVVC.
 
-> Q. 声が出せないのでできません！
+> Q. 声が出せないのでできません！  
 > A. 無生物音源ってのがあります。逃げるな。
 
-Q. Otoing is too difficult so I can't do it!  
-A. You can consult a lot of people who are experts in that kind of thing. Don't run away.
+*Q. Otoing is too difficult so I can't do it!*  
+*A. You can consult a lot of people who are experts in that kind of thing. Don't run away.*
 
 [原音設定](https://w.atwiki.jp/vbmaker/pages/17.html) (*genon settei*) is what the English UTAU community refers to as otoing. Literally "fundamental tone settings. It's interesting how different its origins are from the English term.
 
 > Q. パソコンを持ってないのでできません！  
 > A. 有志の方がスマホでもUTAUを楽しめる環境を整えて下さっています。逃げるな。  
 
-Q. I don't have a PC so I can't do it!  
-A. Thanks to the work of volunteers, you can make an UTAU even from your phone. Don't run away.
+*Q. I don't have a PC so I can't do it!*  
+A. Thanks to the work of volunteers, you can make an UTAU even from *your phone. Don't run away.*
 
-<p>With RecStar (yes it is also a mobile app) (<a href="https://apps.apple.com/tr/app/recstar/id6471727990">Apple</a>/<a href="https://play.google.com/store/apps/details?id=com.sdercolin.recstar&amp;hl=en_US">Android</a>), <a href="https://k-uta.jp/laberu/">Laberu</a>, and <a href="https://k-uta.jp/gakuya/">Gakuya</a>, you can create an UTAU using only your phone. These UTAU are called "mobileloids."</p>
-<p>Honestly, this is a bit difficult, so if you have access to a PC I would recommend using a PC instead.</p>
+With RecStar (yes it is also a mobile app) (iOS/[Android](https://play.google.com/store/apps/details?id=com.sdercolin.recstar&hl=en_US)), [Laberu](https://k-uta.jp/laberu/), and [Gakuya](https://k-uta.jp/gakuya/), you can create an UTAU using only your phone. These UTAU are called "mobileloids."
+
+Honestly, this is a bit difficult, so if you have access to a PC I would recommend using a PC instead.
 
 ### Ongentoro Stalker Solo Practice Video Description
 From [Niconico Douga shorts](https://www.nicovideo.jp/watch/ss46193726). The YouTube description is different.
 
 > 原作(sm46062437)が殿堂入りしてしまったので、記念のショート動画です。  
-ストーカーソロ用にどうぞ。
+> ストーカーソロ用にどうぞ。
 
-My [original work](https://www.nicovideo.jp/watch/ss46193726) was inducted into the Vocaloid Hall of Fame, so I released a commemorative short video.  
-Please enjoy the "for Stalker Solo use" video.
+*My [original work](https://www.nicovideo.jp/watch/ss46193726) was inducted into the Vocaloid Hall of Fame, so I released a commemorative short video.*  
+*Please enjoy the "for Stalker Solo use" video.*
 
 >配布素材
 
-[Distributed assets](https://avogado6.wixsite.com/calogado/music)
+*[Distributed assets](https://avogado6.wixsite.com/calogado/music)*
 
 > 【謝辞】  
 身内ノリの自分だけが楽しいような作品だと思っておりましたが、たくさんの方に見ていただきさらにはたくさんの二次創作をしてくださり感無量であります。  
@@ -885,11 +883,11 @@ Please enjoy the "for Stalker Solo use" video.
 ちなみに、ちょっと先になりそうですが、曲の配信もいずれやる感じで進めています。  
 サブスクの民も沼に沈めよう。
 
-[Words of Thanks]  
-I thought this would be something only I would like, but I've seen many people listen to Ongentoro and create fanworks which fills my heart with so much emotion. I've even seen people say they created an UTAU because of Ongentoro. As a person who wants to expand the UTAU community, I am so happy my voice has also reached them.  
-I intend on sharing a lot more ways to get into UTAU in the future, so everyone can get into it.  
-By the way, it might take a little bit, but I'm also working on eventually pushing Ongentoro onto streaming services.  
-Let's get people who use streaming services to enter the UTAU rabbit hole too.
+*[Words of Thanks]*   
+*I thought this would be something only I would like, but I've seen many people listen to Ongentoro and create fanworks which fills my heart with so much emotion. I've even seen people say they created an UTAU because of Ongentoro. As a person who wants to expand the UTAU community, I am so happy my voice has also reached them.*   
+*I intend on sharing a lot more ways to get into UTAU in the future, so everyone can get into it.*  
+*By the way, it might take a little bit, but I'm also working on eventually getting Ongentoro out onto streaming services.*  
+*Let's get people who use streaming services to enter the UTAU rabbit hole too.*  
 
 ## Ongentoro Project Files
 

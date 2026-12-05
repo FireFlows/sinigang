@@ -27,6 +27,7 @@ img {
     max-height:100%;
     }
 }
+
 </style>
 
 ## Introduction
@@ -60,25 +61,43 @@ See, I've been saying Yamai was my favorite Calogado design for a while, but it 
 One of my favorite parts of the MV isn't a part of the MV at all: it's how avogado6 released pretty much every single asset for DebitBit for free on their website! You can experiment with the music, illustration, and even the DaVinci Resolve project!
 
 <p>*<a href="https://en.wiktionary.org/wiki/%E3%81%A9#Etymology_2"><i>do </i></a><a href="https://en.wiktionary.org/wiki/%E3%81%A9#Etymology_2">is an intensifier</a>. So <i>dosukebe </i>might be "super pervert(ed)."</p>
-<h2><b>Lyrics &amp; Romanization &amp; Translation &amp; Analysis</b></h2>
-<p>Lyrics/romanization/translation in <span class="npf_color_ross">green</span>; notes are in whatever color your text normally is. Reminder: I am not fluent in Japanese, I'm a hobbyist trying their best. Please feel free to correct me if you see any issues.</p>
-<p>Please also note that <b>everything is my interpretation</b>. I am <b>not</b> being 100% definitive, I just don't want to keep using "I think" or "probably" etc.</p>
+
+## Lyrics & Romanization & Translation & Analysis
+
+Lyrics/romanization/translation in <span class="npf_color_ross">green</span>; notes are in whatever color your text normally is. Reminder: I am not fluent in Japanese, I'm a hobbyist trying their best. Please feel free to correct me if you see any issues.
+
+Please also note that everything is **my interpretation**. I am **not** being 100% definitive, I just don't want to keep using "I think" or "probably" etc.
+
 <p>Firstly, the song starts us out with some samples from Calogado (Yamai)'s EX folder. These are the sneezing sounds at the beginning, if you didn't know. Well... you know now!</p>
-<p><span class="npf_color_ross">&#12399;&#12540;&#12356;&#21475;&#38283;&#12369;&#12390;&#12540;</span><br><span class="npf_color_ross">&#27738;&#12356;&#35328;&#33865;&#12398;&#27503;&#30707;&#12364;&#21462;&#12428;&#12394;&#12356;&#12397;&#65374;</span></p>
-<p><i><span class="npf_color_ross">haai kuchi aketee</span></i><br><i><span class="npf_color_ross">kitanai kotoba no shiseki ga torenai nee</span></i></p>
-<p><span class="npf_color_ross">Okay, keep your mouth agape.</span><br><span class="npf_color_ross">I can't scrape tartar off dirty words you say, eh?</span></p>
+
+<p class="npf_color_ross">
+はーい口開けてー<br>
+汚い言葉の歯石が取れないね～</p>
+
+<p class="npf_color_ross"><i>
+haai kuchi aketee <br>
+kitanai kotoba no shiseki ga torenai nee</i></p>
+
+<p class="npf_color_ross">
+Okay, keep your mouth agape.<br>
+I can't scrape tartar off dirty words you say, eh?</p>
+
 <p>I wanted to see if l I could keep the flow and meaning intact, so I've <b>tried my best</b> to make it work as well in English as it does in Japanese. </p>
 <p>For example, to preserve flow, <a href="https://en.wiktionary.org/wiki/eh#Interjection">I've made Calogado Canadian</a>. Us Americans can't always be the center (or should I say centre?) of attention.</p>
-<p>The font in DebitBit is kind of strange, and it makes &#27503; look like the <a href="https://en.wikipedia.org/wiki/Ky%C5%ABjitai">archaic kanji (kyuujitai form)</a>&nbsp;&#40786;. </p>
-<p>Both are pronounced the same and mean the same thing (tooth). &#40786; is still used in Chinese (both traditional and simplified; simplification is different in Japan and China).</p>
+<p>The font in DebitBit is kind of strange, and it makes 歯 look like the <a href="https://en.wikipedia.org/wiki/Ky%C5%ABjitai">archaic kanji (kyuujitai form)</a>齒. </p>
+<p>Both are pronounced the same and mean the same thing (tooth). 齒 is still used in Chinese (both traditional and simplified; simplification is different in Japan and China).</p>
 
 <img src="https://64.media.tumblr.com/324122280caff442391e0c0e479ffd33/c0f4117360640ed5-6f/s1280x1920/c4fa0ea991dfde57277e38913cf79c04a4412683.pnj">
 
-<p>This song is about bad habits/addictions. More specifically, it's about how they break down your body and mental state to the point of no return. Calogado's simultaneously your nurse and a representation of your addictions/bad habits taking control of your life. </p>
-<p>While some things listed in this song aren't addictive, just bad for you, I'll use "addiction" as a shorthand. </p>
-<p>The reason you (I'm going to say "you" are the guy shackled to the bed in the MV) are in the hospital is because you are recovering from addiction. You're shackled to the bed, like how people are "shackled" to their addictions. </p>
-<p>Money is used as a metaphor for your health. So a "debit," here, is something that costs you your health. </p>
-<p>While the song has a sickness/illness theme, you aren't actually (that) sick. <a href="https://www.youtube.com/watch?v=7O9PFfabVkk&amp;lc=UgwkLz_YSzbgFtz7yaN4AaABAg">As one commenter says</a>:</p>
+This song is about bad habits/addictions. More specifically, it's about how they break down your body and mental state to the point of no return. Calogado's simultaneously your nurse and a representation of your addictions/bad habits taking control of your life.
+
+While some things listed in this song aren't addictive, just bad for you, I'll use "addiction" as a shorthand.
+
+<p>The reason you (I'm going to say "you" are the guy shackled to the bed) are in the hospital is because you are recovering from addiction. You're shackled to the bed, like how people are "shackled" to their addictions.
+
+Money is used as a metaphor for your health. So a "debit," here, is something that costs you your health.
+
+While the song has a sickness/illness theme, you aren't actually (that) sick. <a href="https://www.youtube.com/watch?v=7O9PFfabVkk&amp;lc=UgwkLz_YSzbgFtz7yaN4AaABAg">As one commenter says</a>
 
 <img src="https://64.media.tumblr.com/5be737888208b3aa727dd2fd368b2802/c0f4117360640ed5-02/s1280x1920/100e775b184d772225990aff0367aab95c5abb78.pnj">
 
@@ -86,9 +105,19 @@ One of my favorite parts of the MV isn't a part of the MV at all: it's how avoga
 
 <p><i>The bed-bound protagonist doesn't seem to have any other illness besides a cough, so the "I want the right to rest for trivial things (or to make a huge deal out of trivialities)" sort of feeling, personally I found it very interesting.</i></p>
 <p><span class="npf_color_ross">I can't scrape tartar off dirty words you say, eh?</span> is Calogado saying "your words can never be taken back once you say them." (Tartar can easily be removed by a dentist, but memories? not so easily!) If you've ever been alive, you'll know addicts tend to lie and say hurtful things.</p>
-<p><span class="npf_color_ross">&#12399;&#12540;&#12356;&#36960;&#12367;&#35211;&#12390;&#12540;</span><br><span class="npf_color_ross">&#24754;&#12375;&#12356;&#29694;&#23455;&#30452;&#35222;&#12391;&#12365;&#12390;&#12394;&#12356;&#12397;&#65374;</span></p>
-<p><i><span class="npf_color_ross">haai tooku mite</span></i><br><i><span class="npf_color_ross">kanashii genjitsu choukushi dekitenai nee</span></i></p>
-<p><span class="npf_color_ross">Okay, look far away.</span><br><span class="npf_color_ross">You can't gaze at your pitiful reality, eh?</span></p>
+
+<p class="npf_color_ross">
+はーい遠く見てー<br>
+悲しい現実直視できてないね～</p>
+
+<p class="npf_color_ross"><i>
+haai tooku mite <br>
+kanashii genjitsu choukushi dekitenai nee</i></p>
+
+<p class="npf_color_ross">
+Okay, look far away.<br>
+You can't gaze at your pitiful reality, eh?</p>
+
 <p>The font makes &#35222; look like &#35222;. This is another older variant of the same kanji.</p>
 
 <img src="https://64.media.tumblr.com/d480199a131c29820e5686e2f46c44dd/c0f4117360640ed5-29/s1280x1920/cb6d396a61d0562c916b23610955bb6464ccb4b3.pnj">
@@ -159,44 +188,140 @@ One of my favorite parts of the MV isn't a part of the MV at all: it's how avoga
 <p>I touched on it previously, but this is another social isolation thing. You can't attend weddings, nor can you be happy for others. </p>
 <img src="https://64.media.tumblr.com/c30fb3fdfb4cb2200939f8e87c5db67b/c0f4117360640ed5-5e/s500x750/cbe125698f8f80f3250f27f4a8cde28a849dc311.pnj">
 
-<p>*&#12372; (go) or &#12362; (<i>o</i>) before a word (&#24481; in kanji for both)<a href="https://en.wikipedia.org/wiki/Honorific_speech_in_Japanese#Honorific_prefixes"> just makes the word more formal</a>.&nbsp;</p>
-<p><span class="npf_color_ross">&#37326;&#33756;&#12288;&#12362;&#39770;&#12288;&#12396;&#12427;&#12414;&#28271;&#12288;&#34220;</span><br><span class="npf_color_ross">&#23244;&#12356;&#12391;&#12375;&#12423;&#12358;&#65311;&#12397;&#12360;&#23244;&#12356;&#12391;&#12375;&#12423;&#12358;&#65311;</span></p>
-<p><span class="npf_color_ross"><i>yasai osakana nurumayu kusuri</i></span><br><span class="npf_color_ross"><i>kirai deshou? nee kirai deshou?</i></span></p>
-<p><span class="npf_color_ross">Vegetables, fish, a boring life, medicine;</span><br><span class="npf_color_ross">you hate those, right? Hey. You hate those, right?</span></p>
+<p>*ご (go) or お (<i>o</i>) before a word (御 in kanji for both) <a href="https://en.wikipedia.org/wiki/Honorific_speech_in_Japanese#Honorific_prefixes"> just makes the word more formal</a>.</p>
+
+<p class="npf_color_ross">
+野菜　お魚　ぬるま湯　薬<br>
+嫌いでしょう？ねえ嫌いでしょう？</p>
+
+<p class="npf_color_ross"><i>
+yasai osakana nurumayu kusuri<br>
+kirai deshou? nee kirai deshou?</i></p>
+
+<p class="npf_color_ross">
+Vegetables, fish, a boring life, medicine;<br>
+you hate those, right? Hey. You hate those, right?</p>
+
 <p><a href="https://en.wiktionary.org/wiki/%E3%81%AC%E3%82%8B%E3%81%BE%E3%82%86#Japanese">&#12396;&#12427;&#12414;&#28271;</a> is literally "lukewarm water," but used figuratively to mean a boring/dull life. "Lukewarm" in English is also used similarly.</p>
-<p><span class="npf_color_ross">&#12499;&#12479;&#12511;&#12531;&#12288;&#12511;&#12493;&#12521;&#12523;&#12288;&#37237;&#32032;&#12288;&#37444;&#20998;</span><br><span class="npf_color_ross">&#23244;&#12356;&#12391;&#12375;&#12423;&#12358;&#65311;&#12397;&#12360;&#23244;&#12356;&#12391;&#12375;&#12423;&#12358;&#65311;</span></p>
-<p><span class="npf_color_ross"><i>bitamin mineraru kouso tetsubun</i></span><br><span class="npf_color_ross"><i>kirai deshou? nee kirai deshou?</i></span></p>
-<p><span class="npf_color_ross">Vitamins, minerals, enzymes, irons;</span><br><span class="npf_color_ross">you hate those, right? Hey. You hate those, right?</span></p>
-<p><span class="npf_color_ross">&#26089;&#23517;&#12288;&#26089;&#36215;&#12365;&#12288;&#21193;&#24375;&#12288;&#36939;&#21205;</span><br><span class="npf_color_ross">&#23244;&#12356;&#12391;&#12375;&#12423;&#12358;&#65311;&#12397;&#12360;&#23244;&#12356;&#12391;&#12375;&#12423;&#12358;&#65311;</span></p>
-<p><span class="npf_color_ross"><i>hayane hayaoki benkyou undou</i></span><br><span class="npf_color_ross"><i>kirai deshou? nee kirai deshou?</i></span></p>
-<p><span class="npf_color_ross">Early to bed, early to rise, studying, exercise;</span><br><span class="npf_color_ross">you hate those, right? Hey. You hate those, right?</span></p>
-<p><span class="npf_color_ross">&#25475;&#38500;&#12288;&#27927;&#28655;&#12288;&#31038;&#20132;&#12288;&#36523;&#25903;&#24230;</span><br><span class="npf_color_ross">&#23244;&#12356;&#12391;&#12375;&#12423;&#12358;&#65311;&#12397;&#12360;&#23244;&#12356;&#12391;&#12375;&#12423;&#12358;&#65311;</span></p>
-<p><span class="npf_color_ross"><i>souji sentaku shakou mijitaku</i></span><br><span class="npf_color_ross"><i>kirai deshou? nee kirai deshou?</i></span></p>
-<p><span class="npf_color_ross">Cleaning, laundry, social interaction, dressing yourself;</span><br><span class="npf_color_ross">you hate those, right? Hey. You hate those, right?</span></p>
-<p><span class="npf_color_ross">&#12302;&#24494;&#32048;&#12394;&#36000;&#20661;&#12288;&#12371;&#12398;&#12367;&#12425;&#12356;&#12356;&#12356;&#12363;&#12387;&#12390;&#12288;&#35211;&#36865;&#12426;&#12434;&#12288;&#35211;&#36865;&#12426;&#32154;&#12369;&#12390;&#12303;</span><br><span class="npf_color_ross">&#12300;&#12496;&#12479;&#12540;&#12288;&#30722;&#31958;&#12288;&#37284;&#27833;&#12288;&#12510;&#12520;&#12493;&#12540;&#12474;&#12288;&#22633; &#29983;&#12463;&#12522;&#12540;&#12512;&#12288;&#12491;&#12531;&#12491;&#12463;&#12288;&#12510;&#12540;&#12460;&#12522;&#12531;&#12301;</span><br><span class="npf_color_ross">(&#12362;&#22909;&#12365;&#12391;&#12375;&#12423;&#12358;&#65311;&#12397;&#12360;&#22909;&#12365;&#12391;&#12375;&#12423;&#12358;&#65311;)</span></p>
-<p><span class="npf_color_ross"><i>&#12302;sasai na fusai kono kurai iika tte mioku o mioku tsuzukete&#12303;</i></span><br><span class="npf_color_ross"><i>&#12300;bataa satou shouyu mayoneezu shio namakuriimu nikuniku maagarin&#12301;</i></span><span class="npf_color_ross"><i>(osuki deshou? nee suki deshou?)</i></span></p>
-<p><span class="npf_color_ross">&#12302;an insignificant debt, "this much is okay" you say, letting go and moving on&#12303;</span><br><span class="npf_color_ross">&#12300;butter, sugar, soy sauce, salt, fresh cream, garlic, margarine&#12301;</span><br><span class="npf_color_ross">(You love those, right? Hey. You like those, right?)</span></p>
+
+<p class="npf_color_ross">
+ビタミン　ミネラル　酵素　鉄分<br>
+嫌いでしょう？ねえ嫌いでしょう？</p>
+
+<p class="npf_color_ross"><i>
+bitamin mineraru kouso tetsubun<br>
+kirai deshou? nee kirai deshou?</i></p>
+
+<p class="npf_color_ross">
+Vitamins, minerals, enzymes, irons;<br>
+you hate those, right? Hey. You hate those, right?</p>
+
+<p class="npf_color_ross">
+早寝　早起き　勉強　運動<br>
+嫌いでしょう？ねえ嫌いでしょう？</p>
+
+<p class="npf_color_ross"><i>
+hayane hayaoki benkyou undou<br>
+kirai deshou? nee kirai deshou?</i></p>
+
+<p class="npf_color_ross">
+Early to bed, early to rise, studying, exercise;<br>
+you hate those, right? Hey. You hate those, right?</p>
+
+<p class="npf_color_ross">
+掃除　洗濯　社交　身支度<br>
+嫌いでしょう？ねえ嫌いでしょう？</p>
+
+<p class="npf_color_ross"><i>
+souji sentaku shakou mijitaku<br>
+kirai deshou? nee kirai deshou?</i></p>
+
+<p class="npf_color_ross">
+Cleaning, laundry, social interaction, dressing yourself;<br>
+you hate those, right? Hey. You hate those, right?</p>
+
+<p class="npf_color_ross">
+『微細な負債　このくらいいいかって　見送りを　見送り続けて』<br>
+「バター　砂糖　醤油　マヨネーズ　塩 生クリーム　ニンニク　マーガリン」<br>
+(お好きでしょう？ねえ好きでしょう？)</p>
+
+<p class="npf_color_ross"><i>
+『sasai na fusai kono kurai iika tte mioku o mioku tsuzukete』<br>
+「bataa satou shouyu mayoneezu shio namakuriimu ninniku maagarin」<br>
+(osuki deshou? nee suki deshou?)</i></p>
+
+<p class="npf_color_ross">
+『an insignificant debt, "this much is okay" you say, letting go and moving on』<br>
+「butter, sugar, soy sauce, salt, fresh cream, garlic, margarine」<br>
+(You love those, right? Hey. You like those, right?)</p>
+
 <p>The lyrics here are choppy and strange on purpose, to represent your mind and body breaking down. So if the translation makes little sense, that's not me. Mostly.</p>
 <p>&#24494;&#32048; is written as <i>bisai</i> but pronounced as &#20123;&#32048; (<i>sasai</i>). <i>bisai</i> means "<a href="https://en.wiktionary.org/wiki/%E4%BA%9B%E7%B4%B0">very small</a>," while <i>sasai</i> is more like "<a href="https://en.wiktionary.org/wiki/%E4%BA%9B%E7%B4%B0">so small that it's unimportant or trivial.</a>" It's a more negative word.</p>
 <p>I will insist on the interpretation that "debt" is not monetary debt. Addictions can start like, "well, if I do it just one time..." (<span class="npf_color_ross">"this much is okay" you say, letting go and moving on</span>)</p>
-<p><span class="npf_color_ross">&#12302;&#31309;&#12415;&#37325;&#12394;&#12387;&#12390;&#12288;&#33192;&#12428;&#19978;&#12364;&#12387;&#12390;&#12288;&#36820;&#12379;&#12394;&#12367;&#12387;&#12390;&#12288;&#36867;&#12370;&#12427;&#12375;&#12363;&#12394;&#12367;&#12390;&#12303;</span><br><span class="npf_color_ross">&#12300;&#12465;&#12540;&#12461;&#12288;&#12500;&#12470;&#12288;&#12467;&#12540;&#12521;&#12288;&#12450;&#12452;&#12473;&#12463;&#12522;&#12540;&#12512;&#12288;&#27833;&#12381;&#12400;&#12288;&#25562;&#12370;&#29289; &#12481;&#12540;&#12474;&#12288;&#28988;&#32905;&#12301;</span><br><span class="npf_color_ross">(&#12362;&#22909;&#12365;&#12391;&#12375;&#12423;&#12358;&#65311;&#12397;&#12360;&#22909;&#12365;&#12391;&#12375;&#12423;&#12358;&#65311;)</span></p>
-<p><span class="npf_color_ross"><i>&#12302;tsumi kasanatte fukure agatte kaesenakutte nigeru shikanakute&#12303;</i></span><br><span class="npf_color_ross"><i>&#12300;keeki piza koora aisukuriimu aburasoba agemono chiizu yakiniku&#12301;</i></span><br><span class="npf_color_ross"><i>(osuki deshou? nee suki deshou?)</i></span></p>
-<p><span class="npf_color_ross">&#12302;it piles up, swells up, can't pay it back, can only run away&#12303;</span><br><span class="npf_color_ross">&#12300;cake, pizza, soda, ice cream,</span><a href="https://en.wikipedia.org/wiki/Aburasoba"><span class="npf_color_ross"> aburasoba</span></a><span class="npf_color_ross">, deep-frying, cheese,</span><a href="https://en.wikipedia.org/wiki/Yakiniku"><span class="npf_color_ross"> yakiniku</span></a><span class="npf_color_ross">&#12301;</span><br><span class="npf_color_ross">(You love those, right? Hey. You like those, right?)</span></p>
+
+<p class="npf_color_ross">
+『積み重なって　膨れ上がって　返せなくって　逃げるしかなくて』<br>
+「ケーキ　ピザ　コーラ　アイスクリーム　油そば　揚げ物 チーズ　焼肉」<br>
+(お好きでしょう？ねえ好きでしょう？)</p>
+
+<p class="npf_color_ross"><i>
+『tsumi kasanatte fukure agatte kaesenakutte nigeru shikanakute』<br>
+「keeki piza koora aisukuriimu aburasoba agemono chiizu yakiniku」<br>
+(osuki deshou? nee suki deshou?)</i></p>
+
+<p class="npf_color_ross">
+『it piles up, swells up, can't pay it back, can only run away』<br>
+「cake, pizza, soda, ice cream, <a href="https://en.wikipedia.org/wiki/Aburasoba">aburasoba</a>, deep-frying, cheese, <a href="https://en.wikipedia.org/wiki/Yakiniku">yakiniku</a>」<br>
+(You love those, right? Hey. You like those, right?)</p>
+
 <p>The addiction quickly becomes too much to control, and you're too deep into it (<span class="npf_color_ross">it piles up, swells up, can't pay it back</span>). You try to quit your addiction (<span class="npf_color_ross">run away</span>).</p>
-<p><span class="npf_color_ross">&#12302;&#39178;&#29983;&#20170;&#26356;&#12288;&#25163;&#32154;&#12365;&#12393;&#12428;&#12384;&#12288;&#37325;&#12356;&#20307;&#12376;&#12419;&#12288;&#36861;&#25163;&#24059;&#12369;&#12396;&#12414;&#12414;&#12303;</span><br><span class="npf_color_ross">&#12300;&#25955;&#36001;&#12288;&#12462;&#12515;&#12531;&#12502;&#12523;&#12288;&#21177;&#29575;&#12288;&#12495;&#12452;&#12456;&#12490;&#12288;&#24375;&#32773;&#12288;&#21517;&#35465;&#12288;&#27491;&#32681;&#12288;&#30772;&#28357;&#12301;<br>(&#12362;&#22909;&#12365;&#12391;&#12375;&#12423;&#12358;&#65311;&#12397;&#12360;&#22909;&#12365;&#12391;&#12375;&#12423;&#12358;&#65311;)</span></p>
-<p><span class="npf_color_ross"><i>&#12302;yousei imasara tetsuzuki doreda omoi karada ja oite makenumama&#12303;</i></span><br><span class="npf_color_ross"><i>&#12300;sanzai gyanburu kouritsu haiena kyousha meiyo seigi hametsu&#12301;</i></span><br><span class="npf_color_ross"><i>(osuki deshou? nee suki deshou?)</i></span></p>
-<p><span class="npf_color_ross">&#12302;a positive result too late, which procedures should you take, your heavy body, it shan't outmaneuver your pursuers still&#12303;</span><br><span class="npf_color_ross">&#12300;splurging, gambling, efficiency, vultures, strong people, honor, justice, destruction&#12301;</span><br><span class="npf_color_ross">(You love those, right? Hey. You like those, right?)</span></p>
-<p>&#39178;&#29983; (<i>youjyou</i>, taking care of one's health) is pronounced here as &#12424;&#12358;&#12379;&#12356; (<i>yousei</i>) which has<a href="https://en.wiktionary.org/wiki/%E3%82%88%E3%81%86%E3%81%9B%E3%81%84"> multiple different definitions</a>, but I'd say "positive" is the most likely one (as in "positive result").</p>
-<p>&#12396; is an archaic way of negating, so I used "shan't" here.</p>
-<p>In Japanese, the word <a href="https://ja.wiktionary.org/wiki/%E3%83%8F%E3%82%A4%E3%82%A8%E3%83%8A">hyena</a> can be used to mean "a person who swarms around defenseless people or organizations to use them for profit." Vulture is a similar word (they're both animals!) that conveys a similar meaning in English.</p>
-<p>Even though you quit, it's too late (<span class="npf_color_ross">a positive result too late</span>). You've already dug your own grave: your mental state is exhausted, and you can't continue further.</p>
-<p><span class="npf_color_ross">&#12302;&#20869;&#33235;&#12392;&#12425;&#12428;&#12288;&#12362;&#12369;&#12425;&#12395;&#12394;&#12387;&#12390;&#12288;&#12372;&#33256;&#32066;&#12373;&#12414;&#12303;</span><br><span class="npf_color_ross">&#12300;&#27835;&#30274;&#12288;&#27835;&#30274;&#12288;&#27835;&#30274;&#12288;&#27835;&#30274;&#12288;&#27835;&#30274;&#12288;&#27835;&#30274;&#12301;</span></p>
-<p><span class="npf_color_ross"><i>&#12302;naizou torare okera ni natte gorinjuusama&#12303;</i></span><br><span class="npf_color_ross"><i>&#12300;chiryou chiryou chiryou chiryou chiryou chiryou&#12301;</i></span></p>
-<p><span class="npf_color_ross">&#12302;entrails coming out, becoming broke, on your deathbed&#12303;</span><br><span class="npf_color_ross">&#12300;treatment treatment treatment treatment treatment treatment&#12301;</span></p>
-<p>I wanted to use the grossest word for &#20869;&#34101;, so I asked my Twitter followers "is viscera or entrails grosser?" and they said "entrails." It was an overwhelming "entrails" victory.</p>
-<p><span class="npf_color_ross">a lot&#12288;&#12487;&#12499;&#12483;&#12488;&#12499;&#12483;&#12488;</span></p>
-<p><span class="npf_color_ross"><i>a lot debitto bitto</i></span></p>
-<p><span class="npf_color_ross">a lot debit bit</span></p>
+
+<p class="npf_color_ross">
+『養生今更　手続きどれだ　重い体じゃ　追手巻けぬまま』<br>
+「散財　ギャンブル　効率　ハイエナ　強者　名誉　正義　破滅」<br>
+(お好きでしょう？ねえ好きでしょう？)</p>
+
+<p class="npf_color_ross"><i>
+『yousei imasara tetsuzuki doreda omoi karada ja oite makenumama』<br>
+「sanzai gyanburu kouritsu haiena kyousha meiyo seigi hametsu」<br>
+(osuki deshou? nee suki deshou?)</i></p>
+
+<p class="npf_color_ross">
+『a positive result too late, which procedures should you take, your heavy body, it shan't outmaneuver your pursuers still』<br>
+「splurging, gambling, efficiency, vultures, strong people, honor, justice, destruction」<br>
+(You love those, right? Hey. You like those, right?)</p>
+
+養生 (<i>youjou</i>, taking care of one's health) is pronounced here as ようせい (<i>yousei</i>) which has<a href="https://en.wiktionary.org/wiki/%E3%82%88%E3%81%86%E3%81%9B%E3%81%84"> multiple different definitions</a>, but I'd say "positive" is the most likely one (as in "positive result").
+
+ぬ is an archaic way of negating, so I used "shan't" here.
+
+In Japanese, the word <a href="https://ja.wiktionary.org/wiki/%E3%83%8F%E3%82%A4%E3%82%A8%E3%83%8A">hyena</a> can be used to mean "a person who swarms around defenseless people or organizations to use them for profit." Vulture is a similar word (they're both animals!) that conveys a similar meaning in English.
+
+Even though you quit, it's too late (<span class="npf_color_ross">a positive result too late</span>). You've already dug your own grave: your mental state is exhausted, and you can't continue further.
+
+<p class="npf_color_ross">
+『内臓とられ　おけらになって　ご臨終さま』<br>
+「治療　治療　治療　治療　治療　治療」</p>
+
+<p class="npf_color_ross"><i>
+『naizou torare okera ni natte gorinjuusama』<br>
+「chiryou chiryou chiryou chiryou chiryou chiryou」</i></p>
+
+<p class="npf_color_ross">
+『entrails coming out, becoming broke, on your deathbed』<br>
+「treatment treatment treatment treatment treatment treatment」</p>
+
+I wanted to use the grossest word for 内蔵 (*naizou*), so I asked my Twitter followers "is viscera or entrails grosser?" and they said "entrails." It was an overwhelming "entrails" victory.
+
+<p class="npf_color_ross">
+a lot　デビットビット</p>
+
+<p class="npf_color_ross"><i>
+a lot debitto bitto</i></p>
+
+<p class="npf_color_ross">
+a lot debit bit</p>
+
 <p>After this, you wake up! (Calogado was nice enough to give you an injection.) Was it&hellip; all a dream!? If you watch the video on Niconico Douga, many comments that ask "<a href="https://jisho.org/word/%E5%A4%A2%E3%82%AA%E3%83%81">&#22818;&#12458;&#12481;</a>&#65311;&#65281;" (<i>yumeochi</i>) will start to appear. As the Wiktionary article says, this is the term for a "was it all a dream?" ending.</p>
 <p>But then! Calogado appears right above you. It's an open-ended ending!</p>
 <p>Like, for example, how someone believes they have recovered from their addiction but then are dragged right back into it. Perhaps? Perchance? Or am I overthinking this one?</p>
@@ -224,8 +349,8 @@ One of my favorite parts of the MV isn't a part of the MV at all: it's how avoga
 
 <img src="https://64.media.tumblr.com/623c7cdabc860366912652b062d50ed8/c0f4117360640ed5-56/s1280x1920/c4f247d6d7ffc74afeb7e5ba66c6e7b797b90def.pnj">
 
-<blockquote class="npf_indented"><p>&#20840;&#20307;&#30340;&#12395;&#38899;&#12364;&#12378;&#12387;&#12392;&#32118;&#12360;&#12394;&#12367;&#12390;&#30011;&#38754;&#12418;&#24773;&#22577;&#37327;&#12364;&#22810;&#12356;&#12489;&#12497;&#12460;&#12461;&#21521;&#12369;&#12398;&#21205;&#30011;&#12384;&#12363;&#12425;&#12300;&#12371;&#12398;&#26354;&#22909;&#12365;&#12391;&#12375;&#12423;&#12358;&#65311;&#12301;&#12387;&#12390;&#35328;&#12431;&#12428;&#12390;&#12427;&#27671;&#12364;&#12375;&#12390;&#33391;&#12365;</p>
-</blockquote>
+>全体的に音がずっと絶えなくて画面も情報量が多いドパガキ向けの動画だから「この曲好きでしょう？」って言われてる気がして良き
+
 <p><i>Generally, this is a bunch of constant noise and overstimulating images, it's a video that's geared towards </i><i><a href="https://en.wiktionary.org/wiki/%E3%83%89%E3%83%91%E3%82%AC%E3%82%AD#Japanese">dopagaki</a></i><i> so "you like this song, right?" is basically what it's saying and it's so good</i></p>
 <p>And this is exactly what I feel, too. The reason why it's popular on TikTok is because it's <i>dopagaki</i>-core. I don't mean this as a bad thing. As I said, DebitBit is insanely good; loud and in-your-face stuff is my favorite thing ever.</p>
 <p>And stuff that's popular on TikTok is also popular everywhere else since TikTok is used by basically everyone. &hellip;Except me, I don't use it. Hasn't Used TikTok Since The Furry Wars of 2019 Award.</p>
@@ -244,7 +369,7 @@ Yes, just credit me or link back to this post. Use in things like translyrics is
 
 ### Can I have a version without your yapping and just the English lyrics
 
-<p><a href="https://sinigang.neocities.org/assets/txt/debitbit.txt">Yes!</a></p>
+[Yes!](/assets/txt/debitbit.txt)
 
 ### What's the point of translating this song if 50 billion people have already done it?
 
@@ -254,7 +379,7 @@ Also also, I already translated Ongentoro, so it'd be awkward if I used someone 
 
 ### There's an issue with the translation/romanization!
 
-Please feel free to [send a message](/elsewhere.html)
+Please feel free to [send a message](/elsewhere.html).
 
 ### I have an issue with you.
 

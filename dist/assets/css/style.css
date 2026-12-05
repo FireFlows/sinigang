@@ -11,7 +11,7 @@ https://coolors.co/generate
     --bg: #fafafa;
     --aside: #ebebeb;
     --accent:#6632e0;
-    --bq:#594e63;
+    --bq:#62556e;
 }
  [theme="dark"]{
     --main:#f2f2f9;
@@ -139,8 +139,10 @@ button:hover {
 }
 
 blockquote {
-    border-left: 2px solid var(--bq);
-    padding-left:10px;
+    border-left: 5px solid var(--bq);
+    background-color: var(--aside);
+    padding: 5px 20px 2px 15px;
+    width:fit-content;
 }
 
 a {
