@@ -30,8 +30,7 @@ I don't expect everyone on the Indie Web to cater to me specifically, but I know
 * colors tested for contrast 
     * with WebAIM's color contrast checker
     * my eyesight is also just not very good so the colors are also tested against my eyeballs
-* *most* images have alt text 
-    * currently the images on [Extensive DebitBit analysis](debitbit.html) do *not* have alt text but I am working on it
+* all non-decorative images have alt text 
 * language text set to "en-US" on all pages
 * legible text at 200% zoom (and beyond)
 * minimal distractions

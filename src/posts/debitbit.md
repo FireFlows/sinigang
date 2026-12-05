@@ -32,7 +32,7 @@ img {
 
 ## Introduction
 
-On October 14th, 2026, I published [a post analyzing DebitBit](https://www.tumblr.com/fire7541/830487955029278720/debitbit?source=share) to Tumblr and I decided I would also post it on my website. This is a "sequel" to my [post about Ongentoro](ongentoro.html). ~~Currently the formatting is kind of bad because I just copied and pasted it directly from Tumblr but I will format it better soon OK thanks~~
+On October 14th, 2026, I published [a post analyzing DebitBit](https://www.tumblr.com/fire7541/830487955029278720/debitbit?source=share) to Tumblr and I decided I would also post it on my website. This is a "sequel" to my [post about Ongentoro](ongentoro.html). 
 
 <iframe width="560" height="315" id="youtube_iframe" src="https://www.youtube.com/embed/7O9PFfabVkk?feature=oembed&amp;enablejsapi=1&amp;origin=https://safe.txmblr.com&amp;wmode=opaque" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen title="&#12487;&#12499;&#12483;&#12488;&#12499;&#12483;&#12488; / &#12459;&#12525;&#12460;&#12489;"></iframe>
 
@@ -43,24 +43,26 @@ The first thing I thought when I saw the title "DebitBit" was, what the fuck is 
 
 And… this is a little play on words using "debit" and "bit" (=small amount of something). I also think "debit" can be interpreted as "de-bit," even though it would not be pronounced like that (you'd write de-bit as ディビット in Japanese). 
 
-[Officially, the English title is DebitBit](https://avogado6.lnk.to/DebitBit), so that's how it's written here.
+[The English title *seems to be* DebitBit](https://avogado6.lnk.to/DebitBit), so that's how it's written here, but maybe "Debit Bit" is equally correct? I see that a lot as well. IDK. I'll just use DebitBit, OK?
 
 The title will make more sense to you once you finish this post (hopefully).
 
 ## Song and MV: in general
-<p>I love it. It reminds me of<a href="https://youtu.be/uXZkGWbyvcM"> Loveit? by biz and ZERA featuring LOLUET</a>.</p>
+<p>I love it. In fact, it reminds me a little of<a href="https://youtu.be/uXZkGWbyvcM"> Loveit? by biz and ZERA featuring LOLUET</a>.</p>
 
 The composition is strange and exactly the kind of music that I love to listen to, so when I heard it for the first time I was absolutely enamored with it. The MV is perfectly complementary in weirdness.
 
 There's a lack of color, like in Ongentoro, with black, white (more of an off-white blue-greenish color), and red being the only colors used. It fits the song. After all, <span class="npf_color_pheobe">red </span>is the color of blood!
 
-<p>One word that I'd use to describe both the song and music video is <i>grotesque</i>.<a href="https://vocadb.net/S/1021885"> On VocaDB</a>, one of the tags for DebitBit is "<a href="https://vocadb.net/T/4753/ero-guro">eroguro</a>." I get this tag. It is a little erotic.</p>
-<p>And that's the reason why everyone has been freaking out about Calogado (Yamai) online. They're super sexy and<a href="https://en.wiktionary.org/wiki/%E5%8A%A9%E3%81%91%E5%B9%B3#Japanese"> </a><a href="https://en.wiktionary.org/wiki/%E5%8A%A9%E3%81%91%E5%B9%B3#Japanese"><i>dosukebe</i></a>*. A <i>dosukebe </i>nurse, if you will. </p>
+One word that I'd use to describe both the song and music video is grotesque. On [VocaDB(https://vocadb.net/S/1021885)], one of the tags for DebitBit is "[eroguro](https://vocadb.net/T/4753/ero-guro)." I get this tag. The video is a little erotic.
+
+And that's the reason why everyone has been freaking out about Calogado (Yamai) online. They're super sexy and [dosukebe](https://en.wiktionary.org/wiki/%E5%8A%A9%E3%81%91%E5%B9%B3#Japanese)<sup><a href="#fn1" id="r1">[1]</a></sup>. A *dosukebe nurse*, if you will. 
+
 See, I've been saying Yamai was my favorite Calogado design for a while, but it took everyone else a couple months to catch up to me. That's no problem for me — I'm an early innovator.
 
-One of my favorite parts of the MV isn't a part of the MV at all: it's how avogado6 released pretty much every single asset for DebitBit for free on their website! You can experiment with the music, illustration, and even the DaVinci Resolve project!
+The song and music video kind of put you in this sickness mindset. Like, the colors, the medical beeps, etc., they all make me feel brainwashed. Of that Calogado (Yamai).
 
-<p>*<a href="https://en.wiktionary.org/wiki/%E3%81%A9#Etymology_2"><i>do </i></a><a href="https://en.wiktionary.org/wiki/%E3%81%A9#Etymology_2">is an intensifier</a>. So <i>dosukebe </i>might be "super pervert(ed)."</p>
+One of my favorite parts of the MV isn't a part of the MV at all: it's how avogado6 released pretty much every single asset for DebitBit for free on their website! You can experiment with the music, illustration, and even the DaVinci Resolve project!
 
 ## Lyrics & Romanization & Translation & Analysis
 
@@ -68,7 +70,7 @@ Lyrics/romanization/translation in <span class="npf_color_ross">green</span>; no
 
 Please also note that everything is **my interpretation**. I am **not** being 100% definitive, I just don't want to keep using "I think" or "probably" etc.
 
-<p>Firstly, the song starts us out with some samples from Calogado (Yamai)'s EX folder. These are the sneezing sounds at the beginning, if you didn't know. Well... you know now!</p>
+Firstly, the song starts us out with some samples from Calogado (Yamai)'s EX folder. These are the sneezing sounds at the beginning, if you didn't know. Well… you know now!
 
 <p class="npf_color_ross">
 はーい口開けてー<br>
@@ -100,7 +102,7 @@ The reason you (I'm going to say "you" are the guy shackled to the bed) are in t
 
 Money is used as a metaphor for your health. So a "debit," here, is something that costs you your health.
 
-While the song has a sickness/illness theme, you aren't actually (that) sick. <a href="https://www.youtube.com/watch?v=7O9PFfabVkk&amp;lc=UgwkLz_YSzbgFtz7yaN4AaABAg">As one commenter says</a>:
+While the song has a sickness/illness theme, you aren't actually (that) sick. [As one commenter says](https://www.youtube.com/watch?v=7O9PFfabVkk&lc=UgwkLz_YSzbgFtz7yaN4AaABAg):
 
 ![YouTube comment in Japanese](/assets/img/debitbit/comment1.jpg)
 
@@ -130,70 +132,187 @@ If you can't make out the text on the eye test, it's 現実 (*genjitsu*, reality
 
 Dissociation from reality is another theme of this song that's shown through its lyrics, composition, and music video. Even the font is weird!
 
-<p><span class="npf_color_ross">&#12399;&#12540;&#12356;&#25163;&#38283;&#12356;&#12390;&#12540;</span><br><span class="npf_color_ross"><i>&#12473;&#12510;&#12507;&#12392;&#23396;&#29420;&#12434;&#25569;&#12387;&#12390;&#38626;&#12373;&#12394;&#12356;&#12397;&#65374;</i></span></p>
-<p><i><span class="npf_color_ross">haai te hiraitee</span></i><br><i><span class="npf_color_ross">sumaho to kodaku o nigitte hanasenai nee</span></i><br><br><span class="npf_color_ross">Okay, open your hands.</span><br><span class="npf_color_ross">Your phone and loneliness are held and won't separate, eh?</span></p>
-<p>Phones make you lonely despite being made to connect people. Many people also have a phone addiction, so they can't separate themselves from their phones. <strike>I'm addicted to my laptop, which is different.</strike></p>
-<p><span class="npf_color_ross">&#12399;&#12540;&#12356;&#38996;&#20986;&#12375;&#12390;&#12540;</span><br><span class="npf_color_ross">&#33391;&#12356;&#12397;&#65281;&#23455;&#23478;&#12395;&#38996;&#20986;&#12373;&#12394;&#12356;&#12398;&#12395;&#12397;&#65374;</span></p>
-<p><i><span class="npf_color_ross">haai kaodashitee</span></i><br><i><span class="npf_color_ross">iine! jikka ni kaodasenai noni nee</span></i></p>
-<p><span class="npf_color_ross">Okay, show me your face.</span><br><span class="npf_color_ross">Yay! But you haven't shown it to your family in ages, eh?</span></p>
-<p>Addicts tend to withdraw from society. Their family members may also choose to go no contact with them.</p>
-<p><span class="npf_color_ross">&#21475;&#20869;&#28814;&#12398;&#25968;&#12434;&#25968;&#12360;&#12390;</span></p>
-<p><i><span class="npf_color_ross">kounaien no kazu o kazoete</span></i></p>
-<p><span class="npf_color_ross">I'll count the amount of mouth ulcers you have.</span></p>
-<p>Count and amount both end in -ount, like how <i>kazu</i> and <i>kazoete</i> sound similar and use the same kanji.</p>
-<p><span class="npf_color_ross">&#12459;&#12525;&#12522;&#12540;&#12288;&#12459;&#12501;&#12455;&#12452;&#12531;&#12288;&#33026;&#36074;&#12288;&#31958;&#36074;</span><br><span class="npf_color_ross">&#22909;&#12365;&#12391;&#12375;&#12423;&#12358;&#65311;&#12397;&#12360;&#22909;&#12365;&#12391;&#12375;&#12423;&#12358;&#65311;</span></p>
-<p><span class="npf_color_ross"><i>karorii kafein shishitsu</i></span><span class="npf_color_ross"> </span><span class="npf_color_ross"><i>doushitsu</i></span><br><i><span class="npf_color_ross">suki deshou? nee suki deshou?</span></i></p>
-<p><span class="npf_color_ross">Calories, caffeine, lipids, carbs;</span><br><span class="npf_color_ross">you like those, right? Hey. You like those, right?</span></p>
-<p>I'm not sure if it's accidentally or on purpose, but the<span class="npf_color_ross"> </span><span class="npf_color_ross"><i>suki deshou? nee suki deshou?</i></span><i> </i>is similar to the <i><span class="npf_color_ross">ii desho? nee ii desho?</span></i> in Ongentoro. I've decided to translate them similarly, too. Not like there's many other directions you can go, though.</p>
-<img src="https://64.media.tumblr.com/c89ac9c2895e5b7aed370989dcae8ba0/c0f4117360640ed5-03/s400x600/137c6a5ff81b136c33421d66140d9391b5d6622d.pnj">
-<p><span class="npf_color_ross">&#12509;&#12486;&#12481;&#12288;&#12456;&#12490;&#12489;&#12522;&#12288;&#12521;&#12540;&#12513;&#12531;&#12288;&#12362;&#37202;</span><br><span class="npf_color_ross">&#22909;&#12365;&#12391;&#12375;&#12423;&#12358;&#65311;&#12397;&#12360;&#22909;&#12365;&#12391;&#12375;&#12423;&#12358;&#65311;</span></p>
-<p><i><span class="npf_color_ross">potechi enadori raamen osake</span></i><br><i><span class="npf_color_ross">suki deshou? nee suki deshou?</span></i></p>
-<p><span class="npf_color_ross">Potato chips, energy drinks, ramen, alcohol;</span><br><span class="npf_color_ross">you like those, right? Hey. You like those, right?</span></p>
-<p><span class="npf_color_ross">&#12466;&#12540;&#12512;&#12288;&#12479;&#12496;&#12467;&#12288;SNS&#12288;&#22812;&#26356;&#12363;&#12375;</span><br><span class="npf_color_ross">&#22909;&#12365;&#12391;&#12375;&#12423;&#12358;&#65311;&#12397;&#12360;&#22909;&#12365;&#12391;&#12375;&#12423;&#12358;&#65311;</span></p>
-<p><i><span class="npf_color_ross">geemu tabako netto yafukashi</span></i><br><i><span class="npf_color_ross">suki deshou? nee suki deshou?</span></i></p>
-<p><span class="npf_color_ross">Video games, cigarettes, the internet, staying up late;</span><br><span class="npf_color_ross">you like those, right? Hey. You like those, right?</span></p>
-<p><a href="https://en.wikipedia.org/wiki/Furigana#Other_effects">Read as "SNS"</a> (<b>s</b>ocial <b>n</b>etworking <b>s</b>ervice: social media) but pronounced as "internet" (<i>netto</i>). This change is kind of interesting to me since &#12493;&#12483;&#12488; could fit where "SNS" is on Calogado's torso.</p>
-<img src="https://64.media.tumblr.com/e284b678998fd7927b7d2b5735e0908f/c0f4117360640ed5-6e/s400x600/a29f4fbbe64686b4429fee95117a9a581d147b4d.pnj">
-<p>To be fair, one of the first things you think when you think "internet" isn't Wikipedia, or online dictionaries, or Steam. Social media is basically what the internet is at this point... </p>
-<p><span class="npf_color_ross">&#33258;&#22549;&#33853;&#12288;&#23517;&#19981;&#36275;&#12288;&#12469;&#12508;&#12426;&#12288;&#27178;&#30528;</span><br><span class="npf_color_ross">&#22909;&#12365;&#12391;&#12375;&#12423;&#12358;&#65311;&#12487;&#12499;&#12483;&#12488;&#12499;&#12483;&#12488;</span></p>
-<p><i><span class="npf_color_ross">jidaraku nebusoku sabori ouchaku</span></i><br><i><span class="npf_color_ross">suki deshou? debitto bitto</span></i></p>
-<p><span class="npf_color_ross">Decadence, sleep deprivation, procrastination, laziness;</span><br><span class="npf_color_ross">you like those, right? Debit bit</span></p>
-<p><a href="https://jisho.org/word/%E8%87%AA%E5%A0%95%E8%90%BD">&#33258;&#22549;&#33853;</a> means self-indulgence, and "<a href="https://en.wiktionary.org/wiki/decadence#English">decadence</a>" also means self-indulgence&hellip; when used positively. When used negatively, however, it describes decay or deterioration (due to self-indulgence). </p>
-<p>I thought this was interesting, and fit the song well, so I used a bit of a non-standard translation.</p>
-<p><a href="https://en.wiktionary.org/wiki/%E3%82%B5%E3%83%9C%E3%82%8B'">&#12469;&#12508;&#12427;</a> (<i>saboru</i>) also can mean to skip work/school entirely.</p>
-<p><span class="npf_color_ross">&#12399;&#12540;&#12356;&#22768;&#20986;&#12375;&#12390;&#12540;</span><br><span class="npf_color_ross">&#32862;&#12365;&#36820;&#12373;&#12428;&#12394;&#12356;&#12424;&#12358;&#33145;&#12363;&#12425;&#20986;&#12375;&#12390;&#65374;</span></p>
-<p><span class="npf_color_ross"><i>haai koe dashitee</i></span><br><span class="npf_color_ross"><i>kikikaesarenai you hara kara dashitee</i></span></p>
-<p><span class="npf_color_ross">Okay, open up and say</span><br><span class="npf_color_ross">Say your true feelings so you won't repeat yourself again</span></p>
-<p><span class="npf_color_ross">&#12399;&#12540;&#12356;&#19978;&#21521;&#12356;&#12390;&#12540;</span><br><span class="npf_color_ross">&#22826;&#38525;&#12398;&#19979;&#12391;&#27497;&#12367;&#32244;&#32722;&#12375;&#12390;&#65374;</span></p>
-<p><span class="npf_color_ross"><i>haai uwa muitee</i></span><br><span class="npf_color_ross"><i>taiyou no shita de aruku renshuu shitee</i></span></p>
-<p><span class="npf_color_ross">Okay, look up at space</span><br><span class="npf_color_ross">and learn how to walk beneath the sun's rays</span></p>
-<p><strike>It's really just "okay, look up" but I've tried to rhyme it</strike></p>
-<p>You're a NEET and don't spend a lot of time outside. (NEET is also one of the tags on VocaDB for this song.)</p>
-<p><span class="npf_color_ross">&#12399;&#12540;&#12356;&#12424;&#12367;&#32862;&#12356;&#12390;&#12540;</span><br><span class="npf_color_ross">&#37117;&#21512;&#12398;&#24746;&#12356;&#22577;&#21578;&#12418;&#12424;&#12367;&#32862;&#12356;&#12390;&#65374;</span></p>
-<p><span class="npf_color_ross"><i>haai yoku kiitee</i></span><br><span class="npf_color_ross"><i>tsugo no warui houkoku mo yoku kiitee</i></span></p>
-<p><span class="npf_color_ross">Okay, listen closely.</span><br><span class="npf_color_ross">Listen closely to my inconvenient reports, too.</span></p>
-<p>The first line, <span class="npf_color_ross">&#12399;&#12540;&#12356;&#12424;&#12367;&#32862;&#12356;&#12390;&#12540;</span>, is <a href="https://vocadb.net/Ar/195347">Calogado (Kasuka)</a>'s only line in the song, and it's a good one!</p>
-<p><span class="npf_color_ross">&#12399;&#12540;&#12356;&#32771;&#12360;&#12390;&#12540;</span><br><span class="npf_color_ross">&#21069;&#20511;&#20581;&#24247;&#36820;&#21364;&#32771;&#12360;&#12390;&#65374;</span><br><br><span class="npf_color_ross"><i>haai kangaetee</i></span><br><span class="npf_color_ross"><i>maegari kenkou henkyaku kangaetee</i></span></p>
-<p><span class="npf_color_ross">Okay, go and contemplate</span><br><span class="npf_color_ross">Contemplate getting an advance on your health</span></p>
-<p>The dictionary will tell you &#21069;&#20511; is <i>zenshaku, </i>and normally that's true, but it's pronounced like <i>maegari </i>here. In other words, it's pronounced as if it was written &#21069;&#20511;&#12426;.</p>
+The font makes 視 look like 視. This is another older variant of the same kanji.
+
+<p class="npf_color_ross">
+はーい手開いてー<br>
+スマホと孤独を握って離さないね～</p>
+
+<p class="npf_color_ross"><i>
+haai te hiraitee<br>
+sumaho to kodaku o nigitte hanasenai nee</i></p>
+
+<p class="npf_color_ross">
+Okay, open your hands.<br>
+Your phone and loneliness are held and won't separate, eh?</p>
+
+Phones make you lonely despite being made to connect people. Many people also have a phone addiction, so they can't separate themselves from their phones. ~~I'm addicted to my laptop, which is different.~~
+
+<p class="npf_color_ross">
+はーい顔出してー<br>
+良いね！実家に顔出さないのにね～</p>
+
+<p class="npf_color_ross"><i>
+haai kaodashitee<br>
+iine! jikka ni kaodasenai noni nee</i></p>
+
+<p class="npf_color_ross">
+Okay, show me your face.<br>
+Yay! But you haven't shown it to your family in ages, eh?</p>
+
+Addicts tend to withdraw from society. Their family members may also choose to go no contact with them.
+
+<p class="npf_color_ross">
+口内炎の数を数えて</p>
+
+<p class="npf_color_ross"><i>
+kounaien no kazu o kazoete</i></p>
+
+<p class="npf_color_ross">
+I'll count the amount of mouth ulcers you have.</p>
+
+Count and amount both end in -ount, like how *kazu* and *kazoete* sound similar and use the same kanji.
+
+<p class="npf_color_ross">
+カロリー　カフェイン　脂質　糖質<br>
+好きでしょう？ねえ好きでしょう？</p>
+
+<p class="npf_color_ross"><i>
+karorii kafein shishitsu doushitsu<br>
+suki deshou? nee suki deshou?</i></p>
+
+<p class="npf_color_ross">
+Calories, caffeine, lipids, carbs;<br>
+you like those, right? Hey. You like those, right?</p>
+
+I'm not sure if it's accidentally or on purpose, but the<span class="npf_color_ross"> </span><span class="npf_color_ross"><i>suki deshou? nee suki deshou?</i></span><i> </i>is similar to the <i><span class="npf_color_ross">ii desho? nee ii desho?</span></i> in Ongentoro. I've decided to translate them similarly, too. Not like there's many other directions you can go, though.
+
+![My Ongentoro translation which is translated similarly](/assets/img/debitbit/callback.jpg)
+
+<p class="npf_color_ross">
+ポテチ　エナドリ　ラーメン　お酒<br>
+好きでしょう？ねえ好きでしょう？</p>
+
+<p class="npf_color_ross"><i>
+potechi enadori raamen osake<br>
+suki deshou? nee suki deshou?</i></p>
+
+<p class="npf_color_ross">
+Potato chips, energy drinks, ramen, alcohol;<br>
+you like those, right? Hey. You like those, right?</p>
+
+<p class="npf_color_ross">
+ゲーム　タバコ　<ruby>SNS<rt>ネット</rt></ruby>　夜更かし<br>
+好きでしょう？ねえ好きでしょう？</p>
+
+<p class="npf_color_ross"><i>
+geemu tabako netto yafukashi<br>
+suki deshou? nee suki deshou?</i></p>
+
+<p class="npf_color_ross">
+Video games, cigarettes, the internet, staying up late;<br>
+you like those, right? Hey. You like those, right?</p>
+
+[Read as "SNS"](https://en.wikipedia.org/wiki/Furigana#Other_effects) (**s**ocial **n**etworking **s**ervice: social media) but pronounced as "internet" (ネット, *netto*). This change is kind of interesting to me since ネット could fit where "SNS" is on Calogado's torso.
+
+![Calogado's SNS torso](/assets/img/debitbit/sns.jpg)
+
+To be fair, one of the first things you think when you think "internet" isn't Wikipedia, or online dictionaries, or Steam. Social media is basically what the internet is at this point… 
+
+<p class="npf_color_ross">
+自堕落　寝不足　サボり　横着<br>
+好きでしょう？デビットビット</p>
+
+<p class="npf_color_ross"><i>
+jidaraku nebusoku sabori ouchaku<br>
+suki deshou? debitto bitto</i></p>
+
+<p class="npf_color_ross">
+Decadence, sleep deprivation, procrastination, laziness;<br>
+you like those, right? Debit bit</p>
+
+[自堕落](https://jisho.org/word/%E8%87%AA%E5%A0%95%E8%90%BD) (*jidaraku*) means self-indulgence, and "[decadence](https://en.wiktionary.org/wiki/decadence#English)" also means self-indulgence… when used positively. When used negatively, however, it describes decay or deterioration (due to self-indulgence). 
+
+I thought this was interesting, and fit the song well, so I used a bit of a non-standard translation.
+
+[サボる](https://en.wiktionary.org/wiki/%E3%82%B5%E3%83%9C%E3%82%8B') (*saboru*) also can mean to skip work/school entirely.
+
+<p class="npf_color_ross">
+はーい声出してー<br>
+聞き返されないよう腹から出して～</p>
+
+<p class="npf_color_ross"><i>
+haai koe dashitee<br>
+kikikaesarenai you hara kara dashitee</i></p>
+
+<p class="npf_color_ross">
+Okay, open up and say<br>
+Say your true feelings so you won't repeat yourself again</p>
+
+
+<p class="npf_color_ross">
+はーい上向いてー<br>
+太陽の下で歩く練習して～</p>
+
+<p class="npf_color_ross"><i>
+haai uwa muitee<br>
+taiyou no shita de aruku renshuu shitee</i></p>
+
+<p class="npf_color_ross">
+Okay, look up at space<br>
+and learn how to walk beneath the sun's rays</p>
+
+~~It's really just "okay, look up" but I've tried to rhyme it~~
+
+You're a NEET and don't spend a lot of time outside. (NEET is also one of the tags on VocaDB for this song.) You need to learn how to touch grass.
+
+<p class="npf_color_ross">
+はーいよく聞いてー<br>
+都合の悪い報告もよく聞いて～</p>
+
+<p class="npf_color_ross"><i>
+haai yoku kiitee<br>
+tsugo no warui houkoku mo yoku kiitee</i></p>
+
+<p class="npf_color_ross">
+Okay, listen closely.<br>
+Listen closely to my inconvenient reports, too.</p>
+
+The first line, <span class="npf_color_ross">はーいよく聞いてー</span>, is <a href="https://vocadb.net/Ar/195347">Calogado (Kasuka)</a>'s only line in the song, and it's a good one!
+
+
+<p class="npf_color_ross">
+はーい考えてー<br>
+<ruby>前借<rt>前借り</rt></ruby>健康返却考えて～</p>
+
+<p class="npf_color_ross"><i>
+haai kangaetee<br>
+maegari kenkou henkyaku kangaetee</i></p>
+
+<p class="npf_color_ross">
+Okay, go and contemplate<br>
+Contemplate getting an advance on your health</p>
+
+The dictionary will tell you 前借 is *zenshaku*, and normally that's true, but it's pronounced like *maegari* here. In other words, it's pronounced as if it was written 前借り. (These basically mean the same thing)
 
 Obviously, you can't get an "advance on your health." Calogado's teasing you for not taking good care of your body.
 
-<p><a href="https://www.youtube.com/watch?v=7O9PFfabVkk&amp;lc=UgwVYXmg77IWE5whcpB4AaABAg&amp;pp=0gcJCSIANpG00pGi">Here's an interesting comment that I saw</a>:</p>
-<img src="https://64.media.tumblr.com/6b7c322fb42d2a08293b7ba034032209/c0f4117360640ed5-2e/s1280x1920/87ac141f4e6bd2b25ace7450d88fe1c5538b15bc.pnj">
+Here's [an interesting comment that I saw](https://www.youtube.com/watch?v=7O9PFfabVkk&lc=UgwVYXmg77IWE5whcpB4AaABAg&pp=0gcJCSIANpG00pGi):
+
+![YouTube comment in Japanese](/assets/img/debitbit/comment2.jpg)
 
 > デビットは銀行口座などの「引き落とし」、ビットは「最小単位」を意味してて 「健康を前借して生きている状態がいずれ口座から引き落とされる」って感じで[1:05](https://www.youtube.com/watch?v=7O9PFfabVkk&t=65s)の歌詞にあってて好き
 
 *A "debit" is a withdrawal from a bank account, and "bit" is "the smallest amount," so I like the lyrics' feeling at 1:05 of "living by borrowing health will eventually put your account into debt."*
 
-Health is money, your account is your life...and "debt" is death. You'll die if you keep indulging yourself. Even small amounts add up. Something like that.
+Health is money, your account is your life… and "debt" is death. You'll die if you keep indulging yourself. Even small amounts add up. Something like that.
 
-<img src="https://64.media.tumblr.com/9263c98223a691542ea8b2920d0b098e/c0f4117360640ed5-98/s1280x1920/ec5430ef08030e0d2f1eca9680df337526f9222b.pnj">
+![A still of 1:05 seconds into DebitBit; Calogado is pressing their finger against their head](/assets/img/debitbit/kangaete.jpg)
 
 (This is 1:05, by the way.)
 
 <p class="npf_color_ross">
-他人の引き出物<br>
+<ruby>他人<rt>人</rt></ruby>の引き出物<br>
 君の吹き出物</p>
 
 <p class="npf_color_ross"><i>
@@ -206,13 +325,12 @@ are your rash.</p>
 
 他人 is spelled as *tanin* (other people), but pronounced as *hito* (people).
 
-During this part in the MV, Calogado goes ahead and circles [ご欠席](https://en.wiktionary.org/wiki/%E6%AC%A0%E5%B8%AD) (gokesseki, not attending)* for you. 
+During this part in the MV, Calogado goes ahead and circles [ご欠席](https://en.wiktionary.org/wiki/%E6%AC%A0%E5%B8%AD) (gokesseki, not attending)<sup><a href="#fn2" id="r2">[2]</a></sup> for you, in a big black marker. 
 
 I touched on it previously, but this is another social isolation thing. You can't attend weddings, nor can you be happy for others. 
 
-<img src="https://64.media.tumblr.com/c30fb3fdfb4cb2200939f8e87c5db67b/c0f4117360640ed5-5e/s500x750/cbe125698f8f80f3250f27f4a8cde28a849dc311.pnj">
+!["Not attending" circled on the RSVP](/assets/img/debitbit/wedding.jpg)
 
-<p>*ご (go) or お (<i>o</i>) before a word (御 in kanji for both) <a href="https://en.wikipedia.org/wiki/Honorific_speech_in_Japanese#Honorific_prefixes"> just makes the word more formal</a>.</p>
 
 <p class="npf_color_ross">
 野菜　お魚　ぬるま湯　薬<br>
@@ -226,7 +344,7 @@ kirai deshou? nee kirai deshou?</i></p>
 Vegetables, fish, a boring life, medicine;<br>
 you hate those, right? Hey. You hate those, right?</p>
 
-<p><a href="https://en.wiktionary.org/wiki/%E3%81%AC%E3%82%8B%E3%81%BE%E3%82%86#Japanese">&#12396;&#12427;&#12414;&#28271;</a> is literally "lukewarm water," but used figuratively to mean a boring/dull life. "Lukewarm" in English is also used similarly.</p>
+[ぬるま湯](https://en.wiktionary.org/wiki/%E3%81%AC%E3%82%8B%E3%81%BE%E3%82%86#Japanese) is literally "lukewarm water," but used figuratively to mean a boring/dull life. "Lukewarm" in English is also used similarly.
 
 <p class="npf_color_ross">
 ビタミン　ミネラル　酵素　鉄分<br>
@@ -265,7 +383,7 @@ Cleaning, laundry, social interaction, dressing yourself;<br>
 you hate those, right? Hey. You hate those, right?</p>
 
 <p class="npf_color_ross">
-『微細な負債　このくらいいいかって　見送りを　見送り続けて』<br>
+『<ruby>微細<rt>些細</rt></ruby>な負債　このくらいいいかって　見送りを　見送り続けて』<br>
 「バター　砂糖　醤油　マヨネーズ　塩 生クリーム　ニンニク　マーガリン」<br>
 (お好きでしょう？ねえ好きでしょう？)</p>
 
@@ -279,9 +397,11 @@ you hate those, right? Hey. You hate those, right?</p>
 「butter, sugar, soy sauce, salt, fresh cream, garlic, margarine」<br>
 (You love those, right? Hey. You like those, right?)</p>
 
-<p>The lyrics here are choppy and strange on purpose, to represent your mind and body breaking down. So if the translation makes little sense, that's not me. Mostly.</p>
-<p>&#24494;&#32048; is written as <i>bisai</i> but pronounced as &#20123;&#32048; (<i>sasai</i>). <i>bisai</i> means "<a href="https://en.wiktionary.org/wiki/%E4%BA%9B%E7%B4%B0">very small</a>," while <i>sasai</i> is more like "<a href="https://en.wiktionary.org/wiki/%E4%BA%9B%E7%B4%B0">so small that it's unimportant or trivial.</a>" It's a more negative word.</p>
-<p>I will insist on the interpretation that "debt" is not monetary debt. Addictions can start like, "well, if I do it just one time..." (<span class="npf_color_ross">"this much is okay" you say, letting go and moving on</span>)</p>
+The lyrics here are choppy and strange on purpose, to represent your mind and body breaking down. So if the translation makes little sense, that's not me. Mostly.
+
+微細 is written as *bisai* but pronounced as 些細 (*sasai*). bisai means "[very small](https://en.wiktionary.org/wiki/%E4%BA%9B%E7%B4%B0)," while sasai is more like "so small that it's unimportant or trivial." It's a more negative word.
+
+I will insist on the interpretation that "debt" is not monetary debt. Addictions can start like, "well, if I do it just one time…" (<span class="npf_color_ross">"this much is okay" you say, letting go and moving on</span>)
 
 <p class="npf_color_ross">
 『積み重なって　膨れ上がって　返せなくって　逃げるしかなくて』<br>
@@ -298,7 +418,7 @@ you hate those, right? Hey. You hate those, right?</p>
 「cake, pizza, soda, ice cream, <a href="https://en.wikipedia.org/wiki/Aburasoba">aburasoba</a>, deep-frying, cheese, <a href="https://en.wikipedia.org/wiki/Yakiniku">yakiniku</a>」<br>
 (You love those, right? Hey. You like those, right?)</p>
 
-<p>The addiction quickly becomes too much to control, and you're too deep into it (<span class="npf_color_ross">it piles up, swells up, can't pay it back</span>). You try to quit your addiction (<span class="npf_color_ross">run away</span>).</p>
+The addiction quickly becomes too much to control, and you're too deep into it (<span class="npf_color_ross">it piles up, swells up, can't pay it back</span>). You try to quit your addiction (<span class="npf_color_ross">run away</span>).
 
 <p class="npf_color_ross">
 『養生今更　手続きどれだ　重い体じゃ　追手巻けぬまま』<br>
@@ -346,45 +466,71 @@ a lot debitto bitto</i></p>
 <p class="npf_color_ross">
 a lot debit bit</p>
 
-<p>After this, you wake up! (Calogado was nice enough to give you an injection.) Was it&hellip; all a dream!? If you watch the video on Niconico Douga, many comments that ask "<a href="https://jisho.org/word/%E5%A4%A2%E3%82%AA%E3%83%81">&#22818;&#12458;&#12481;</a>&#65311;&#65281;" (<i>yumeochi</i>) will start to appear. As the Wiktionary article says, this is the term for a "was it all a dream?" ending.</p>
-<p>But then! Calogado appears right above you. It's an open-ended ending!</p>
-<p>Like, for example, how someone believes they have recovered from their addiction but then are dragged right back into it. Perhaps? Perchance? Or am I overthinking this one?</p>
+After this, you wake up! (Calogado was nice enough to give you an injection.) Was it… all a dream!? If you watch the video on Niconico Douga, many comments that ask "[夢オチ](https://jisho.org/word/%E5%A4%A2%E3%82%AA%E3%83%81)？！" (*yumeochi*) will start to appear. As the Wiktionary article says, this is the term for a "was it all a dream?" ending.
+
+But then! Calogado appears right above you. It's an open-ended ending!
+
+Like, for example, how someone believes they have recovered from their addiction but then are dragged right back into it. Perhaps? Perchance? Or am I overthinking this one?
 
 ### Final thoughts
-<p>I wish Calogado was MY NURSE!!! Gah! Calogado, wait for me, the hospital is not too far! If you see me in a hospital room locked up with Calogado, don't help me, I'm exactly where I want to be!!! </p>
-<p>We all can't get what we want in this life, though, and I'm unfortunately in the universe where Calogado is not real. Maybe next time.</p>
+I wish Calogado was MY NURSE!!! Gah! Calogado, wait for me, the hospital is not too far! If you see me in a hospital room locked up with Calogado, don't help me, I'm exactly where I want to be!!!
+
+We all can't get what we want in this life, though, and I'm unfortunately in the universe where Calogado is not real. Maybe next time.
 
 ## An aside: Why's DebitBit so popular!?
-<p>Okay. I want to talk about this. I need to talk about it so bad.&nbsp;</p>
-<p>Something that surprised me about DebitBit was its immediate popularity. The first preview has 76k likes on Twitter. <a href="https://x.com/avogado6/status/2088971666831577124?s=20">The second</a> has 46k; <a href="https://x.com/avogado6/status/2089695725508776122?s=20">the third</a> 40k; <a href="https://x.com/avogado6/status/2089695725508776122?s=20">the fourth</a> 24k; and <a href="https://x.com/avogado6/status/2090414209599410574?s=20">the "DebitBit WIP 1" 40 second audio</a> has 72k. It's mental. </p>
-<p>Even avogado6 is surprised at its popularity, particularly on TikTok, a platform they <a href="https://x.com/avogado6_vocalo/status/2093257069243797703?s=20">had to make an account on recently to prevent DebitBit reuploads</a>.</p>
-<p><a href="https://x.com/Billboard_JAPAN/status/2100064899452035458?s=20">It's topped the Niconico Vocaloid Songs top 20 chart for three weeks in a row.</a></p>
-<p>So, I've been wondering. Why did it blow up!?&nbsp;</p>
-<p>I've thought about it for a while and came up with a couple of reasons.</p>
-<ol><li>Calogado (Yamai)</li>
-</ol>
-<p>Despite no one knowing who Calogado is, their sexiness and <i>dosukebe</i>-ness have propelled DebitBit to immense popularity. (As I've already mentioned.) The, um, <a href="https://youtu.be/mfqa8LlAvco">most attractive character in fiction</a>, if you will.</p>
-<p>I see them often referred to as "the nurse," which is not their name &mdash; their name's Calogado. But Calogado's been getting a lot more popular because of DebitBit! </p>
-<p>There's even a small anglophone fandom for them on Twitter. Before, I could count the number of English-speaking Calogado fans on my hands, but now I'd need a few extra hands.</p>
-<p>2. Song's good</p>
-<p>It really fucking is.</p>
-<p>2a. It's exactly the kind of song TikTokers like</p>
-<p>Let me draw your attention to a YouTube comment I saw. (can't find the link RIP but it existed at some point please believe me)</p>
+Okay. I want to talk about this. I need to talk about it so bad. 
 
-<img src="https://64.media.tumblr.com/623c7cdabc860366912652b062d50ed8/c0f4117360640ed5-56/s1280x1920/c4f247d6d7ffc74afeb7e5ba66c6e7b797b90def.pnj">
+Something that surprised me about DebitBit was its immediate popularity. The first preview has 76k likes on Twitter. [The second](https://x.com/avogado6/status/2088971666831577124) has 46k; [the third](https://x.com/avogado6/status/2089695725508776122) 40k; [the fourth](https://x.com/avogado6/status/2089695725508776122) 24k; and the ["DebitBit WIP 1" 40 second audio](https://x.com/avogado6/status/2090414209599410574) has 72k. It's mental.
+
+Even avogado6 is surprised at its popularity, particularly on TikTok, a platform they [had to make an account on recently to prevent DebitBit reuploads](https://x.com/avogado6_vocalo/status/2093257069243797703).
+
+[It's topped the Niconico Vocaloid Songs top 20 chart for three weeks in a row.](https://x.com/Billboard_JAPAN/status/2100064899452035458)
+
+So, I've been wondering. Why did it blow up!? 
+
+I've thought about it for a while and came up with a couple of reasons.
+
+1. Calogado (Yamai) 
+
+Despite no one knowing who Calogado is, their sexiness and *dosukebe*-ness have propelled DebitBit to immense popularity. (As I've already mentioned.) Nurses are very sexy, so it makes sense. The, um, [most attractive character in fiction](https://youtu.be/mfqa8LlAvco), if you will.
+
+I see them often referred to as "the nurse," which is not their name — their name's Calogado. But Calogado's been getting a lot more popular because of DebitBit!
+
+There's even a small anglophone fandom for them on Twitter. Before, I could count the number of English-speaking Calogado fans on my hands, but now I'd need a few extra hands.
+
+2. Song's good
+
+It really fucking is.
+
+2a. It's exactly the kind of song TikTokers like
+
+Let me draw your attention to a YouTube comment I saw. (can't find the link RIP but it existed at some point please believe me)
+
+![YouTube comment in Japanese](/assets/img/debitbit/comment3.jpg)
 
 >全体的に音がずっと絶えなくて画面も情報量が多いドパガキ向けの動画だから「この曲好きでしょう？」って言われてる気がして良き
 
-<p><i>Generally, this is a bunch of constant noise and overstimulating images, it's a video that's geared towards </i><i><a href="https://en.wiktionary.org/wiki/%E3%83%89%E3%83%91%E3%82%AC%E3%82%AD#Japanese">dopagaki</a></i><i> so "you like this song, right?" is basically what it's saying and it's so good</i></p>
-<p>And this is exactly what I feel, too. The reason why it's popular on TikTok is because it's <i>dopagaki</i>-core. I don't mean this as a bad thing. As I said, DebitBit is insanely good; loud and in-your-face stuff is my favorite thing ever.</p>
-<p>And stuff that's popular on TikTok is also popular everywhere else since TikTok is used by basically everyone. &hellip;Except me, I don't use it. Hasn't Used TikTok Since The Furry Wars of 2019 Award.</p>
-<p>3. It's memetic</p>
-<p>I mentioned before that avogado6 released pretty much every single DebitBit asset to the public. It's so easy to make covers with it, so you see it everywhere.</p>
-<p>4. avogado6</p>
-<p>is an extremely popular illustrator, so anything they make is going to have at least a little motion to begin with.&nbsp;</p>
-<p>I thought Ongentoro was going to be Calogado's most popular song until DebitBit released.</p>
-<p>5. Luck</p>
-<p>Everything that blows up online needs a little RNG.&nbsp;</p>
+*Generally, this is a bunch of constant noise and overstimulating images, it's a video that's geared towards [dopagaki](https://en.wiktionary.org/wiki/%E3%83%89%E3%83%91%E3%82%AC%E3%82%AD#Japanese) so "you like this song, right?" is basically what it's saying and it's so good*
+
+And this is exactly what I feel, too. The reason why it's popular on TikTok is because it's dopagaki-core. I don't mean this as a bad thing. As I said, DebitBit is insanely good; loud and in-your-face stuff is my favorite thing ever.
+
+And stuff that's popular on TikTok is also popular everywhere else since TikTok is used by basically everyone. …Except me, I don't use it. Hasn't Used TikTok Since The Furry Wars of 2019 Award.
+
+3. It's memetic
+
+I mentioned before that avogado6 released pretty much every single DebitBit asset to the public. It's so easy to make covers with it, so you see it everywhere.
+
+4. avogado6
+
+is an extremely popular illustrator, so anything they make is going to have at least a little motion to begin with. 
+
+I thought Ongentoro was going to be Calogado's most popular song until DebitBit released.
+
+5. Luck
+
+Everything that blows up online needs a little RNG.
+
+And there are definitely a lot more reasons than that, but I just wanted to throw a couple out there. Calogado's popularity is seriously completely out of left field. They were my nichegem.
 
 ## Questions I've never been asked
 ### Can I use this translation?
@@ -413,7 +559,7 @@ That's not my problem.
 
 I KNOWWWWW I KNOW OKAY? I'm sorry. It's not my fault I have ADHD! 
 
-### I have other questions...
+### I have other questions…
 
 Please feel free to send a message!
 
@@ -422,3 +568,7 @@ A big thank you forever and ever to the people who supported my Ongentoro post b
 
 And thank you for reading my post! I hope you liked it! Rate 1-10? Haha. No. Don't rate it
 
+## Footnotes
+ <p id="fn1"><a href="#r1">[1]</a> <a href="https://en.wiktionary.org/wiki/%E3%81%A9#Etymology_2"><i>do</i></a> is an intensifier. So <i>dosukebe</i> might be "super pervert(ed)."
+
+ <p id="fn2"><a href="#r2">[2]</a> ご (<i>go</i>) or お (<i>o</i>) before a word (御 in kanji for both) <a href="https://en.wikipedia.org/wiki/Honorific_speech_in_Japanese#Honorific_prefixes"> makes the word more formal</a>.</p>
