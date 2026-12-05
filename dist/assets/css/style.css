@@ -39,14 +39,19 @@ https://coolors.co/generate
     color: #c2218f;
 }
 .skip-to-content-link {
-      z-index:-99;
-  margin:.25rem;
-  padding:.25rem;
-  position:absolute
+    position:absolute;
+    display:inline-block;
+    left:0px;
+    top:-1000px;
+    overflow:hidden;
+    transition:top 0.25s ease;
+    background:var(--background);
+    color:var(--link);
+    z-index:1000;
+    padding:5px;
 }  
 .skip-to-content-link:focus {
-  z-index:99;
-  position:relative
+    top: 0;
 }
 
 
@@ -81,9 +86,6 @@ sup a {
     font-size:.8rem;
     text-decoration: none;
     color: var(--accent);
-}
-sup a:hover {
-    color: var(--main);
 }
 /* headers */
 h1, h2, h3, h4 {
@@ -145,13 +147,10 @@ blockquote {
 
 a {
     color: var(--accent);
-    text-decoration-color: var(--accent);
-    text-decoration-thickness: 2px;
-    text-decoration-style:line;
+    text-decoration: var(--accent) underline 2px;
     text-underline-offset: 4px;
 }
 a:hover {
-    text-decoration:none;
     background-color:var(--accent); 
     color:var(--bg);  
 
@@ -162,7 +161,7 @@ a:visited {
 }
 a:visited:hover {
     color:var(--bg);
-    text-decoration:none;
+    text-decoration-color:var(--bg);
 }
 ::marker {
     color:var(--accent);
@@ -259,7 +258,6 @@ Responsiveness
         "footer";
   }
   aside {
-
     min-height:70px;
     max-width:100%;
     position:initial;
@@ -271,7 +269,6 @@ Responsiveness
         align-items:center;
         justify-content:center;
         flex-wrap:wrap;
-
     }
 }
   header {
@@ -300,7 +297,8 @@ Responsiveness
     body {
         font-size:1rem;
     }
-    li {line-height:1.45rem;}
+    button{font-size:90%;}
+    li {line-height:1.5rem;}
     main {margin:1rem;}
     footer {
         font-size:14.5px;

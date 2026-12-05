@@ -11,14 +11,14 @@ My website:
 * is responsive, mobile-friendly, and [accessible](posts/accessibility.html)
 * contains some swearing and suggestive themes, but nothing beyond a teen ESRB rating
 * is run by an adult (me!)
-* uses Javascript to:
-  * display "site last updated" and "page last updated" time in the footer <span class="nomobile">and local time in the sidebar</span>
-  * display the status.cafe widget
-  * display some webrings
-  * switch themes (light/dark)
-  * operate the guestbook
-  * choose a random song from my Vocaloid playlist (below)
 * [uses 0.20g of CO2/view](https://www.websitecarbon.com/website/sinigang-neocities-org/)
+* uses Javascript for:
+  * time (local time, site update time)
+  * status.cafe widget
+  * some webrings
+  * switching themes (light/dark)
+  * the guestbook
+  * choosing a random song from my Vocaloid playlist (below)
 
 If you're interested in keeping up with website updates, you can [subscribe to my RSS feed](feed.xml) or [follow me on Neocities](https://neocities.org/site/sinigang).
 
