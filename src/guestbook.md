@@ -1,7 +1,7 @@
 ---
 title: "Guestbook"
 layout: "main.html"
-date: Last Modified
+date: git Last Modified
 ---
 <span class="d-js-required">
 

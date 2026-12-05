@@ -1,8 +1,8 @@
 ---
 title: "Artifical Intelligence"
 layout: "post.html"
-date: git Created
-updated: 2026-04-01
+date: 2026-11-15
+updated: 2026-12-05 
 tags: 
     - website
     - post

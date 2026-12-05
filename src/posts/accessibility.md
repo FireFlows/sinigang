@@ -1,8 +1,8 @@
 ---
 title: "Accessibility"
 layout: "post.html"
-date: git Created
-updated: 2026-04-01
+date: 2026-07-26
+updated: 2026-12-04
 tags: 
     - website
     - post

@@ -1,7 +1,7 @@
 ---
 title: "Home"
 layout: "utaumain.html"
-date: Last Modified
+date: git Last Modified
 ---
 
 Hi, my name is Fire and I love UTAU so much I created one! Click the links at the top to learn more!!!

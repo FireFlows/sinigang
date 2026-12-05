@@ -1,7 +1,7 @@
 ---
 title: "Bookmarks"
 layout: "main.html"
-date: Last Modified
+date: git Last Modified
 ---
 *Also see: [UTAU resources](/utau/resources.html)*  
 *Also see: [Accessibility links](/posts/accessibility.html#links)*

@@ -1,7 +1,7 @@
 ---
 title: "Home"
 layout: "main.html"
-date: Last Modified
+date: git Last Modified
 ---
 
 ## Introduction

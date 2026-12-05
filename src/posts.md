@@ -1,6 +1,7 @@
 ---
 title: "Posts"
 layout: "main.html"
+date: git Last Modified
 ---
 <style>
 main {
