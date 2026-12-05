@@ -11,7 +11,7 @@ My website:
 * is responsive, mobile-friendly, and [accessible](posts/accessibility.html)
 * contains some swearing and suggestive themes, but nothing beyond a teen ESRB rating
 * is run by an adult (me!)
-* [uses 0.20g of CO2/view](https://www.websitecarbon.com/website/sinigang-neocities-org/)
+* [uses 0.15g of CO2/view](https://www.websitecarbon.com/website/sinigang-neocities-org/)
 * uses Javascript for:
   * time (local time, site update time)
   * status.cafe widget
