@@ -18,6 +18,7 @@ My website:
   * switch themes (light/dark)
   * operate the guestbook
   * choose a random song from my Vocaloid playlist (below)
+* [uses 0.20g of CO2/view](https://www.websitecarbon.com/website/sinigang-neocities-org/)
 
 If you're interested in keeping up with website updates, you can [subscribe to my RSS feed](feed.xml) or [follow me on Neocities](https://neocities.org/site/sinigang).
 

@@ -16,6 +16,16 @@ It really isn't as impossible as you might think. A global language attribute, a
 
 Making my website accessible to as many people as possible is one of my top priorities, in a world where [most websites are not accessible to disabled users](https://webaim.org/projects/million/). 
 
+## Accessibility and me
+
+I have ADHD, so it's extremely difficult for me to focus on one thing at a time. This problem is exacerbated when someone has 50 billion widgets on their website. I don't mind it when people have *some* widgets on their site, but you don't need to fill every single empty space with them!
+
+Flashing images, popups (!?), and autoplay are also huge distractions for me. It's like my brain activity was transferred to a website, and not in a good way. 
+
+My eyesight is also not that great, and I have a hard time reading a lot of website text on Neocities because the contrast is poor or the font is too small or the font is not meant for body text.
+
+I don't expect everyone on the Indie Web to cater to me specifically, but I know it's not just me who has these problems: many others have expressed their grievances with certain indieweb "practices." By making your website inaccessible you're turning away a lot of people who would otherwise love to read what you've written.
+
 ## How my website is accessible
 
 * colors tested for contrast 
@@ -40,9 +50,9 @@ I plan to add more accessibility features in the future.
 <h2 id="links">Links</h2>
 
 * [Accessible Webmastery](https://accessible-webmastery.neocities.org/)
+* [ADHD-Friendly Web Design](https://www.boia.org/blog/adhd-friendly-web-design-minimizing-distractions)
 * [beepbird's articles on accessibility](https://www.beepbird.net/articles/index.html)
 * [Color Contrast Checker](https://webaim.org/resources/contrastchecker/)
-* [No, You Don't Need a Separate "Accessible Version" of Your Website](https://www.boia.org/blog/no-you-dont-need-a-separate-accessible-version-of-your-website)
 * [Responsiveness resources](https://kalechips.net/responsive/resources)
 * [w3school's article on responsive web design](https://www.w3schools.com/css/css_rwd_intro.asp)
 * [WAVE Web Accessibility Evaluation Tool](https://wave.webaim.org/)

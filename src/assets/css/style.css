@@ -294,9 +294,6 @@ Responsiveness
 }
 @media screen and (max-width: 500px) {
     /*phone sizes and such*/
-    body {
-        font-size:1rem;
-    }
     li {line-height:1.45rem;}
     main {margin:1rem;}
     footer {

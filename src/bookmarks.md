@@ -2,14 +2,10 @@
 title: "Bookmarks"
 layout: "main.html"
 ---
-
-
 *Also see: [UTAU resources](/utau/resources.html)*  
 *Also see: [Accessibility links](/posts/accessibility.html#links)*
 
-I love links. I often say \<a> is my favorite HTML tag. Because it is.
-
-These links are all free, have little/no ads, are browser-based, and are mobile compatible unless stated otherwise. And are hand-curated lovingly. by me
+My favorite HTML tag is the anchor tag, so here are a bunch of anchor tags, all lovingly hand-curated by yours truly. These links are all accessible, responsive, etc. unless otherwise stated. And they're also all free.
 
 ## Webmastery
 
@@ -90,6 +86,8 @@ These links are all free, have little/no ads, are browser-based, and are mobile 
 
 ## Fun and Games
 
+Browser-based games.
+
 ### Classic games
 <dl>
 
@@ -134,7 +132,7 @@ These links are all free, have little/no ads, are browser-based, and are mobile 
 ### Linguistics
 <dl>
 
-<dt><a href="https://ipachart.com">Interactive IPA Chart</a> 
+<dt><a href="https://www.ipachart.com/">Interactive IPA Chart</a> 
 
 <dt><a href="https://ipa-reader.com">IPA Reader</a>
 <dd>Reads out IPA in a TTS voice of your choice 
@@ -245,7 +243,7 @@ Games that change their answer every day and end in "-le"
 <dt><a href="https://littlealchemy2.com/">Little Alchemy 2</a>
 <dd>The sequel to Little Alchemy. Merge more elements to make even more elements
 
-<dt><a href="https://apod.nasa.gov/apod/astropix.html">NASA Astro Pix</a>
+<dt><a href="https://science.nasa.gov/apod/">NASA Astro Pix</a>
 <dd>Daily astronomy photos/videos
 
 <dt><a href="https://nationstates.net">Nation States</a>
@@ -337,8 +335,3 @@ Games that change their answer every day and end in "-le"
 <dd>An in-depth look into gender dysphoria. 
 
 </dl>
-
-## Graveyard
-Links that no longer work. May they rest in peace
-
-* [Dumby's Casino](https://dumby.neocities.org/casino)
