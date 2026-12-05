@@ -18,7 +18,7 @@ My website:
   * status.cafe widget
   * some webrings
   * switching themes (light/dark)
-  * the guestbook
+  * guestbook
   * choosing a random song from my Vocaloid playlist (below)
 
 If you're interested in keeping up with website updates, you can [subscribe to my RSS feed](feed.xml) or [follow me on Neocities](https://neocities.org/site/sinigang).

@@ -13,6 +13,9 @@ PROTECTION DO NOT ENABLE HOTLINK PROTECTION. THANKS
 
 ## to add
 
+* ## FIX DATES ##
+* page last updated should show only whwen the material was last udpated not when da layotu was last udpated
+* last updated/ created dates for posts
 * en/jp switcher? (for at least some content, e.g. terms of use, voicebank)
 * mobile burger menu?
 * create better bookmarks setcion ?? (https://osteophage.neocities.org/projects/templates/bibliodex),
@@ -100,3 +103,6 @@ https://brisray.com/web/webring-list.htm
 https://www.11ty.dev/docs/dates/
 https://www.raymondcamden.com/2020/02/06/adding-a-last-edited-field-to-eleventy
 https://karlynelson.com/posts/how-to-handle-dates-in-11ty/
+https://meiert.com/blog/eleventy-git-last-modified/
+
+https://saneef.com/blog/fix-dates-on-eleventy-rss-feeds/

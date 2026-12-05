@@ -21,10 +21,6 @@ jobs:
     # This example uses a Node.js toolchain to build a site
     # If you don't need Node.js to build your site, you can omit this.
     # If you have a different build process, replace this with your own build steps
-    - name: Install deps and build
-      run: |
-        npm i
-        npm run build
     # When the dist_dir is ready, deploy it to neocities
     # Here we deploy the folder named `public`
     - name: Deploy to neocities
