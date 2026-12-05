@@ -33,7 +33,7 @@ img {
 
 On October 14th, 2026, I published [a post analyzing DebitBit](https://www.tumblr.com/fire7541/830487955029278720/debitbit?source=share) to Tumblr and I decided I would also post it on my website. This is a "sequel" to my [post about Ongentoro](ongentoro.html). ~~Currently the formatting is kind of bad because I just copied and pasted it directly from Tumblr but I will format it better soon OK thanks~~
 
-<iframe width="356" height="200" id="youtube_iframe" src="https://www.youtube.com/embed/7O9PFfabVkk?feature=oembed&amp;enablejsapi=1&amp;origin=https://safe.txmblr.com&amp;wmode=opaque" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen title="&#12487;&#12499;&#12483;&#12488;&#12499;&#12483;&#12488; / &#12459;&#12525;&#12460;&#12489;"></iframe>
+<iframe width="560" height="315" id="youtube_iframe" src="https://www.youtube.com/embed/7O9PFfabVkk?feature=oembed&amp;enablejsapi=1&amp;origin=https://safe.txmblr.com&amp;wmode=opaque" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen title="&#12487;&#12499;&#12483;&#12488;&#12499;&#12483;&#12488; / &#12459;&#12525;&#12460;&#12489;"></iframe>
 
 
 ## Title
