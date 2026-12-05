@@ -19,11 +19,13 @@ Despite that fact, [most websites are not accessible to disabled users](https://
 
 ## Accessibility and me
 
-I have ADHD, so it's extremely difficult for me to focus on one thing at a time. This problem is exacerbated when someone has 50 billion widgets on their website. I don't mind it when people have *some* widgets on their site, but you don't need to fill every single empty space with them!
+I have ADHD, so it's extremely difficult for me to focus on one thing at a time. This problem is exacerbated when someone has 50 billion widgets on their website. 
 
 Flashing images, moving things, popups (!? Please do not put popups on your website; aren't we all trying to escape from those here?), and autoplay are also huge distractions for me. It's like my brain activity was transferred to a website, and not in a good way. 
 
-My eyesight is also not that great, and I have a hard time reading a lot of website text on Neocities because the contrast is poor or the font is too small or the font is not meant for body text.
+Some of these are tolerable in *moderation* (e.g. I'm OK with a scrolling button wall or two), but many people of their way to overdo them. Most of the time, these are completely useless additions that actively make your website worse, more uncomfortable, and more hostile.
+
+My eyesight is also not that great; I have a hard time reading a lot of website text on Neocities because the contrast is poor or the font is too small or the font is not meant for body text.
 
 I don't expect everyone on the Indie Web to cater to me specifically, but I know it's not just me who has these problems: many others have expressed their grievances with certain indieweb "practices." By making your website inaccessible, you're turning away a lot of people who would otherwise love to read what you've written.
 

@@ -4,9 +4,9 @@ layout: "main.html"
 date: git Last Modified
 ---
 ## About the Webmaster
-* 19 years old (04/30/2007)
+* 19 years old (April 30th, 2007)
 * they/them
-* US East Coaster (North Carolina) <span class="showmobile">([time right now](https://time.is/ET))</span>
+* from USA, North Carolina <span class="showmobile">([time right now](https://time.is/ET))</span>
 * autistic ADHDer
 * mixed Filipino/white
 * speaks English and some Japanese
@@ -29,19 +29,19 @@ I like these but a bit less
 * Public transportation
 
 ### Uses
-* Consoles: LCD 256GB Steam Deck and Nintendo Switch Lite
-* Drawing program: Procreate, rarely Clip Studio Paint (iPad), Krita or MSPaint (laptop)
-* Drawing tablet: Wacom Bamboo CTH-670
-* Earbuds: Airpods Pro 3
-* Laptop: Lenovo IdeaPad Slim 3
-* Microphone: RODE NT-USB Mini
-* Phone: iPhone 11
-* RSS reader: NetNewsWire
-* Tablet: iPad A16 (2025)
+* **Consoles**: LCD 256GB Steam Deck and Nintendo Switch Lite
+* **Drawing program**: Procreate, rarely Clip Studio Paint (iPad), Krita or MSPaint (laptop)
+* **Drawing tablet**: Wacom Bamboo CTH-670
+* **Earbuds**: Airpods Pro 3
+* **Laptop**: Lenovo IdeaPad Slim 3
+* **Microphone**: RODE NT-USB Mini
+* **Phone**: iPhone 11
+* **RSS reader**: NetNewsWire
+* **Tablet**: iPad A16 (2025)
     * 1st gen Apple Pencil
-* UTAU: OpenUTAU, OREMO, RecStar
-* Web browser: Firefox
-* Word processor: Ellipsus
+* **UTAU**: OpenUTAU, OREMO, RecStar
+* **Web browser**: Firefox
+* **Word processor**: Ellipsus
 
 <!--
 make a table?

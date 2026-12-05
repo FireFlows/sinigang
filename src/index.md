@@ -10,7 +10,7 @@ Hi! My name is Fire and I like websites so much I made my own. Please make yours
 
 My website:
 * is responsive, mobile-friendly, and [accessible](posts/accessibility.html)
-* contains some swearing and suggestive themes, but nothing beyond a teen ESRB rating
+* contains *some* swearing and suggestive themes, but nothing beyond a teen ESRB rating
 * is run by an adult (me!)
 * [uses 0.15g of CO2/view](https://www.websitecarbon.com/website/sinigang-neocities-org/)
 * uses Javascript for:

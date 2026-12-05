@@ -10,7 +10,7 @@ https://coolors.co/generate
     --main: #333;
     --bg: #fafafa;
     --aside: #ebebeb;
-    --accent:#6632e0;
+    --accent:#6a3fd1;
     --bq:#62556e;
 }
  [theme="dark"]{
@@ -27,7 +27,7 @@ https://coolors.co/generate
     color: #d48429;
 }
 .npf_color_ross {
-    color: #21c54a;
+    color: #17be41;
 }
 .npf_color_rachel {
     color: #299bc9;
@@ -124,8 +124,7 @@ details[open] summary {
     dt{line-height:1.5rem;margin-top:8px;}
     dd{
         margin-top:8px;
-        padding-left:8px;
-        border-left: 2px solid var(--bq);
+ 
     }
 button {
     border: 2px solid var(--bq);
@@ -138,7 +137,7 @@ button:hover {
     background-color: var(--main);
 }
 
-blockquote {
+blockquote, dd {
     border-left: 5px solid var(--bq);
     background-color: var(--aside);
     padding: 8px 20px 8px 20px;
@@ -167,6 +166,7 @@ a:visited:hover {
 ::marker {
     color:var(--accent);
 }
+strong,b,h3,h4,h5,h6 { color:var(--accent)}
 li {
     line-height:1.65rem;
 }
