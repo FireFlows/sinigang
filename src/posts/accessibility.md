@@ -42,6 +42,7 @@ I plan to add more accessibility features in the future.
 * [Accessible Webmastery](https://accessible-webmastery.neocities.org/)
 * [beepbird's articles on accessibility](https://www.beepbird.net/articles/index.html)
 * [Color Contrast Checker](https://webaim.org/resources/contrastchecker/)
+* [No, You Don't Need a Separate "Accessible Version" of Your Website](https://www.boia.org/blog/no-you-dont-need-a-separate-accessible-version-of-your-website)
 * [Responsiveness resources](https://kalechips.net/responsive/resources)
 * [w3school's article on responsive web design](https://www.w3schools.com/css/css_rwd_intro.asp)
 * [WAVE Web Accessibility Evaluation Tool](https://wave.webaim.org/)
