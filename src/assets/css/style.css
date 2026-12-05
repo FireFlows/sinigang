@@ -27,10 +27,10 @@ https://coolors.co/generate
     color: #d48429;
 }
 .npf_color_ross {
-    color: #1abb42;
+    color: #1ebe46;
 }
 .npf_color_rachel {
-    color: #2f9fca;
+    color: #299bc9;
 }
 .npf_color_niles {
     color: #5e3aee;
@@ -43,13 +43,18 @@ https://coolors.co/generate
   margin:.25rem;
   padding:.25rem;
   position:absolute
-}
-:focus {
-    color:var(--main);
-}
+}  
 .skip-to-content-link:focus {
   z-index:99;
   position:relative
+}
+
+
+header{
+    grid-area:header;
+    background-color: var(--bg);
+    text-align:right;
+    padding:1.25rem;
 }
 body{
     margin-left: 2.25rem;
@@ -67,7 +72,7 @@ body{
     grid-template-columns: 275px 60% 10%;
 }
 main {
-    margin-left:1.5rem;
+    margin-left:.75rem;
 }
 sup{
     line-height:1
@@ -123,7 +128,6 @@ details[open] summary {
         border-left: 2px solid var(--bq);
     }
 button {
-    font-size:90%;
     border: 2px solid var(--bq);
     color: var(--main);
     padding: 5px 7px;
@@ -163,12 +167,6 @@ a:visited:hover {
 ::marker {
     color:var(--accent);
 }
-header{
-    grid-area:header;
-    background-color: var(--bg);
-    text-align:right;
-    padding:1.25rem;
-}
 li {
     line-height:1.65rem;
 }
@@ -180,13 +178,12 @@ aside {
     img {
         border: 5px solid var(--aside);
     }
-    height: 725px;
-    grid-area: aside;    
+    height: 715px;
+    grid-area: aside;
     max-width:250px;
     position: sticky;
     text-align: center;
-    top:1.125rem;
-    font-size: 1.125rem;
+    top:1rem;
     background-color: var(--aside);
 }
 nav {    
@@ -199,7 +196,6 @@ nav {
         background-color: var(--aside);
     }
     li a, li a:visited {
-        text-align:center;
         display: block;
         padding: 7px;
         color: var(--main);
