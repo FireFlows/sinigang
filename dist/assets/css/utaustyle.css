@@ -1,0 +1,44 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Noto+Sans+JP:wght@100..900&display=swap');
+body {
+    font-family: Inter, sans-serif
+}
+
+body {
+    margin: 5% 20% auto;
+    max-width: 800px;
+  font-family: Inter, Arial;
+}
+header {
+    font-weight:700;
+    font-size:1.75rem;
+    padding-bottom:2%;
+}
+h1 {
+    font-size:1.55rem;
+    padding:5px;
+    border-bottom: 2px solid red;
+    width:fit-content;
+}
+h2 {
+    font-size:1.4rem;
+}
+
+footer {
+  padding:2%;
+  max-width: 65s0px;  
+}
+nav { display:flex;flex-wrap:wrap;
+}
+nav a {
+    padding:15px;
+}
+@media screen and (max-width:1000px){
+    body {margin:5%;}
+}
+.side {
+    float:right;
+    @media screen and (max-width:600px) {
+        float:none;
+    }
+}
+a:hover {text-decoration-style:wavy;}
