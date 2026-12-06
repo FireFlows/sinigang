@@ -3,7 +3,7 @@ pagination:
   data: collections
   size: 1
   alias: tag
-  filter: ['all']
+  filter: ['all', 'postsAscending','sortedNav', 'postsFolder']
 permalink: /tags/{{ tag }}/
 date: git Last Modified
 ---
