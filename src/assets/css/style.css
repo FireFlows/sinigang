@@ -59,8 +59,8 @@ header{
     padding:1.25rem;
 }
 body{
-    margin-left: 2.25rem;
-    margin-right:7rem;
+    margin-left: 2.5rem;
+    margin-right:15rem;
     line-height:1.65rem;
     background-color: var(--bg);
     color: var(--main);
@@ -74,7 +74,7 @@ body{
     grid-template-columns: 275px 60% 10%;
 }
 main {
-    margin-left:.75rem;
+    margin-left:5rem;
 }
 sup{
     line-height:1

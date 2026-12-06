@@ -73,6 +73,7 @@ My favorite HTML tag is the anchor tag, so here are a bunch of anchor tags, all 
 * [Rice's bookmarks](https://rice.place/bookmark.html)
 * [Shen's bookmarks](https://shens.world/bookmarks/)
 * [Mem's resource list](https://vv0ltz.neocities.org/resources)
+* [Brisray's webring list](https://brisray.com/web/webring-list.htm)
 
 ### Templates
 * [eggramen's layouts](https://eggramen.neocities.org/code/css_testpages)
@@ -148,7 +149,17 @@ My favorite HTML tag is the anchor tag, so here are a bunch of anchor tags, all 
 
 ## Fun and Games
 
-Browser-based games.
+### Art
+
+<dl>
+
+<dt><a href="https://r9.whiteboardfox.com/">Whiteboard Fox</a>
+<dd>Draw with friends on a virtual whiteboard
+
+<dt><a href="https://internet-janitor.itch.io/wigglypaint">Wiggly Paint</a>
+<dd>Wiggly jiggly drawing program
+
+</dl>
 
 ### Classic games
 <dl>
@@ -206,7 +217,7 @@ Browser-based games.
 <dd>Various things created by Neal Agarwal of Absurd Trolley Problems, The Password Game, etc. fame
 
 <dt><a href="https://ncase.me">ncase.me</a>
-<dd>Educational, fun interactive articles that are easy to understand. Also see <a href="https://explorabl.es/">Explorable Explorations</a> for similar articles (curated by Nicky Case)
+<dd>Educational, fun interactive articles that are easy to understand. <br>Also see <a href="https://explorabl.es/">Explorable Explorations</a> for similar articles (curated by Nicky Case) <br>and <a href="https://pudding.cool/">The Pudding</a> (interactive articles, like <a href="https://pudding.cool/2018/04/birthday-paradox/">The Birthday Paradox</a>)
 
 <dt><a href="https://theuselessweb.com">The Useless Web</a> 
 <dd>Classic time-waster
@@ -285,9 +296,6 @@ Games that change their answer every day and end in "-le"
 
 <dt><a href="https://microfictiongames.neocities.org/">Micro Fiction Game Jam</a></dd>
 <dd>A jam where people try to design a game in 280 characters (or less), fitting a certain theme. 
-
-<dt><a href="https://internet-janitor.itch.io/wigglypaint">Wiggly Paint</a>
-<dd>Wiggly jiggly drawing program
 
 <dt><a href="https://direkris.itch.io/you-are-jeff-bezos">You are Jeff Bezos</a>
 <dd>Text-based roleplaying game where you pretend to be Jeff Bezos and spend all his money

@@ -32,10 +32,6 @@ WALL OF LINKS
 Hand-curated list of links related to different topics.
 #################
 
-- wiggly paintb
-magma 
-whiteborad fox
-
 Sites I'm stalking
 
 https://eitaku.neocities.org/
@@ -63,7 +59,6 @@ https://skaetlett.gay/resources/link-bouquet
 https://smoothsailing.asclaria.org/
 https://ranmpy.neocities.org/misc/urls
 https://flashpointarchive.org/
-https://pudding.cool/
 
 https://www.boia.org/blog/no-you-dont-need-a-separate-accessible-version-of-your-website
 
@@ -72,9 +67,10 @@ https://mauhs.neocities.org/blog/posts/web-design-crime good post Lmfao
 https://www.utctime.net/est-time-now
 https://validator.w3.org/feed/
 
+## Reading
+
 https://heart143.love-dissection.cc/pages/2026/12/02/reading-things-that-make-me-angry
 https://drewdevault.com/weird-guys/
 https://btxx.org/posts/planning-ahead/
 https://changemymind.neocities.org/expires
 https://heart143.love-dissection.cc/pages/2026/12/04/linkshake-1
-https://brisray.com/web/webring-list.htm
