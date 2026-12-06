@@ -5,7 +5,6 @@ created: 2026-11-16
 date: git Last Modified
 tags:
     - translation
-    - post
 ---
 <style>
 img {

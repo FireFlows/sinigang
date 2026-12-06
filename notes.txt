@@ -12,9 +12,7 @@ DO NOT ENABLE HOTLINK PROTECTION DO NOT ENABLE HOTLINK
 PROTECTION DO NOT ENABLE HOTLINK PROTECTION. THANKS
 
 ## to add
-
-* remove the tag post
-*default to uesr's preferred light/dark mode
+* default to uesr's preferred light/dark mode
 * draw self portrait for your about page
 * buy custom domain sinigang.net ?
 * get custom domain utau.sinigang.net ?
@@ -60,13 +58,7 @@ https://aboutfeeds.com/
 <?xml-stylesheet href="/assets/styles.xslt" type="text/xml"?>
 
 
-### Dictionaries
-* jisho.org Japanese/English dictionary. Best out there
-* wiktionary.org universal dictionary
-* Urban dictoinary good for slang terms
-
 misc
-
 https://skaetlett.gay/resources/link-bouquet
 https://smoothsailing.asclaria.org/
 https://ranmpy.neocities.org/misc/urls
@@ -86,29 +78,3 @@ https://btxx.org/posts/planning-ahead/
 https://changemymind.neocities.org/expires
 https://heart143.love-dissection.cc/pages/2026/12/04/linkshake-1
 https://brisray.com/web/webring-list.htm
-    
-https://www.11ty.dev/docs/dates/
-https://www.raymondcamden.com/2020/02/06/adding-a-last-edited-field-to-eleventy
-https://karlynelson.com/posts/how-to-handle-dates-in-11ty/
-https://meiert.com/blog/eleventy-git-last-modified/
-https://magaliechetrit.com/blog/how-to-get-latest-commit-date-using-11ty/
-https://www.aleksandrhovhannisyan.com/blog/eleventy-build-info/
-
-https://saneef.com/blog/fix-dates-on-eleventy-rss-feeds/
-
-i also really need to organize my webrings better kyuh
-
-https://www.w3schools.com/jsref/jsref_tolocalestring.asp
-tf is asp
-
-AND FUCK ELEVENTY THIS SHIT IS NOT SIMPLE AT ALL
-
-https://www.aleksandrhovhannisyan.com/blog/eleventy-build-info/
-
-how tf do i make filters
-https://dev.to/psypher1/lets-learn-11ty-part-4-data-in-eleventy-6mo
-
-reverse by front matter in eleventy
-
-https://mtm.dev/eleventy-date-off-by-one-day
-https://www.11ty.dev/docs/languages/nunjucks/

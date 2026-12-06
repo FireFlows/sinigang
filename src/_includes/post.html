@@ -7,8 +7,17 @@
     <p>Tagged: 
 {% set comma = joiner() %}
 {% for tag in tags -%}
-{{ comma() }} <a href="../../tags/{{ tag }}/">{{ tag }}</a></span>
-{%- endfor %} <br> Posted: {{ created.toDateString() }} <br> Updated: {{ page.date.toDateString() }} <br>{{ wordCount | numCommas }} words<hr>
+{{ comma() }} <a href="../../tags/{{ tag }}/">{{ tag }}</a>
+{%- endfor %} <br> Posted: {{ created.toLocaleString('en-US', {
+    timeZone: "UTC",
+		month:"long",
+		day: "numeric",
+		year:"numeric"
+    })  }} <br> Updated: {{ page.date.toLocaleString('en-US', {
+		month:"long",
+		day: "numeric",
+		year:"numeric"
+    }) }} <br>{{ wordCount | numCommas }} words<hr>
 </p>
 <article>
 	{{ content | safe }}

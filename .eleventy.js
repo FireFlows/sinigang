@@ -15,6 +15,11 @@ export default function(eleventyConfig) {
         hour12: true,
         timeZoneName: 'short'
     }).format(new Date()));
+	eleventyConfig.addCollection("postsFolder", function(collectionApi) {
+    return collectionApi.getFilteredByGlob("**/posts/*.md").sort(function(a, b) {
+      return a.data.created - b.data.created; // sort by date - ascending
+    });
+});
 }
 export const config = {
 	markdownTemplateEngine: 'njk',

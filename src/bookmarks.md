@@ -22,6 +22,7 @@ My favorite HTML tag is the anchor tag, so here are a bunch of anchor tags, all 
 * [Axetrax1's Calogado Dungeon](https://axetrax1.neocities.org/calogado/home)* (not mobile compatible)
 * [Brennan's Weblog](https://brennan.day)
 * [Bechno Kid's site](https://bechnokid.com)
+* [Change my mind](https://changemymind.neocities.org)
 * [How soon is now?](https://howsoonisnow.org/)
 * [Inkwrought](https://inkwrought.neocities.org/)
 * [Ismail's website](https://ismile.neocities.org/)
@@ -32,7 +33,7 @@ My favorite HTML tag is the anchor tag, so here are a bunch of anchor tags, all 
 * [n0thanky0u](https://n0thanky0u.neocities.org/)
 * [Nonexistent Fandoms Fandom](https://nonexistentfandomsfandom.neocities.org/index.html)
 * [nomnomnami's site](https://nomnomnami.com)
-* [Poopfart's Place](https://iizpoopfart.neocities.org/) (not mobile compatible)
+* [Poopfart's Place](https://megapoopfart.neocities.org/) (not mobile compatible)
 * [reigen.moe](https://reigen.moe) (flashing lights)
 * [Skep's Place](https://skep.place/)
 * [Slushie's site](https://slushiecafe.neocities.org/)
@@ -48,6 +49,7 @@ My favorite HTML tag is the anchor tag, so here are a bunch of anchor tags, all 
 * [Ayano's Neocities Comment Widget](https://virtualobserver.moe/ayano/comment-widget)
 * [Deploying Your Site to Neocities](https://nenrikido.neocities.org/blog/post/deploy-site/)
 * [Eleventy](https://www.11ty.dev/)
+    * [Collections in Eleventy](https://openlab.bmcc.cuny.edu/mmp-350-sp24/collections-in-eleventy/)
     * [Learn Eleventy](https://learneleventy.dev)
 * [HTML for people](https://htmlforpeople.com)
 * [Josh W. Comeau's website](https://www.joshwcomeau.com/)
@@ -86,6 +88,63 @@ My favorite HTML tag is the anchor tag, so here are a bunch of anchor tags, all 
 * [Finding the Neocities "Algorithm"](https://mew151.neocities.org/cyber/neocities)
 * [r/neocities frequently asked questions and (my) answers](https://mevdik.net/guides/r-neocities-faq-and-my-answers) (by Mevdik)
 * [Some Undocumented Neocities Mechanics](https://suboptimalism.neocities.org/writings/undocumented)
+
+## Language and Linguistics
+
+### Dictionaries
+<dl>
+<dt><a href="https://jisho.org">Jisho</a>
+<dd>Online Japanese/English dictionary. My favorite.
+
+<dt><a href="https://linku.la/">lipu Linku</a>
+<dd>toki pona dictionary
+
+<dt><a href="https://www.urbandictionary.com/">Urban Dictionary</a>
+<dd>For when I get really confused on new slang terms
+
+<dt><a href="https://wiktionary.org">Wiktionary</a>
+<dd>The online dictionary that anyone can edit!
+
+</dl>
+
+### IPA
+
+<dl>
+
+<dt><a href="https://www.ipachart.com/">Interactive IPA Chart</a> 
+
+<dt><a href="https://ipa-reader.com">IPA Reader</a>
+<dd>Reads out IPA in a TTS voice of your choice 
+
+</dl>
+
+<dl>
+
+### Misc
+
+<dt><a href="https://graphemica.com/">Graphemica</a>
+<dd>Explore graphemes
+
+<dt><a href="https://wesleycrobertson.wordpress.com/2026/08/02/explaining-minihen/">Explaining Minihen by Scripting Japan</a>
+<dd>An article looking at Minihen (by Sasuke Haraguchi)'s lyrics.
+
+<dt><a href="https://wesleycrobertson.wordpress.com/2026/02/15/explaining-the-wordplay-in-the-song-%E8%A8%80%E8%91%89%E9%81%8A%E3%81%B3/">Explaining Wordplay in the song Wordplay (also by Scripting Japan)</a>
+<dd>An article looking at Wordplay (by d.j. xaneiro)'s lyrics.
+
+<dt><a href="https://libraryofbabel.info/">Library of Babel</a> 
+<dd>Explore every book that could ever exist 
+
+
+
+<dt><a href="https://lipu-sona.pona.la/">lipu sona pona</a>
+<dd>toki pona crash course
+
+<dt><a href="https://dood.al/pinktrombone/">Pink Trombone</a> 
+<dd>Use a simulated throat and mouth to create weird sounds
+
+
+</dl>
+
 
 ## Fun and Games
 
@@ -132,37 +191,6 @@ Browser-based games.
 </dl>
 
 
-### Linguistics
-<dl>
-
-<dt><a href="https://www.ipachart.com/">Interactive IPA Chart</a> 
-
-<dt><a href="https://ipa-reader.com">IPA Reader</a>
-<dd>Reads out IPA in a TTS voice of your choice 
-
-<dt><a href="https://graphemica.com/">Graphemica</a>
-<dd>Explore graphemes
-
-<dt><a href="https://wesleycrobertson.wordpress.com/2026/08/02/explaining-minihen/">Explaining Minihen by Scripting Japan</a>
-<dd>An article looking at Minihen (by Sasuke Haraguchi)'s lyrics.
-
-<dt><a href="https://wesleycrobertson.wordpress.com/2026/02/15/explaining-the-wordplay-in-the-song-%E8%A8%80%E8%91%89%E9%81%8A%E3%81%B3/">Explaining Wordplay in the song Wordplay (also by Scripting Japan)</a>
-<dd>An article looking at Wordplay (by d.j. xaneiro)'s lyrics.
-
-<dt><a href="https://libraryofbabel.info/">Library of Babel</a> 
-<dd>Explore every book that could ever exist 
-
-<dt><a href="https://linku.la/">lipu Linku</a>
-<dd>toki pona dictionary
-
-<dt><a href="https://lipu-sona.pona.la/">lipu sona pona</a>
-<dd>toki pona crash course
-
-<dt><a href="https://dood.al/pinktrombone/">Pink Trombone</a> 
-<dd>Use a simulated throat and mouth to create weird sounds
-
-
-</dl>
 
 ### Game lists and compilations
 <dl>
@@ -305,7 +333,7 @@ Games that change their answer every day and end in "-le"
 
 <dt><a href="https://www.pricecharting.com/trading-cards">Trading Card Price Charting</a>
 <dt><a href="https://www.ncbytrain.org/tickets/Pages/default.aspx">NC By Train</a>
-<dd>North Carolina's passenger train website
+<dd>North Carolina's passenger train website. I've been on here three times (twice from Salisbury to Raleigh and once from Salisbury to Greensboro)
 
 <dt><a href="https://p2r3.github.io/convert/">Convert to it!</a>
 <dd>Convert a file to any other file

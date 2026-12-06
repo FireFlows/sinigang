@@ -5,7 +5,6 @@ created: 2026-11-15
 date: git Last Modified
 tags: 
     - website
-    - post
 ---
 ## My eternal promise
 All writing and code is done solely by me. All art is either done solely by me or drawn by other humans (who will be credited). All ideas are mine.

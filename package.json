@@ -12,11 +12,5 @@
 	"license": "ISC",
 	"devDependencies": {
 		"@11ty/eleventy": "^3.1.8"
-	},
-	"dependencies": {
-		"@11ty/eleventy-plugin-rss": "^3.1.0",
-		"jsdom": "^31.0.1",
-		"luxon": "^3.7.2",
-		"moment": "^2.31.0"
 	}
 }

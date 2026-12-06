@@ -5,7 +5,6 @@ created: 2026-07-26
 date: git Last Modified
 tags: 
     - website
-    - post
 ---
 I like to browse personal websites on Neocities. But sometimes, when I click on a website, I'm shown a warning like:
 
