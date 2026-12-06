@@ -53,7 +53,7 @@ I am an [EDM/drum and bass](https://reef.kingdra.net/) connoisseur
 
 [OTF](https://cliqued.wings.nu/fandom.php) / Vocaloid 
 
-[rainbow](https://cliqued.wings.nu/various.php) 🌈 PURPLE!!! all shades, but the ones on this website are #6632e0 and #A783FC
+[rainbow](https://cliqued.wings.nu/various.php) 🌈 PURPLE!!! all shades
 
 [scented](https://scented.minty.nu/) / ube
 
