@@ -59,7 +59,7 @@ header{
     padding:1.25rem;
 }
 body{
-    margin-left: 2.5rem;
+    margin-left: 1.5rem;
     margin-right:15rem;
     line-height:1.65rem;
     background-color: var(--bg);
@@ -235,10 +235,11 @@ iframe {max-width:100%;max-height:100%;}
 /*
 Responsiveness
 */
-@media screen and (max-width:1300px){
-    body {
-        margin-left:.75rem;
+@media screen and (max-width:1400px){
+    main {
+        margin-left:2rem;
     }
+    body {margin-right:4rem;}
 }
 @media screen and (max-width: 1000px) {
     /* entering "mobile mode" */
