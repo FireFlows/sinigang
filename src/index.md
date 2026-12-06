@@ -14,11 +14,11 @@ My website:
 * is run by an adult (me!)
 * [uses 0.15g of CO2/view](https://www.websitecarbon.com/website/sinigang-neocities-org/)
 * uses Javascript for:
-  * time (local time, site update time)
-  * status.cafe widget
+  * local time display
   * some webrings
   * switching themes (light/dark)
   * guestbook
+  * status.cafe (below)
   * choosing a random song from my Vocaloid playlist (below)
 
 If you're interested in keeping up with website updates, you can [subscribe to my RSS feed](feed.xml) or [follow me on Neocities](https://neocities.org/site/sinigang).
@@ -42,7 +42,7 @@ id='player'></div>
     <button onclick="shuff_list()">Shuffle again</button>
   </div>
 
-Plays a (randomized) song from my [playlist](https://www.youtube.com/playlist?list=PLFCCsWwB4Mxk). The playlist starts shuffled, but you can always click "shuffle again."
+Plays a (randomized) song from my [playlist](https://www.youtube.com/playlist?list=PLFCCsWwB4Mxk).
 
 </span>
 

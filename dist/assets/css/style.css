@@ -1,6 +1,5 @@
 /*Fonts*/
 @import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Noto+Sans+JP:wght@100..900&display=swap');
-@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
 /*
 Colors
 https://tailwindcss.com/docs/colors
@@ -65,7 +64,7 @@ body{
     line-height:1.65rem;
     background-color: var(--bg);
     color: var(--main);
-    font-family: Inter, sans-serif;
+    font-family: sans-serif;
     font-size: 1.125rem;
     display: grid;
     grid-template-areas:
@@ -87,7 +86,7 @@ sup a {
 }
 /* headers */
 h1, h2, h3, h4 {
-    font-family: Roboto, sans-serif;
+    font-family: Inter, sans-serif;
     line-height:1.75rem;
 }
 
@@ -166,7 +165,7 @@ a:visited:hover {
 ::marker {
     color:var(--accent);
 }
-strong,b,h3,h4,h5,h6 { color:var(--accent)}
+strong,b{ color:var(--accent)}
 li {
     line-height:1.65rem;
 }

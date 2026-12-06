@@ -116,8 +116,18 @@ img, video {max-height:100%;max-width:100%;}
 <a href="/">TELL FIRE TO GO TO HELL AND SHUT UP (back to main website)</a>
 <hr>
 	<footer>
-		by Fire 2020 - ∞ | <a href="#">Top</a> | <a href="https://github.com/FireFlows/sinigang">GitHub repo</a><br>
-		Site last updated: <span id="wlu"></span></span>
+		by <strong>Fire</strong> 2020 - ∞ | <a href="#">Top</a> | <a href="https://github.com/FireFlows/sinigang">GitHub repo</a>
+		<br>Page last updated: {{ page.date.toLocaleString('en-US', {
+        timeZone: 'America/New_York',
+		month:"short",
+		day: "numeric",
+		year:"numeric",
+        hour: 'numeric',
+        minute: '2-digit',
+        hour12: true,
+        timeZoneName: 'short'
+    }) }}<br>
+		Site last updated: {{ buildTime }}
 	</footer>
 </main>
 <script src="/assets/js/base.js"></script>

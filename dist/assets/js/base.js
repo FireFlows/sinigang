@@ -1,21 +1,4 @@
-/*
-Website last updated
-*/
-var xhttp = new XMLHttpRequest();
-  xhttp.onreadystatechange = function() {
-    if (this.readyState == 4 && this.status == 200) {
-      var site_data = JSON.parse(this.responseText);
-	  const websiteUpdate = new Date(site_data.pushed_at).toLocaleString([],{
-        
-        timeZoneName: "short"
-	  })
-	  document.getElementById("wlu").innerHTML = websiteUpdate;
 
-    }
-  };
-  
-  xhttp.open("GET", "https://api.github.com/repos/FireFlows/sinigang", true);
-  xhttp.send();
 // Thank you to https://squirrelz.xyz/ for letting me steal.
 // Basically, all I did was change the timezones.
 

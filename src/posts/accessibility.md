@@ -23,7 +23,7 @@ I have ADHD, so it's extremely difficult for me to focus on one thing at a time.
 
 Flashing images, moving things, popups (!? Please do not put popups on your website; aren't we all trying to escape from those here?), and autoplay are also huge distractions for me. It's like my brain activity was transferred to a website, and not in a good way. 
 
-Some of these are tolerable in *moderation* (e.g. I'm OK with a scrolling button wall or two), but many people of their way to overdo them. Most of the time, these are completely useless additions that actively make your website worse, more uncomfortable, and more hostile.
+Some of these are tolerable in *moderation* (e.g. I'm OK with a scrolling button wall or two), but many people of their way to overdo them. Most of the time, these are completely useless additions that actively make your website worse, more uncomfortable, and more hostile. To disabled people, especially, but it's just unpleasant regardless.
 
 My eyesight is also not that great; I have a hard time reading a lot of website text on Neocities because the contrast is poor or the font is too small or the font is not meant for body text.
 
@@ -50,6 +50,7 @@ I plan to add more accessibility features in the future.
 
 <h2 id="links">Links</h2>
 
+* [A11y Project](https://www.a11yproject.com)
 * [Accessible Webmastery](https://accessible-webmastery.neocities.org/)
 * [ADHD-Friendly Web Design](https://www.boia.org/blog/adhd-friendly-web-design-minimizing-distractions)
 * [beepbird's articles on accessibility](https://www.beepbird.net/articles/index.html)

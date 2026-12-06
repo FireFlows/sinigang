@@ -97,18 +97,6 @@ https://www.aleksandrhovhannisyan.com/blog/eleventy-build-info/
 https://saneef.com/blog/fix-dates-on-eleventy-rss-feeds/
 
 i also really need to organize my webrings better kyuh
-	eleventyConfig.addDateParsing(function(dateValue) {
-		let localDate;
-		if(dateValue instanceof Date) { // and YAML
-			localDate = DateTime.fromJSDate(dateValue, { zone: "utc" }).setZone(TIME_ZONE, { keepLocalTime: true });
-		} else if(typeof dateValue === "string") {
-			localDate = DateTime.fromISO(dateValue, { zone: TIME_ZONE });
-		}
-		return localDate;
-	});
-
-^ how do i make git last commit work and also have the date display correctly without thsi? hm. will have to look into this. 
-* figure out how to fix created date cuz its one day backwardsy
 
 https://www.w3schools.com/jsref/jsref_tolocalestring.asp
 tf is asp
@@ -123,3 +111,4 @@ https://dev.to/psypher1/lets-learn-11ty-part-4-data-in-eleventy-6mo
 reverse by front matter in eleventy
 
 https://mtm.dev/eleventy-date-off-by-one-day
+https://www.11ty.dev/docs/languages/nunjucks/

@@ -69,17 +69,17 @@ My avatar is my UTAU, Hanabi Shiro. I drew it myself! They have a Santa hat beca
 ### Colophon
 Built with [Eleventy](https://www.11ty.dev/) (and LOVE) using VSCode on a 1920 x 1200 display. 
 
-The favicon is [Toss Face's rabbit face emoji](https://emojipedia.org/toss-face/1.6/rabbit-face). I use the font Roboto for the header and Inter for the body. 
+The favicon is [Toss Face's rabbit face emoji](https://emojipedia.org/toss-face/1.6/rabbit-face). The header font is Inter; the body font is whatever your default sans-serif typeface is.
 
 ### Design
 
-Inspired by brutalism and minimalism, but I still had a little fun with it. 
+Inspired by brutalism and minimalism, but I still had a little fun with it. My main philosophy is that the words on my website take priority.
 
 ### License
 
 My code is "licensed" under [CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.en); it's completely public domain. Take a few ideas for inspiration, steal it completely, commercialize it, I don't care. While it is appreciated to give credit, it's absolutely not required.
 
-The content of this site is under [CC-BY-SA](https://creativecommons.org/licenses/by-sa/4.0/); you may do basically whatever as long as I'm given credit (and you allow others to do the same!). Please also link back to my website.
+The content of this site is under [CC-BY-SA](https://creativecommons.org/licenses/by-sa/4.0/); you may do basically whatever as long as I'm given credit (and you allow others to do the same!).
 
 <details><summary>Examples of proper credit</summary>
 
