@@ -17,7 +17,7 @@ export default function(eleventyConfig) {
     }).format(new Date()));
 	eleventyConfig.addCollection("postsFolder", function(collectionApi) {
     return collectionApi.getFilteredByGlob("**/posts/*.md").sort(function(a, b) {
-      return a.data.created - b.data.created; // sort by date - ascending
+      return b.data.created - a.data.created;
     });
 });
 }
