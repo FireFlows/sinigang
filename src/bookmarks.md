@@ -97,7 +97,7 @@ Some links are only in Japanese and will be marked with (JA).
 <dl>
 
 <dt><a href="https://avogado6.wixsite.com/calogado">avogado6's Temporary Warehouse</a> (JA)
-<dd>Calogado, Mayoi Heki, <s>and Caloon but that one's private</s>.
+<dd>Calogado, Mayoi Heki<s>, and Caloon but that one's private</s>.
 
 <dt><a href="https://piku.page/@eiri7hamono/home">Hakomonnoji</a> (JA)
 <dd>Imibe Kodzuka, Motu, Tiyo, Kappa
