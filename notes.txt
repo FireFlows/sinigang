@@ -14,6 +14,7 @@ PROTECTION DO NOT ENABLE HOTLINK PROTECTION. THANKS
 do u really need to. git commit twice (?) How to fix? how to fix. do i just keep pushing useless fucking changes or somehing
 
 ## to add
+* make every link list into a description list
 * default to uesr's preferred light/dark mode
 * squoosh images
 * draw self portrait for your about page

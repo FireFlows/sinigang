@@ -142,6 +142,8 @@
     margin-top: 10px;
     padding: 0;
     color: var(--main);
+    font-size:15px;
+
 }
 .c-label {font-weight:bold;}
 

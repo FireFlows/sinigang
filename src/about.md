@@ -39,7 +39,7 @@ I like these but a bit less
 * **RSS reader**: NetNewsWire
 * **Tablet**: iPad A16 (2025)
     * 1st gen Apple Pencil
-* **UTAU**: OpenUTAU, OREMO, RecStar
+* **UTAU**: OpenUTAU, OREMO, vLabeler, setParam
 * **Web browser**: Firefox
 * **Word processor**: Ellipsus
 
