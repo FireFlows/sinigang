@@ -174,8 +174,8 @@ li {
 aside {
     margin-left:1rem;
     img {
-        height:210px;
-        width:210px;
+        max-height:210px;
+        max-width:210px;
         border:5px solid var(--aside);
     }
     height: 690px;
