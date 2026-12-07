@@ -18,7 +18,6 @@ I also post my art on Tumblr [with the hashtag #my art](https://www.tumblr.com/f
 ### Your Tumblr's only accesible to logged-in users!
 Okay
 
-
 ### Guidelines
 * Personal use OK 
     * Please credit me if using for PFP, banner, etc. ("by fire7541 on Twitter/Tumblr; by sinigang.neocities.org")
