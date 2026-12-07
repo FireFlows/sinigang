@@ -11,10 +11,7 @@ img {
     max-width:60%;
     max-height:100%;
 }
-.nomobile {
-    max-height:100%;
-    max-width:100%;
-}
+
 @media screen and (max-width: 700px) {
     img {
     max-width:70%;
