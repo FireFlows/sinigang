@@ -29,10 +29,10 @@ My eyesight is also not that great; I have a hard time reading a lot of website 
 I don't expect everyone on the Indie Web to cater to me specifically, but I know it's not just me who has these problems: many others have expressed their grievances with certain indieweb "practices." By making your website inaccessible, you're turning away a lot of people who would otherwise love to read what you've written.
 
 ## How my website is accessible
+* all non-decorative images have alt text 
 * colors tested for contrast 
     * with WebAIM's color contrast checker
     * my eyesight is also just not very good so the colors are also tested against my eyeballs
-* all non-decorative images have alt text 
 * language text set to "en-US" on all pages
 * legible text at 200% zoom (and beyond)
 * minimal distractions
@@ -43,9 +43,6 @@ I don't expect everyone on the Indie Web to cater to me specifically, but I know
 * responsive
 * semantic HTML whenever possible
 * skip to main content link
-
-I plan to add more accessibility features in the future.
-
 
 <h2 id="links">Links</h2>
 
