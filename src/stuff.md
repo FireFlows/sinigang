@@ -4,7 +4,7 @@ layout: "main.html"
 date: git Last Modified
 ---
 <style>
-div {text-decoration:none;}
+h2 {text-decoration:none;}
 </style>
 
 ## Art
@@ -70,22 +70,14 @@ Fave Vocaloid Producers : d.j. xaneiro, FLAVOR FOLEY, frog96, iyowa, john, Masar
 [![Miku Fanlisting](/assets/img/mikuv250x50.png)](https://mikufan3939.neocities.org/fanlist/home)
 
 ### Webrings
- <div style="text-align:left">
-<a href="https://baccyflap.com/noai">the &#x1f6ab; no &#129302; ai</a><br>
-<a href="https://baccyflap.com/noai/?prv&s=ksn" target="_top" title="previous">«</a>
-<a href="https://baccyflap.com/noai">webring</a>
-<a class="small" href="https://baccyflap.com/noai/?rnd" target="_top" title="random">(&#x1F500;)</a>
-<a href="https://baccyflap.com/noai/?nxt&s=ksn" target="_top" title="next">»</a>
-</div> 
-<br>
-<div>
-    <a href="https://sinigang.neocities.org/webring"><b>🔥 The Ring of Fire</b></a><br>
-    <a href="https://sinigang.neocities.org/webring?action=previous">← </a>
-    <a href="https://sinigang.neocities.org/webring?action=random">random</a>
-    <a href="https://sinigang.neocities.org/webring?action=next">→ </a>
-</div>  
 
-<a href="https://webmasterwebring.netlify.app?sinigang-previous">&larr;</a> <a href="https://webmasterwebring.netlify.app">Webmaster Webring</a> <a href="https://webmasterwebring.netlify.app?sinigang-random">?</a> <a href="https://webmasterwebring.netlify.app?sinigang-next">&rarr;</a> 
+<a href="https://baccyflap.com/noai/?prv&s=ksn" target="_top" title="previous"><</a>
+<a href="https://baccyflap.com/noai">No AI Webring</a>
+<a class="small" href="https://baccyflap.com/noai/?rnd" target="_top" title="random">(🔀)</a>
+<a href="https://baccyflap.com/noai/?nxt&s=ksn" target="_top" title="next">></a>
+<br>
+<br>
+<a href="https://webmasterwebring.netlify.app?sinigang-previous"><</a> <a href="https://webmasterwebring.netlify.app">Webmaster Webring</a> <a href="https://webmasterwebring.netlify.app?sinigang-random">(🔀)</a> <a href="https://webmasterwebring.netlify.app?sinigang-next">></a> 
 
 <br>
 
@@ -95,11 +87,11 @@ Fave Vocaloid Producers : d.j. xaneiro, FLAVOR FOLEY, frog96, iyowa, john, Masar
     <script>document.getElementById('otp-2').src="/assets/img/frright.png";</script>
 </div>
 
+<br>
 
+<iframe src="https://evehibi.nekoweb.org/doodlering/widget.html?theme=default" frameborder=0 margin=0 width=180 height=110></iframe>
 
 <div id="vocaring"></div>
 <link rel="stylesheet" href="https://electric-tenshi.nekoweb.org/vocaring/vocaring.css">
 <script src="https://electric-tenshi.nekoweb.org/vocaring/vocaring-variables.js"></script>
 <script src="https://electric-tenshi.nekoweb.org/vocaring/vocaring-widget.js"></script>
-
-<iframe src="https://evehibi.nekoweb.org/doodlering/widget.html?theme=default" frameborder=0 margin=0 width=180 height=110></iframe>

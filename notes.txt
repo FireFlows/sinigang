@@ -15,10 +15,11 @@ do u really need to. git commit twice (?) How to fix?
 
 ## to add
 * default to uesr's preferred light/dark mode
+* squoosh images
 * draw self portrait for your about page
 * buy custom domain sinigang.net ?
 * get custom domain utau.sinigang.net ?
-* organization of webrings (maybe into some sort of grid thing) like jbc.lol
+* organization of webrings (maybe into some sort of grid thing) like jbc.lol < Is this even possible?
 * more posts! always! kyu! love!
 * # header links
 

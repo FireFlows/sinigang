@@ -22,11 +22,14 @@ I have ADHD, so it's extremely difficult for me to focus on one thing at a time.
 
 Flashing images, moving things, popups (!? Please do not put popups on your website; aren't we all trying to escape from those here?), and autoplay are also huge distractions for me. It's like my brain activity was transferred to a website, and not in a good way. 
 
-Some of these are tolerable in *moderation* (e.g. I'm OK with a scrolling button wall or two), but many people of their way to overdo them. Most of the time, these are completely useless additions that actively make your website worse, more uncomfortable, and more hostile. To disabled people, especially, but it's just unpleasant regardless.
+Some of these are tolerable in *moderation* (e.g. I'm OK with a scrolling button wall or two), but many people of their way to overdo them. This is going to be a little harsh, but: most of the time, these additions actively make your website worse, more uncomfortable, and more hostile in general.
 
 My eyesight is also not that great; I have a hard time reading a lot of website text on Neocities because the contrast is poor or the font is too small or the font is not meant for body text.
 
 I don't expect everyone on the Indie Web to cater to me specifically, but I know it's not just me who has these problems: many others have expressed their grievances with certain indieweb "practices." By making your website inaccessible, you're turning away a lot of people who would otherwise love to read what you've written.
+
+## Not just for disabled users
+Making your website more accessible makes it more pleasant for *all* users!
 
 ## How my website is accessible
 * all non-decorative images have alt text 
@@ -52,7 +55,7 @@ I don't expect everyone on the Indie Web to cater to me specifically, but I know
 * [Atkinson Hyperlegible font](https://www.brailleinstitute.org/freefont/) (it's free!)
 * [beepbird's articles on accessibility](https://www.beepbird.net/articles/index.html)
 * [Color Contrast Checker](https://webaim.org/resources/contrastchecker/)
-* [Hyper Text Muck-up Language](https://mouseling.net/posts/2025-09-12-hypertextmuckup)
+* [Hyper Text Muck-up Language](https://mouseling.net/posts/2025-09-12-hypertextmuckup) (not mobile compatible)
 * [Responsiveness resources](https://kalechips.net/responsive/resources)
 * [Skip to content button](https://kalechips.net/projects/snippets/skip)
 * [w3school's article on responsive web design](https://www.w3schools.com/css/css_rwd_intro.asp)

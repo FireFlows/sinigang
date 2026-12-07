@@ -26,10 +26,10 @@ https://coolors.co/generate
     color: #d48429;
 }
 .npf_color_ross {
-    color: #16b13d;
+    color: #13a337;
 }
 .npf_color_rachel {
-    color: #299bc9;
+    color: #2894be;
 }
 .npf_color_niles {
     color: #5e3aee;
@@ -171,6 +171,7 @@ strong,b{ color:var(--accent)}
 li {
     line-height:1.65rem;
 }
+.time {font-size:1.05rem;}
 aside {
     margin-left:1rem;
     img {
