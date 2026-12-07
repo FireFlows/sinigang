@@ -9,7 +9,7 @@ https://coolors.co/generate
     --main: #333;
     --bg: #fafafa;
     --aside: #ebebeb;
-    --accent:#7633e2;
+    --accent:#7e32c5;
     --bq:#62556e;
 }
  [theme="dark"]{
@@ -173,10 +173,14 @@ li {
 }
 aside {
     margin-left:1rem;
-    img {border:5px solid var(--aside);max-height:220px;max-width:220px;}
-    max-height: 695px;
+    img {
+        height:210px;
+        width:210px;
+        border:5px solid var(--aside);
+    }
+    height: 690px;
     grid-area: aside;
-    max-width:235px;
+    max-width:220px;
     position: sticky;
     text-align: center;
     top:1rem;
@@ -235,10 +239,13 @@ iframe {max-width:100%;max-height:100%;}
 Responsiveness
 */
 @media screen and (max-width:1400px){
+    footer {
+        margin-left:12rem;
+    }
     main {
         margin-left:2rem;
     }
-    body {margin-left:1rem;margin-right:4rem;}
+    body {margin-left:.25rem;margin-right:4rem;}
 }
 @media screen and (max-width: 1000px) {
     /* entering "mobile mode" */
