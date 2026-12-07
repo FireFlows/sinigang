@@ -122,9 +122,9 @@ details[open] {
 details[open] summary {
   margin-bottom: 0.5em;
 }
-    dt{margin-top:12px;}
+    dt{margin-top:16px;}
     dd{
-        margin-top:8px;
+        margin-top:10px;
  
     }
 button {
