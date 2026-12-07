@@ -4,7 +4,7 @@ layout: "main.html"
 date: git Last Modified
 ---
 <style>
-h2 {text-decoration:none;}
+div {text-decoration:none;}
 </style>
 
 ## Art
