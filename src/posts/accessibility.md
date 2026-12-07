@@ -20,9 +20,7 @@ Despite that fact, [most websites are not accessible to disabled users](https://
 
 I have ADHD, so it's extremely difficult for me to focus on one thing at a time. This problem is exacerbated when someone has 50 billion widgets on their website. 
 
-Flashing images, moving things, popups (!? Please do not put popups on your website; aren't we all trying to escape from those here?), and autoplay are also huge distractions for me. It's like my brain activity was transferred to a website, and not in a good way. 
-
-Some of these are tolerable in *moderation* (e.g. I'm OK with a scrolling button wall or two), but many people of their way to overdo them. This is going to be a little harsh, but: most of the time, these additions actively make your website worse, more uncomfortable, and more hostile in general.
+Flashing images, moving things, popups (!? Please do not put popups on your website; aren't we all trying to escape from those here?), and autoplay are also huge distractions for me. Some of these are tolerable in *moderation* (e.g. I'm OK with a scrolling button wall or two), but many people overdo them.
 
 My eyesight is also not that great; I have a hard time reading a lot of website text on Neocities because the contrast is poor or the font is too small or the font is not meant for body text.
 
@@ -58,5 +56,6 @@ Making your website more accessible makes it more pleasant for *all* users!
 * [Hyper Text Muck-up Language](https://mouseling.net/posts/2025-09-12-hypertextmuckup) (not mobile compatible)
 * [Responsiveness resources](https://kalechips.net/responsive/resources)
 * [Skip to content button](https://kalechips.net/projects/snippets/skip)
+* [Ultimate Motherfucking Website — A Field Guide on Web Accessibility](https://theultimatemotherfuckingwebsite.com/)
 * [w3school's article on responsive web design](https://www.w3schools.com/css/css_rwd_intro.asp)
 * [WAVE Web Accessibility Evaluation Tool](https://wave.webaim.org/)

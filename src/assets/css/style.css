@@ -179,7 +179,7 @@ aside {
         max-width:210px;
         border:5px solid var(--aside);
     }
-    height: 690px;
+    height: 680px;
     grid-area: aside;
     max-width:220px;
     position: sticky;
@@ -197,7 +197,7 @@ nav {
     }
     li a, li a:visited {
         display: block;
-        padding: 7px;
+        padding: 6px;
         color: var(--main);
         text-decoration:none;
     }

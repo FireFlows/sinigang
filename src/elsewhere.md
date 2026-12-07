@@ -8,6 +8,7 @@ date: git Last Modified
 * [Tumblr](https://fire7541.tumblr.com)
 * [Twitter](https://twitter.com/fire7541)
 * [VocaDB](https://vocadb.net/profile/sinigang)
+* [YouTube](https://www.youtube.com/@fire_7541)
 * [realfire7541@gmail.com](mailto:realfire7541@gmail.com) 
 
 Preferred contact method: Tumblr or email  
