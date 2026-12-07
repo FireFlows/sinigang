@@ -43,6 +43,8 @@ img {
 }
 .side {
     float:right;
+    height:250px;
+    width:250px;
     @media screen and (max-width:600px) {
         float:none;
     }

@@ -22,7 +22,6 @@ Some links are only in Japanese and will be marked with (JA).
 * [Website Carbon](https://www.websitecarbon.com/)
 
 ### Sites I like
-If the site has one, I've also subscribed to their RSS feed.
 
 <dl>
 <dt><a href="https://zhongvie.neocities.org/">Aid's Little Corner</a>
