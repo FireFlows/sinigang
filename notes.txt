@@ -11,7 +11,7 @@ HOTLINK PROTECTION DO NOT ENABLE HOTLINK PROTECTION
 DO NOT ENABLE HOTLINK PROTECTION DO NOT ENABLE HOTLINK 
 PROTECTION DO NOT ENABLE HOTLINK PROTECTION. THANKS
 
-do u really need to. git commit twice (?) How to fix?
+do u really need to. git commit twice (?) How to fix? how to fix. do i just keep pushing useless fucking changes or somehing
 
 ## to add
 * default to uesr's preferred light/dark mode
