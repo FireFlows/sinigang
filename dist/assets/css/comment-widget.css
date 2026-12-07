@@ -57,8 +57,6 @@
     box-sizing: border-box;
     height: 100%;
     overflow: auto;
-    font-size: 14px;
-    color: #211F24;
 }
 
 #c_widget button, #c_widget input[type=submit] {

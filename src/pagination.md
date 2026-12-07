@@ -1,4 +1,5 @@
 ---
+title: By tag
 pagination:
   data: collections
   size: 1
@@ -12,7 +13,7 @@ date: git Last Modified
 
 <h1>Tagged "{{ tag }}"</h1>
 
-{% set taglist = collections[ tag ] | reverse %}
+{% set taglist = collections[ tag ] %}
 
 {% for post in taglist %}
 

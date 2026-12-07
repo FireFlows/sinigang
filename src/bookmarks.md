@@ -49,7 +49,7 @@ Some links are only in Japanese and will be marked with (JA).
 #### UTAU sites I like
 
 * [avogado6's Temporary Warehouse](https://avogado6.wixsite.com/calogado) (JA)
-    * Calogado (all versions), Mayoi Heki, ~~Caloon~~ (private voicebank)
+    * Calogado, Mayoi Heki, ~~Caloon~~ (private voicebank)
 * [Hakomonnoji](https://piku.page/@eiri7hamono/home) (JA)
     * Imibe Kodzuka, Motu, Tiyo, Kappa
 * [Kasane Teto](https://kasaneteto.jp/utau) (JA)
@@ -123,7 +123,7 @@ Some links are only in Japanese and will be marked with (JA).
 <dd>For when I get really confused on new slang terms
 
 <dt><a href="https://wiktionary.org">Wiktionary</a>
-<dd>The online dictionary that anyone can edit!
+<dd>The free online dictionary that anyone can edit!
 
 </dl>
 
@@ -313,7 +313,7 @@ Games that change their answer every day and end in "-le"
 <dt><a href="https://nationstates.net">Nation States</a>
 <dd>Manage your own nation
 
-<dt><a href="https://novelgame.jp/">Novel Game (JA)</a> 
+<dt><a href="https://novelgame.jp/">Novel Game</a> (JA) 
 <dd>Website where people can upload their own visual novels. Works with popup dictionaries like Yomitan and rikaikun
 
 <dt><a href="https://microfictiongames.neocities.org/">Micro Fiction Game Jam</a></dd>
