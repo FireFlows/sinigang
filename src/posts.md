@@ -20,5 +20,3 @@ date: git Last Modified
     } )}}) </span>in {% set comma = joiner() %}{% for tag in post.data.tags %}{{comma()}} <a href="../../tags/{{ tag }}/">{{ tag }}</a>{%- endfor %}</span>
 </p>
 {%- endfor %}
-
-
