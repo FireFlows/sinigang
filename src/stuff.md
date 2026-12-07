@@ -80,15 +80,27 @@ Fave Vocaloid Producers : d.j. xaneiro, FLAVOR FOLEY, frog96, iyowa, john, Masar
 
 <br>
 
+<br>
+
+<iframe src="https://evehibi.nekoweb.org/doodlering/widget.html?theme=default" frameborder=0 margin=0 width=180 height=110></iframe>
+
+<br>
+
+<div id="gummy" style="text-align:center;">
+    <a href="https://gummyring.neocities.org"><img src="http://gummyring.neocities.org/gummyring-2color.png"></a><br>
+        <a href="https://gummyring.neocities.org/?action=previous"><img src="http://gummyring.neocities.org/back.png"></a>
+    <a href="https://gummyring.neocities.org"><img src="http://gummyring.neocities.org/gummyring.png"></a>
+        <a href="https://gummyring.neocities.org/?action=next"><img src="http://gummyring.neocities.org/next.png"></a>
+</div>
+
+
+<br>
 <div id='fujoringout'>
     <script type="text/javascript" src="https://pawpyrus.art/fujoringout/onionring/onionring-widget.js"></script>
     <script>document.getElementById('otp-1').src="/assets/img/frleft.png";</script> 
     <script>document.getElementById('otp-2').src="/assets/img/frright.png";</script>
 </div>
-
 <br>
-
-<iframe src="https://evehibi.nekoweb.org/doodlering/widget.html?theme=default" frameborder=0 margin=0 width=180 height=110></iframe>
 
 <div id="vocaring"></div>
 <link rel="stylesheet" href="https://electric-tenshi.nekoweb.org/vocaring/vocaring.css">
