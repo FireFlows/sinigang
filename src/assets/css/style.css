@@ -173,8 +173,8 @@ li {
 }
 aside {
     margin-left:1rem;
-    img {border:5px solid var(--aside);height:220px;width:220px;}
-    height: 695px;
+    img {border:5px solid var(--aside);max-height:220px;max-width:220px;}
+    max-height: 695px;
     grid-area: aside;
     max-width:235px;
     position: sticky;
