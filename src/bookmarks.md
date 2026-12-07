@@ -28,7 +28,7 @@ Some links are only in Japanese and will be marked with (JA).
 <dd> A green, modern, responsive, and accessible website! And a very talented artist. One of my inspirations for design.
 
 <dt><a href="https://axetrax1.neocities.org/calogado/home">Axetrax1's Calogado Dungeon</a> (not mobile compatible)
-<dd>The only other person talking about Calogado extensively on Neocities. I like how the page kind of looks like an avocado. I was so inspired by this fanpage that I <a href="/calogado">created my own</a>.
+<dd>The only other person talking about Calogado extensively on Neocities. The design is very cute! I was so inspired by this fanpage that I <a href="/calogado">created my own</a>.
 
 <dt><a href="https://brennan.day">Brennan's Weblog</a>
 <dd>Good articles, has done a lot of stuff for the IndieWeb community.
