@@ -17,7 +17,7 @@ My website:
   * local time display
   * some webrings
   * switching themes (light/dark)
-  * guestbook
+  * guestbook 
   * status.cafe (below)
   * choosing a random song from my Vocaloid playlist (below)
 

@@ -6,8 +6,22 @@
 	<description>sitely matters</description>
     <link>https://sinigang.neocities.org/</link>
     <language>en-US</language>
-    <lastBuildDate>Thu, 03 Dec 2026 16:44:54 -0500</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 00:52:00 -0500</lastBuildDate>
     <docs>https://www.rssboard.org/rss-specification</docs>
+
+	<item>
+	<pubDate>Mon, 07 Dec 2026 12:00:00 -0500</pubDate>
+	<title> December 7, 2026</title>
+	<link>https://sinigang.neocities.org</link>
+	<descriptiion>
+	&lt;p> A while ago, I had links to a bunch of UTAU websites I liked, but I removed them for some reason. I added them back though. This is the power of having your whole website code on GitHub. I also did some stuff with the formatting, as always. I'm always messing with the fucking CSS. I'm super indecisive. 
+	
+	&lt;p> Hm... A lot of newer Calogado fans seem to be into Calogado, but not UTAU in general...which makes me a little sad. 
+
+	&lt;p> While the /posts page is perfectly fine (say that three times fast), the pagination pages do not display as I would like them. This makes me sad. Hopefully the solution will come to me eventually.
+	</description>
+	</item>
+
 	<item> 
 	<pubDate> Sun, 06 Dec 26 12:00:00 -0500</pubDate>
 	<title> December 6, 2026 </title>
