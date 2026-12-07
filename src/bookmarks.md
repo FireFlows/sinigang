@@ -31,7 +31,7 @@ Some links are only in Japanese and will be marked with (JA).
 <dd>The only other person talking about Calogado extensively on Neocities. The design is very cute! I was so inspired by this fanpage that I <a href="/calogado">created my own</a>.
 
 <dt><a href="https://brennan.day">Brennan's Weblog</a>
-<dd>Good articles, has done a lot of stuff for the IndieWeb community.
+<dd>Good articles, has done a lot of stuff for the IndieWeb community. Always has nice responsive layouts for his websites.
 
 <dt><a href="https://bechnokid.com/"> Bechno Kid's site</a>
 <dd>Another inspiration for the layout, design, and design philosophy of my website. I've told my friends her site is one of my favorites on the IndieWeb. 
