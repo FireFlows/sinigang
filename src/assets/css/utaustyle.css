@@ -1,12 +1,10 @@
 @import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Noto+Sans+JP:wght@100..900&display=swap');
-body {
-    font-family: Inter, sans-serif
-}
 
 body {
     margin: 5% 20% auto;
     max-width: 800px;
-  font-family: Inter, Arial;
+  font-family: Inter, sans-serif;
+  line-height:1.65rem;
 }
 header {
     font-weight:700;
@@ -21,8 +19,10 @@ h1 {
 }
 h2 {
     font-size:1.4rem;
+    border-bottom: 3px dotted lightgray;
+    width:fit-content;
 }
-
+::marker{color:red;}
 footer {
   padding:2%;
   max-width: 65s0px;  
@@ -31,6 +31,12 @@ nav { display:flex;flex-wrap:wrap;
 }
 nav a {
     padding:15px;
+}
+img {
+    margin:10px;
+    max-height:550px;
+    max-width:95%;
+    border:2.5px solid #333333
 }
 @media screen and (max-width:1000px){
     body {margin:5%;}
@@ -41,4 +47,4 @@ nav a {
         float:none;
     }
 }
-a:hover {text-decoration-style:wavy;}
+a:hover {text-decoration-style:wavy;color:red;}

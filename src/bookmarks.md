@@ -15,6 +15,7 @@ My favorite HTML tag is the anchor tag, so here are a bunch of anchor tags, all 
 * [Motherfucking website](https://motherfuckingwebsite.com/)
     * [Better Motherfucking Website](http://bettermotherfuckingwebsite.com/)
     * [Perfect Motherfucking Website](https://perfectmotherfuckingwebsite.com/)
+* [Styling external links, yea or nay?](https://mina86.com/2026/styling-external-links/)
 * [Website Carbon](https://www.websitecarbon.com/)
 
 ### Sites I like
@@ -58,7 +59,6 @@ My favorite HTML tag is the anchor tag, so here are a bunch of anchor tags, all 
 * [Native Neocities hit counter](https://dannarchy.com/tut/tut_002)
 * [Responsive YouTube Shuffled Playlist Player](https://codepen.io/jcb01/pen/ZEKpYgV)
 * [slash.pages](https://slashpages.net/)
-* [Styling external links, yea or nay?](https://mina86.com/2026/styling-external-links/)
 * [The W3 Markup Validation service](https://validator.w3.org/)
 * [W3C Feed Validation Service](https://validator.w3.org/feed/)
 * [w3schools](https://www.w3schools.com/html/)
@@ -207,6 +207,9 @@ My favorite HTML tag is the anchor tag, so here are a bunch of anchor tags, all 
 <dl>
 <dt><a href="https://rentry.co/tumblr-webgames">Browser Games, Interactive Fiction, Tools & More </a>
 <dd>Originally a series of Tumblr posts.
+
+<dt><a href="https://flashpointarchive.org">Flashpoint Archive</a>
+<dd>Not browser based, but I felt like I couldn't not include this. It's an archive of hundreds of thousands of Flash games.
 
 <dt><a href="https://jamesland.org/">Jamesland</a>
 <dd>Old flash games, preserved. Limited mobile compatibility

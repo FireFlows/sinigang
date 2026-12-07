@@ -9,7 +9,7 @@ https://coolors.co/generate
     --main: #333;
     --bg: #fafafa;
     --aside: #ebebeb;
-    --accent:#6925d6;
+    --accent:#7633e2;
     --bq:#62556e;
 }
  [theme="dark"]{
@@ -26,7 +26,7 @@ https://coolors.co/generate
     color: #d48429;
 }
 .npf_color_ross {
-    color: #17be41;
+    color: #16b13d;
 }
 .npf_color_rachel {
     color: #299bc9;
@@ -59,7 +59,7 @@ header{
     padding:1.25rem;
 }
 body{
-    margin-left: 1.5rem;
+    margin-left: 1.75rem;
     margin-right:15rem;
     line-height:1.65rem;
     background-color: var(--bg);
@@ -74,7 +74,8 @@ body{
     grid-template-columns: 275px 60% 10%;
 }
 main {
-    margin-left:5.75rem;
+    margin-left:4.75rem;
+    grid-area: main;
 }
 sup{
     line-height:1
@@ -142,9 +143,9 @@ blockquote, dd {
     padding: 8px 20px 8px 20px;
     margin-left:30px;
     width:fit-content;
-    max-width:65%;
+    max-width:70%;
 }
-
+/*anchor link stylization*/
 a {
     color: var(--accent);
     text-decoration: var(--accent) underline 2px;
@@ -170,16 +171,12 @@ strong,b{ color:var(--accent)}
 li {
     line-height:1.65rem;
 }
-main {
-    grid-area: main;
-}
 aside {
-    img {
-        border: 5px solid var(--aside);
-    }
-    height: 715px;
+    margin-left:1rem;
+    img {border:5px solid var(--aside);height:220px;width:220px;}
+    height: 695px;
     grid-area: aside;
-    max-width:250px;
+    max-width:235px;
     position: sticky;
     text-align: center;
     top:1rem;
@@ -241,11 +238,11 @@ Responsiveness
     main {
         margin-left:2rem;
     }
-    body {margin-right:4rem;}
+    body {margin-left:1rem;margin-right:4rem;}
 }
 @media screen and (max-width: 1000px) {
     /* entering "mobile mode" */
-    footer{margin:0;}
+    footer,aside{margin:0;}
     .show {
         display:block;
     }

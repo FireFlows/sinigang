@@ -16,7 +16,6 @@ My favorite things of all time
 * Drawing
 * Linguistics
     * particularly translation and Asian languages
-* Purple!!!
 * Video games
 * Vocal synths
 * Writing
@@ -79,7 +78,7 @@ Inspired by brutalism and minimalism, but I still had a little fun with it. My m
 
 My code is "licensed" under [CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.en); it's completely public domain. Take a few ideas for inspiration, steal it completely, commercialize it, I don't care. While it is appreciated to give credit, it's absolutely not required.
 
-The content of this site is under [CC-BY-SA](https://creativecommons.org/licenses/by-sa/4.0/); you may do basically whatever as long as I'm given credit (and you allow others to do the same!).
+The content of this site is under [CC-BY-SA](https://creativecommons.org/licenses/by-sa/4.0/); you may do basically whatever as long as I'm given credit.
 
 <details><summary>Examples of proper credit</summary>
 

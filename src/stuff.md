@@ -3,27 +3,28 @@ title: "Web Stuff"
 layout: "main.html"
 date: git Last Modified
 ---
+<style>
+div {text-decoration:none;}
+</style>
 
-Anything that isn't words. IDK. I'll think more about how to sort this later but for now this is how it is 
+## Art
 
-## Mine
+I love to draw. I don't plan on creating a gallery *but* I've created [a zip file](https://file.garden/alh0moWNqEglM4TP/art.zip) which includes *some* of my art (definitely not all or most but I'll try to keep up with it). **Note that some drawings may be unpleasant to some; please read the "readme" file for more details.**
 
-### Art
+A lot of my art is scattered throughout this website. Everything on [/calogado](calogado) and [/utau](utau) was drawn by me. My avatar was drawn by me. In fact, most drawings on here are mine, unless otherwise specified. 
 
-I love to draw. I've created [a zip file](https://file.garden/alh0moWNqEglM4TP/art.zip) which includes *some* of my art (definitely not all or most but I'll try to keep up with it). Please read the "readme" file!
+I also post my art on Tumblr [with the hashtag #my art](https://www.tumblr.com/fire7541/tagged/my%20art).
 
-It's mostly UTAU fanart; the older drawings are Hundred Line fanart; I basically exclusively draw fanart. 
+### Your Tumblr's only accesible to logged-in users!
+Okay
 
-Alternatively, take a look through [my Tumblr #my art tag](https://www.tumblr.com/fire7541/tagged/my%20art).
 
-Unless otherwise specified, the drawings on this website are all mine!!!
-
-#### Guidelines
+### Guidelines
 * Personal use OK 
     * Please credit me if using for PFP, banner, etc. ("by fire7541 on Twitter/Tumblr; by sinigang.neocities.org")
 * Reposting outside of Tumblr/Twitter OK (with credit)
 
-### Button
+## Button
 
 After popular demand ~~like one person asked me a few months ago~~, I finally created not just one, but *two* buttons!
 
@@ -70,9 +71,9 @@ Fave Vocaloid Producers : d.j. xaneiro, FLAVOR FOLEY, frog96, iyowa, john, Masar
 
 ### Webrings
  <div style="text-align:left">
-<a href="https://baccyflap.com/noai" target="_blank">the &#x1f6ab; no &#129302; ai</a><br>
+<a href="https://baccyflap.com/noai">the &#x1f6ab; no &#129302; ai</a><br>
 <a href="https://baccyflap.com/noai/?prv&s=ksn" target="_top" title="previous">«</a>
-<a href="https://baccyflap.com/noai" target="_blank">webring</a>
+<a href="https://baccyflap.com/noai">webring</a>
 <a class="small" href="https://baccyflap.com/noai/?rnd" target="_top" title="random">(&#x1F500;)</a>
 <a href="https://baccyflap.com/noai/?nxt&s=ksn" target="_top" title="next">»</a>
 </div> 
@@ -83,12 +84,17 @@ Fave Vocaloid Producers : d.j. xaneiro, FLAVOR FOLEY, frog96, iyowa, john, Masar
     <a href="https://sinigang.neocities.org/webring?action=random">random</a>
     <a href="https://sinigang.neocities.org/webring?action=next">→ </a>
 </div>  
+
+<a href="https://webmasterwebring.netlify.app?sinigang-previous">&larr;</a> <a href="https://webmasterwebring.netlify.app">Webmaster Webring</a> <a href="https://webmasterwebring.netlify.app?sinigang-random">?</a> <a href="https://webmasterwebring.netlify.app?sinigang-next">&rarr;</a> 
+
 <br>
+
 <div id='fujoringout'>
     <script type="text/javascript" src="https://pawpyrus.art/fujoringout/onionring/onionring-widget.js"></script>
     <script>document.getElementById('otp-1').src="/assets/img/frleft.png";</script> 
     <script>document.getElementById('otp-2').src="/assets/img/frright.png";</script>
 </div>
+
 
 
 <div id="vocaring"></div>
@@ -97,6 +103,3 @@ Fave Vocaloid Producers : d.j. xaneiro, FLAVOR FOLEY, frog96, iyowa, john, Masar
 <script src="https://electric-tenshi.nekoweb.org/vocaring/vocaring-widget.js"></script>
 
 <iframe src="https://evehibi.nekoweb.org/doodlering/widget.html?theme=default" frameborder=0 margin=0 width=180 height=110></iframe>
-
-<div id="wwbtn"><a href="https://webmasterwebring.netlify.app"><img src="https://file.garden/ZrZSgsrYfQXsO7QH/ww/50x50.png"></a><br><a href="https://webmasterwebring.netlify.app?sinigang-previous">prev</a> <a href="https://webmasterwebring.netlify.app?sinigang-random">?</a> <a href="https://webmasterwebring.netlify.app?sinigang-next">next</a>
-

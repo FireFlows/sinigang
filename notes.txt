@@ -11,6 +11,8 @@ HOTLINK PROTECTION DO NOT ENABLE HOTLINK PROTECTION
 DO NOT ENABLE HOTLINK PROTECTION DO NOT ENABLE HOTLINK 
 PROTECTION DO NOT ENABLE HOTLINK PROTECTION. THANKS
 
+do u really need to. git commit twice (?) How to fix?
+
 ## to add
 * default to uesr's preferred light/dark mode
 * draw self portrait for your about page
@@ -50,6 +52,7 @@ https://www.kingdomofloathing.com/
 
 About making an rss feed
 https://aboutfeeds.com/
+https://www.rssboard.org
 
 <?xml-stylesheet href="/assets/styles.xslt" type="text/xml"?>
 
@@ -65,7 +68,6 @@ https://www.boia.org/blog/no-you-dont-need-a-separate-accessible-version-of-your
 https://mauhs.neocities.org/blog/posts/web-design-crime good post Lmfao 
 
 https://www.utctime.net/est-time-now
-https://validator.w3.org/feed/
 
 ## Reading
 

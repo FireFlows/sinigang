@@ -9,7 +9,7 @@ date: git Last Modified
 Hi! My name is Fire and I like websites so much I made my own. Please make yourself at home.
 
 My website:
-* is responsive, mobile-friendly, and [accessible](posts/accessibility.html)
+* is responsive and [accessible](posts/accessibility.html)
 * contains *some* swearing and suggestive themes, but nothing beyond a teen ESRB rating
 * is run by an adult (me!)
 * [uses 0.14g of CO2/view](https://www.websitecarbon.com/website/sinigang-neocities-org/)
@@ -20,8 +20,6 @@ My website:
   * guestbook
   * status.cafe (below)
   * choosing a random song from my Vocaloid playlist (below)
-
-If you're interested in keeping up with website updates, you can [subscribe to my RSS feed](feed.xml) or [follow me on Neocities](https://neocities.org/site/sinigang).
 
 ## Now
 
@@ -75,7 +73,7 @@ var player;
 function onYouTubeIframeAPIReady() {
   player = new YT.Player("player", {
     playerVars: {
-      autoplay: 1,
+      autoplay: 0,
       enablejsapi: 1,
       loop: 1,
       controls: 1,
