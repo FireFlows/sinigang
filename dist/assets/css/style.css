@@ -99,7 +99,8 @@ h1 {
 }
 h2 {
     width: fit-content;
-    border-bottom: 4px solid var(--accent);
+    text-decoration: var(--accent) underline 4px;
+    text-underline-offset:5px;
 }
 
 details {
