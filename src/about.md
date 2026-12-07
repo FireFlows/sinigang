@@ -25,6 +25,7 @@ I like these but a bit less
 * Coding
 * Collecting things (digital and physical)
 * Cute things
+* Free and open source software
 * Public transportation
 
 ### Uses

@@ -8,6 +8,8 @@ date: git Last Modified
 
 My favorite HTML tag is the anchor tag, so here are a bunch of anchor tags, all lovingly hand-curated by yours truly. These links are all accessible, responsive, etc. unless otherwise stated. And they're also all free.
 
+Some links are only in Japanese and will be marked with (JA).
+
 ## Webmastery
 
 ### Design
@@ -43,6 +45,23 @@ My favorite HTML tag is the anchor tag, so here are a bunch of anchor tags, all 
 * [Yataragasu's site](https://yatagarasu.nekoweb.org/)
 
 *~~Honestly, I was thinking about making a "Calogado" section on my website too, but then I thought "maybe that's too embarrassing..." But maybe.... Fuck... I'm thinking about it real hard.~~ [The calogado section of my website](calogado.html)
+
+#### UTAU sites I like
+
+* [avogado6's Temporary Warehouse](https://avogado6.wixsite.com/calogado) (JA)
+    * Calogado (all versions), Mayoi Heki, ~~Caloon~~ (private voicebank)
+* [Hakomonnoji](https://piku.page/@eiri7hamono/home) (JA)
+    * Imibe Kodzuka, Motu, Tiyo, Kappa
+* [Kasane Teto](https://kasaneteto.jp/utau) (JA)
+* [Kuranari Private Hospital](https://krnr.top/) (JA)
+    * Nurse Robot Type T, Dr. Dareka, Inchou-san
+* [KUZUTOKAZE](https://kurukuru2suuzi.wixsite.com/kuzutokaze)
+    * Gekiyaku, Kazehiki, Kuzuda Yone, Kuzuda Rou, Namae Shirezu, Nedjem, Choubi Chii
+* [Mechanical Girl](https://mechanicalgirl.jp) (JA)
+    * Adachi Rei, Tsukumo Shion
+* [Satoishi Yuka](https://satoishiyuka.wixsite.com/satoishi) (JA)
+* [Utane Uta's website](https://utaneuta.utau-synth.com/index.html) (JA)
+    * This is the website for the *character* Utane Uta. To get her voicebank, you have to install UTAU. 
 
 ### Resources
 * [32-bit cafe](https://32bit.cafe/)
@@ -294,8 +313,8 @@ Games that change their answer every day and end in "-le"
 <dt><a href="https://nationstates.net">Nation States</a>
 <dd>Manage your own nation
 
-<dt><a href="https://novelgame.jp/">Novel Game</a> 
-<dd>Japanese website where people can upload their own visual novels. Works with Japanese popup dictionaries like Yomitan and rikaikun
+<dt><a href="https://novelgame.jp/">Novel Game (JA)</a> 
+<dd>Website where people can upload their own visual novels. Works with popup dictionaries like Yomitan and rikaikun
 
 <dt><a href="https://microfictiongames.neocities.org/">Micro Fiction Game Jam</a></dd>
 <dd>A jam where people try to design a game in 280 characters (or less), fitting a certain theme. 
