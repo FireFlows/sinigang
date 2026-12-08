@@ -906,6 +906,12 @@ There's a subfolder in Calogado's folder that shows a scrapped drawing. The fold
 
 I find this expression absolutely adorable, like Calogado's trying to get a high-five that never comes. What *actually* ended up in the MV looks quite similar to this. 
 
+### Ongentoro Green Screen
+
+Avogado6 released a video about how to use the green screen components in the Ongentoro project folder. It's interesting to see how all the pieces come together. 
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/ufCpUVhAcvY?si=5x5UbKmtgWmPMDPY" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
 ## Questions I (Fire) might get asked
 
 ### OMG nice translation can I use it for XYZ

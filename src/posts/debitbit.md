@@ -474,6 +474,16 @@ I wish Calogado was MY NURSE!!! Gah! Calogado, wait for me, the hospital is not 
 
 We all can't get what we want in this life, though, and I'm unfortunately in the universe where Calogado is not real. Maybe next time.
 
+## [Making] DebitBit
+
+Avogado6 released a video showcasing how they made DebitBit. If you haven't seen it, you definitely should. Not only is it super interesting, there's also a cute little Yamai-chan dancing along to the MV. They got moves, you could say. I was surprised to see that the MV was actually a 3D environment. 
+
+It is so cool that avogado6 is so willing to share their video making process. You don't see this that often.
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/_Kj7GexYQGE?si=FP0PL7llXa_3DleQ" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+Watching this video is what finally made me realize Calogado (Yamai)'s hat had a "6" on it. I thought it was like, a folder or something. Well at least I know now. That's like three months I didn't know
+
 ## An aside: Why's DebitBit so popular!?
 Okay. I want to talk about this. I need to talk about it so bad. 
 
