@@ -9,7 +9,7 @@
 {% for tag in tags -%}
 {{ comma() }} <a href="../../tags/{{ tag }}/">{{ tag }}</a>
 {%- endfor %} <br> Posted: {{ created.toLocaleString('en-US', {
-    timeZone: "UTC",
+    	timeZone: "UTC",
 		month:"long",
 		day: "numeric",
 		year:"numeric"
