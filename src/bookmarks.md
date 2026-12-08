@@ -87,6 +87,10 @@ Some links are only in Japanese and will be marked with (JA).
 <dt><a href="https://tabf5.com/">TabF5</a>
 <dd>I love the tablings. I've recieved some free stickers from TabF5 too, and I have one on my laptop (the one I'm writing this on).
 
+
+<dt><a href="https://vgperson.com/">vgperson</a>
+<dd>Translator of Japanese RPG Maker horror and Vocaloid songs. Has been doing monthly Vocaloid Highlights for over a decade.
+
 <dt><a href="https://yatagarasu.nekoweb.org/">Yataragasu</a>
 <dd>I really enjoy the compactness. Cute!!!
 

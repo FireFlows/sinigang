@@ -7,7 +7,7 @@ date: git Last Modified
 * 19 years old (April 30th, 2007)
 * they/them
 * from USA, North Carolina <span class="showmobile">([time right now](https://time.is/ET))</span>
-* autistic ADHDer
+* [autistic ADHDer](/posts/disability)
 * mixed Filipino/white
 * speaks English and some Japanese
 
@@ -48,7 +48,7 @@ make a table?
 -->
 
 ## About the Website
-*Also see: [100 Questions, Answered](100q.html)*
+*Also see: [100 Questions, Answered](/posts/100q.html)*
 
 ### Accessibility
 *See: [Accessibility](/posts/accessibility.html)*

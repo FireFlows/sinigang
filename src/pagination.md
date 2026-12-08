@@ -13,7 +13,7 @@ date: git Last Modified
 
 <h1>Tagged "{{ tag }}"</h1>
 
-{% set taglist = collections[ tag ] %}
+{% set taglist = collections[ tag ] | reverse%}
 
 {% for post in taglist %}
 

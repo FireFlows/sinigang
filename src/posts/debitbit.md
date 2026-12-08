@@ -1,7 +1,7 @@
 ---
 title: "Extensive DebitBit Overanalysis"
 layout: "post.html"
-created: 2026-11-20
+created: 2026-10-14
 date: git Last Modified
 tags: 
     - translation
