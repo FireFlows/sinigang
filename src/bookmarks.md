@@ -8,8 +8,6 @@ date: git Last Modified
 
 My favorite HTML tag is the anchor tag, so here are a bunch of anchor tags, all lovingly hand-curated by yours truly. These links are all accessible, responsive, etc. unless otherwise stated. And they're also all free.
 
-Some links are only in Japanese and will be marked with (JA).
-
 ## Webmastery
 
 ### Design
@@ -100,26 +98,26 @@ Some links are only in Japanese and will be marked with (JA).
 
 <dl>
 
-<dt><a href="https://avogado6.wixsite.com/calogado">avogado6's Temporary Warehouse</a> (JA)
+<dt><a href="https://avogado6.wixsite.com/calogado">avogado6's Temporary Warehouse</a> (in Japanese)
 <dd>Calogado, Mayoi Heki<s>, and Caloon but that one's private</s>.
 
-<dt><a href="https://piku.page/@eiri7hamono/home">Hakomonnoji</a> (JA)
+<dt><a href="https://piku.page/@eiri7hamono/home">Hakomonnoji</a> (in Japanese)
 <dd>Imibe Kodzuka, Motu, Tiyo, Kappa
 
-<dt><a href="https://kasaneteto.jp/utau">Kasane Teto</a> (JA)
+<dt><a href="https://kasaneteto.jp/utau">Kasane Teto</a> (in Japanese)
 
-<dt><a href="https://krnr.top/">Kuranari Private Hospital</a> (JA)
+<dt><a href="https://krnr.top/">Kuranari Private Hospital</a> (in Japanese)
 <dd>Nurse Robot Type T, Dr. Dareka, Inchou-san, etc.
 
 <dt><a href="https://kurukuru2suuzi.wixsite.com/kuzutokaze">KUZUTOKAZE</a> (has an English version but it's machine translated)
 <dd>Gekiyaku, Kazehiki, Kuzuda Yone, Kuzuda Rou, Namae Shirezu, Nedjem, Choubi Chii
 
-<dt><a href="https://mechanicalgirl.jp">Mechanical Girl</a> (JA)
+<dt><a href="https://mechanicalgirl.jp">Mechanical Girl</a> (in Japanese)
 <dd>Adachi Rei, Tsukumo Shion
 
-<dt><a href="https://satoishiyuka.wixsite.com/satoishi">Satoishi Yuka</a> (JA)
+<dt><a href="https://satoishiyuka.wixsite.com/satoishi">Satoishi Yuka</a> (in Japanese)
 
-<dt><a href="https://utaneuta.utau-synth.com/index.html">Utane Uta's website</a> (JA)
+<dt><a href="https://utaneuta.utau-synth.com/index.html">Utane Uta's website</a> (in Japanese)
 <dd>Note that this is only for the character Utane Uta; you need to install UTAU (2008) for her voicebank.
 
 </dl> 
@@ -372,7 +370,7 @@ Games that change their answer every day and end in "-le"
 <dt><a href="https://nationstates.net">Nation States</a>
 <dd>Manage your own nation
 
-<dt><a href="https://novelgame.jp/">Novel Game</a> (JA) 
+<dt><a href="https://novelgame.jp/">Novel Game Collection</a> (in Japanese) 
 <dd>Website where people can upload their own visual novels. Works with popup dictionaries like Yomitan and rikaikun
 
 <dt><a href="https://microfictiongames.neocities.org/">Micro Fiction Game Jam</a></dd>

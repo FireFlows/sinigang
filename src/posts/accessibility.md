@@ -27,7 +27,7 @@ My eyesight is also not that great; I have a hard time reading a lot of website 
 I don't expect everyone on the Indie Web to cater to me specifically, but I know it's not just me who has these problems: many others have expressed their grievances with certain indieweb "practices." By making your website inaccessible, you're turning away a lot of people who would otherwise love to read what you've written.
 
 ## Not just for disabled users
-Making your website more accessible makes it more pleasant for *all* users!
+Making your website more accessible [makes it more pleasant for *all* users](https://www.w3.org/WAI/fundamentals/accessibility-intro/#what)!
 
 ## How my website is accessible
 * all non-decorative images have alt text 
@@ -58,4 +58,6 @@ Making your website more accessible makes it more pleasant for *all* users!
 * [Skip to content button](https://kalechips.net/projects/snippets/skip)
 * [Ultimate Motherfucking Website — A Field Guide on Web Accessibility](https://theultimatemotherfuckingwebsite.com/)
 * [w3school's article on responsive web design](https://www.w3schools.com/css/css_rwd_intro.asp)
+* [Web Content Accessibility Guidelines (WCAG) 2.2](https://www.w3.org/TR/WCAG22/) (full text)
+    * [How to meet WCAG (Quick Reference)](https://www.w3.org/WAI/WCAG22/quickref/)
 * [WAVE Web Accessibility Evaluation Tool](https://wave.webaim.org/)

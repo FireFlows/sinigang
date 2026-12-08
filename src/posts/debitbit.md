@@ -482,7 +482,7 @@ It is so cool that avogado6 is so willing to share their video making process. Y
 
 <iframe width="560" height="315" src="https://www.youtube.com/embed/_Kj7GexYQGE?si=FP0PL7llXa_3DleQ" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
-Watching this video is what finally made me realize Calogado (Yamai)'s hat had a "6" on it. I thought it was like, a folder or something. Well at least I know now. That's like three months I didn't know
+Watching this video is what finally made me realize Calogado (Yamai)'s hat has a "6" on it. I thought it was like, a folder or something. Well at least I know now. That's like three months I didn't know
 
 ## An aside: Why's DebitBit so popular!?
 Okay. I want to talk about this. I need to talk about it so bad. 

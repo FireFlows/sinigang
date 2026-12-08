@@ -11,6 +11,4 @@ date: git Last Modified
 * [YouTube](https://www.youtube.com/@fire_7541)
 * [realfire7541@gmail.com](mailto:realfire7541@gmail.com) 
 
-Preferred contact method: Tumblr or email  
-
 If you need to contact me but can't do it through any of the above methods you can use [my guestbook](guestbook.html)

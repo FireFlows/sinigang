@@ -62,7 +62,7 @@ header{
 body{
     margin-left: 1.75rem;
     margin-right:15rem;
-    line-height:1.65rem;
+    line-height:28.5px;
     background-color: var(--bg);
     color: var(--main);
     font-family: sans-serif;
@@ -170,9 +170,6 @@ a:visited:hover {
     color:var(--accent);
 }
 strong,b{ color:var(--accent)}
-li {
-    line-height:27.5px;
-}
 .time {font-size:1.05rem;}
 aside {
     margin-left:1rem;
@@ -181,7 +178,7 @@ aside {
         max-width:220px;
         border:5px solid var(--aside);
     }
-    height: 690px;
+    height: 700px;
     grid-area: aside;
     max-width:230px;
     position: sticky;
@@ -301,7 +298,6 @@ Responsiveness
         font-size:1rem;
     }
     button{font-size:90%;}
-    li {line-height:1.5rem;}
     main {margin:1rem;}
 
 }

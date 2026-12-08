@@ -9,7 +9,7 @@ date: git Last Modified
 * from USA, North Carolina <span class="showmobile">([time right now](https://time.is/ET))</span>
 * [autistic ADHDer](/posts/disability)
 * mixed Filipino/white
-* speaks English and some Japanese
+* speaks English, <span lang="ja">少し日本語</span>, <span lang="zh">和一点中文</span>
 
 ### Interests
 My favorite things of all time

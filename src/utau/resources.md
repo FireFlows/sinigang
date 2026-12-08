@@ -6,7 +6,7 @@ date: git Last Modified
 ---
 I've synthesized (haha) a list of various UTAU resources. Everything listed below is 100% free, and a lot of these are open source. 
 
-Some of these are only available in Japanese and will be marked with (JA). Links that work on your browser are marked with (browser). I've also **bolded** resources I use the most/my personal favorites.
+Links that work on your browser are marked with (browser). I've also **bolded** resources I use the most/my personal favorites.
 
 ## Programs
 ### Engine
@@ -41,9 +41,9 @@ Some of these are only available in Japanese and will be marked with (JA). Links
 ### Tutorials
 * **[Feline Wasteland UTAU](https://utau.felinewasteland.com)**
 * [tubs.wtf](https://tubs.wtf/)
-* [UTAU Creation Wiki](https://w.atwiki.jp/vbmaker/) (JA)
+* [UTAU Creation Wiki](https://w.atwiki.jp/vbmaker/) (in Japanese)
 * [UTAU Info](https://utau.info)
-* [UTAU (2008) Tutorial Wiki](https://w.atwiki.jp/utau2008/pages/1.html) (JA)
+* [UTAU (2008) Tutorial Wiki](https://w.atwiki.jp/utau2008/pages/1.html) (in Japanese)
 * [utau.us](https://utau.us)
 
 ### Distribution
