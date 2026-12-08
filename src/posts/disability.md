@@ -58,7 +58,7 @@ I don't have an ID — I'm specifically diagnosed without an intellectual impair
 
 ## ADHD
 
-My diagnosis is specifically attention deficit/hyperactivity disorder, predominatly inattentive presentation (F90.0). However, I also scored quite high in the hyperactive range; I'm very fidgety and impulsive.
+My full diagnosis is attention deficit/hyperactivity disorder, predominatly inattentive presentation (F90.0). However, I also scored quite high in the hyperactive range; I'm very fidgety and impulsive.
 
 > Six or more of the following symptoms in children, and five or more in adults, excluding situations where these symptoms are better explained by another psychiatric or medical condition:  
 >   
@@ -100,4 +100,17 @@ I need to be reminded so many times to do things and even then I still probably 
 
 
 ## Et cetera
-Besides ADHD and Autism,  I was also diagnosed with an adjustment disorder, but I don't count that, because adjustment disorder is a meaningless diagnosis.
+Besides ADHD and Autism,  I was also diagnosed with an adjustment disorder, but I don't count that, because adjustment disorder is a meaningless diagnosis. If you don't know what an adjustment disorder is, look it up. And you'll see how meaningless it is.
+
+## Accomodations
+
+Please just be nice and patient with me. 
+
+## Opinions
+* **self diagnosis?**: I don't really care, but I think there is some nuance.
+* **AuDHD?**: I prefer to call myself an autistic ADHDer but I don't really care what you call yourself
+* **person with autism or autistic person?**: Autistic person is easier to say but I don't really care
+* **differently abled or disabled?**: Disabled
+* **should level 1 autism be split off again?**: No
+* **are autism and ADHD the same thing?**: Absolutely not
+* **should AuDHD be its own diagnosis?**: I don't think so

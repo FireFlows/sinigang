@@ -32,7 +32,7 @@ December 2nd, 2026
 ## status.cafe widget
 <div id="statuscafe"><div id="statuscafe-username"></div><div id="statuscafe-content"></div></div>
 
-## Random song from my Vocaloid playlist
+## Random Vocaloid song I like
 
 <div style=" top: 0; left: 0; width: 95%; height: 53.5vh" 
 id='player'></div>

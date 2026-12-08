@@ -213,9 +213,7 @@ Some links are only in Japanese and will be marked with (JA).
 <dd>An article looking at Wordplay (by d.j. xaneiro)'s lyrics.
 
 <dt><a href="https://libraryofbabel.info/">Library of Babel</a> 
-<dd>Explore every book that could ever exist 
-
-
+<dd>Explore every book that could ever exist. Also includes an image library, where you can explore every image that could ever exist!
 
 <dt><a href="https://lipu-sona.pona.la/">lipu sona pona</a>
 <dd>toki pona crash course

@@ -7,24 +7,76 @@
 	<meta name="viewport" content="width=device-width, initial-scale=1.0">
 <style>
 
+* { box-sizing: border-box; }
 body {
-    background-color: #fffdfb;
-    font-family:Georgia, serif;
-    margin:40px auto;
-    padding: 0 1.5rem;
-    max-width:800px;
-    line-height:1.6;
-    font-size:1.125rem;
-    color:#444; 
+  font-size: 20px;
+  font-family: Georgia, serif;
+  line-height: 1.4;
+  color: #444;
+  background: var(--bgcolor);
+  position: relative;
+  max-width: 64em;  /* remove this for a full-width layout */
+  margin: 0 auto;  /* centers the layout */
 }
+
+/* ------- Sections ------- */
+
+section {
+  padding: calc(6em + 5vw) 5vw 8vw 5vw;  /* ! Everything below is needed ! */
+  display: none;
+  position: absolute;
+  top: 0;
+  min-height: 100vh;
+  width: 100%;
+  background: #fffdfb;
+}
+
+section:target { /* Show section */
+  display: block;
+}
+
+section#home { /* Show #home by default */
+  display: block;
+}
+
+/* ------- Header ------- */
+
+header {
+  padding: 5vw 5vw 0 5vw;
+  display: flex;
+  flex-wrap: wrap;
+  position: absolute;
+  width: 100%;
+  z-index: 2;
+}
+
+header h1 {
+margin:0;
+  font-size: 1em;
+  flex: 1; /* pushes nav to the right */
+  white-space: nowrap;
+  padding: 0 5vw 0em 0;
+}
+
+nav a:not(:last-of-type) {
+  margin-right: 16px;
+}
+
+@media screen and (max-width: 540px) {
+    nav{
+        width:100%;
+    }
+    body{
+        margin:8px;
+    }
+img {max-height:100%;max-width:100%;}
+}
+
 ::marker {
     color:lightgreen;
 }
-h1,h2,h3 {
+h2,h3 {
     line-height:1.2
-}
-h1 {
-    border-bottom:2px solid lightgray;
 }
 h2 {
     border-bottom: 4px solid lightgreen;
@@ -35,9 +87,6 @@ img, video {
     max-width:50%;
     border: 5px solid #444;
 }
-footer {
-    font-size:1rem;
-}
 a{
     color:#444;
     text-decoration: underline #444 2px;
@@ -45,10 +94,7 @@ a{
 a:hover {
     background-color: lightgreen;
 }
-nav {float:left;}
-@media screen and (max-width: 500px) {
-img, video {max-height:100%;max-width:100%;}
-}
+
 .gallery {
 	display: grid;
 	grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
@@ -60,31 +106,30 @@ img, video {max-height:100%;max-width:100%;}
     max-height:100%;
 }
 
+main {line-height:1.6;}
+
 </style>
 </head>
 <body>
+
+ <header>
+      <h1>
+        The Calzone
+      </h1>
+      <nav>
+        <a href="#home">Home</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#etc">Et cetera</a>
+        <a href="/">back to main</a>
+      </nav>
+    </header>
 <main>
-<h1>The Calzone</h1>
+<section id="home">
 <p> It's the Calogado Zone of my website. Or, as I like to call it, the Calzone. IDRK what to put here but I needed to put more Caloslop on my website. <strong>Work in progress.</strong></p>
 
 <h2>Who?</h2>
 <p><a href="https://avogado6.wixsite.com/calogado/calogado-001">Calogado</a> is an UTAU created by avogado6 who I've been obsessed with for way too long. All I can think about is Calogado all day. Please help!</p>
 
-<h2>My drawings</h2>
-<div class="gallery">
-<img id="galimg" src="https://file.garden/alh0moWNqEglM4TP/IMG_2585.PNG" alt="Heki and Calogado in maid dresses.">
-<img id="galimg" src="https://file.garden/alh0moWNqEglM4TP/IMG_2683.PNG" alt="Calogado ACE (High) touches Low's bunny ears">
-<img id="galimg" src="https://file.garden/alh0moWNqEglM4TP/IMG_2529.PNG" alt="Calogado dressed as a chef, cooking a wave of .wav files.">
-
-<img id="galimg" src="https://file.garden/alh0moWNqEglM4TP/IMG_2562.jpg" alt="Calogado (Yamai) as a cat.">
-<img id="galimg"src="https://file.garden/alh0moWNqEglM4TP/IMG_2649.PNG" alt="Sketches of Calogado (Yamai). One is neutral and the other is surprised.">
-
-</div>
-<p>drawings I drawed</p>
-<b>Website exclusive drawing</b>
-
-<p>I drew Calogado ACE (Low)</p>
-<img src="https://file.garden/alh0moWNqEglM4TP/IMG_2671.PNG" alt="Calogado Ace (Low)">
 <h2>To-do</h2>
 <ul>
     <li>put calogado covers you like</li>
@@ -96,9 +141,34 @@ img, video {max-height:100%;max-width:100%;}
     <li>item seveeeennn</li>
 </ul>
 
+https://john-doe.neocities.org/#home
+
+</section>
+
+<section id="gallery">
+<p>I would like to show off some drawings I did</p>
+
+<h2>Gallery</h2>
+<div class="gallery">
+<img id="galimg" src="https://file.garden/alh0moWNqEglM4TP/IMG_2585.PNG" alt="Heki and Calogado in maid dresses.">
+<img id="galimg" src="https://file.garden/alh0moWNqEglM4TP/IMG_2683.PNG" alt="Calogado ACE (High) touches Low's bunny ears">
+<img id="galimg" src="https://file.garden/alh0moWNqEglM4TP/IMG_2529.PNG" alt="Calogado dressed as a chef, cooking a wave of .wav files.">
+
+<img id="galimg" src="https://file.garden/alh0moWNqEglM4TP/IMG_2562.jpg" alt="Calogado (Yamai) as a cat.">
+<img id="galimg"src="https://file.garden/alh0moWNqEglM4TP/IMG_2649.PNG" alt="Sketches of Calogado (Yamai). One is neutral and the other is surprised.">
+</div>
+
+<p><h3>Website exclusive drawing</h3></p>
+
+<p>I drew Calogado ACE (Low)</p>
+<img src="https://file.garden/alh0moWNqEglM4TP/IMG_2671.PNG" alt="Calogado Ace (Low)">
+
+</section>
+
+<section id="etc">
 <h2> video</h2>
 <p>A while ago, I did an Ongentoro parody of DebitBit. Maybe that makes no sense but hopefully it will once you watch this video:</p>
-<video width="600" controls>
+<video controls>
   <source src="https://file.garden/alh0moWNqEglM4TP/VvKtdqeUNVkw7-IY.mp4" type="video/mp4">
   Your browser does not support HTML video.
 </video>
@@ -111,13 +181,10 @@ img, video {max-height:100%;max-width:100%;}
 
 <h2> by the way </h2>
 <p> have you read my <a href="posts/ongentoro.html">ongentoro</a> and <a href="posts/debitbit.html">debitbit</a> Posts yet</p>
-<a href="/">TELL FIRE TO GO TO HELL AND SHUT UP (back to main website)</a>
-<hr>
-	<footer>
-		by <strong>Fire</strong> 2020 - ∞ | <a href="#">Top</a> | <a href="https://github.com/FireFlows/sinigang">GitHub repo</a><br>
-		Site last updated: Dec 8, 2026, 1:26 AM EST
-	</footer>
+
+</section>
+
+
 </main>
-<script src="/assets/js/base.js"></script>
 </body>
 </html>

@@ -6,16 +6,15 @@ I don't use my actual notes app on my phone or anything so this is the next best
 Thanks for viewing
 ####################################
 
-NOTE DO NOT ENABLE HOTLINK PROTECTION DO NOT ENABLE 
-HOTLINK PROTECTION DO NOT ENABLE HOTLINK PROTECTION
-DO NOT ENABLE HOTLINK PROTECTION DO NOT ENABLE HOTLINK 
-PROTECTION DO NOT ENABLE HOTLINK PROTECTION. THANKS
+* Please do not enable hotlink protection; it breaks some of your webrings
+* Please do not add the site last updated thing to the utau footer unless you would like that to show up on every neocities status update whatever grrr growlws
 
 do u really need to. git commit twice (?) How to fix? how to fix. do i just keep pushing useless fucking changes or somehing
 
 ## to add
 * make every link list into a description list
 * default to uesr's preferred light/dark mode
+    * seems to be possible https://neonnaut.neocities.org/
 * squoosh images
 * draw self portrait for your about page
 * buy custom domain sinigang.net ?

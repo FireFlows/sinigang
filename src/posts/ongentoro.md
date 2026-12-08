@@ -924,21 +924,27 @@ Okay, sure. You can do that.
 
 ### Hey, your translation could be improved here/Hey, your romanization here is wrong/Hey, I have something to add here/etc.
 
-Not a question. But I'm open to suggestions, feedback, etc. Feel free to [send me a message](/elsewhere.html).
+Not a question. But I'm open to suggestions, feedback, etc. Feel free to [send me a message](/elsewhere).
 
 ### Can you translate and analyze DebitBit please?
 
-[I did it already](debitbit.html).
+[I did it already](debitbit).
 
 ### I'm sold. I want to make an UTAU now. How do I do it?
 
-Feline Wasteland has [a pretty good tutorial on this](https://utau.felinewasteland.com/ref/firstvb)! I was thinking about writing my own tutorial as well (the more the better). I've also compiled [a bunch of links regarding UTAU creation and distribution](/utau/resources.html).
+Feline Wasteland has [a pretty good tutorial on this](https://utau.felinewasteland.com/ref/firstvb)! I was thinking about writing my own tutorial as well (the more the better). I've also compiled [a bunch of links regarding UTAU creation and distribution](/utau/resources).
 
 I wouldn't say making an UTAU is *that* complicated, it mostly just takes a very long time.
 
 #### Can you help me make an UTAU?
 
 I would be more than happy to answer any questions for you. However, I'm basically still an UTAU noob, and I do a lot of things that are bad practice, so you're probably better off asking people more experienced than me.
+
+#### Is making an UTAU free?
+Yes, pretty much (like Calogado mentions in the song). A microphone and working PC is all you need.
+
+#### Does making an UTAU require a good computer?
+No. The first UTAU were made in 2008, so if your computer runs at all it can probably create an UTAU.
 
 ## Closing thoughts
 

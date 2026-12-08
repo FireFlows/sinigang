@@ -9,8 +9,8 @@ https://coolors.co/generate
 :root {
     --main: #363536;
     --bg: #fafafa;
-    --aside: #ececec;
-    --accent:#953be9;
+    --aside: #f1f1f1;
+    --accent:#8d44d1;
     --bq:#62556e;
 }
  [theme="dark"]{
@@ -101,6 +101,7 @@ h2 {
     width: fit-content;
     text-decoration: var(--accent) underline 4px;
     text-underline-offset:8px;
+    padding-bottom:8px;
 }
 
 details {
