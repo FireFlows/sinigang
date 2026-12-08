@@ -77,7 +77,7 @@ Fave Vocaloid Producers : d.j. xaneiro, FLAVOR FOLEY, frog96, iyowa, john, Masar
 
 <a href="https://webmasterwebring.netlify.app?sinigang-previous"><</a> <a href="https://webmasterwebring.netlify.app">Webmaster Webring</a> <a href="https://webmasterwebring.netlify.app?sinigang-random">(🔀)</a> <a href="https://webmasterwebring.netlify.app?sinigang-next">></a> 
 
-<a href="https://hotlinewebring.club/fire/previous"><</a> <a href="https://hotlinewebring.club/">Hotline Webring</a> <a href="https://hotlinewebring.club/fire/next">></a>
+<a href="https://hotlinewebring.club/sinigang/previous"><</a> <a href="https://hotlinewebring.club/">Hotline Webring</a> <a href="https://hotlinewebring.club/sinigang/next">></a>
 <br><br>
 
 <iframe src="https://evehibi.nekoweb.org/doodlering/widget.html?theme=default" frameborder=0 margin=0 width=180 height=110></iframe>

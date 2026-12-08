@@ -16,15 +16,15 @@ My full diagnosis is autism spectrum disorder without langauge or intellectual i
 >   
 > 1. Deficits in social-emotional reciprocity, ranging, for example, from abnormal social approach and failure of normal back-and-forth conversation; to reduced sharing of interests, emotions, or affect; to failure to initiate or respond to social interactions.
 
-I have a difficult time making conversation, and will not talk to people if I can help it. I honestly feel a bit selfish talking about my interests IRL. I don't really emote and have frequently been told my speech is flat, blunt, etc. I have a pretty bad stutter. I speak like machine-translated Japanese.
+I don't understand how to talk to people. I don't really emote and have frequently been told my speech is flat, blunt, etc. I have a pretty bad stutter. I speak like machine-translated Japanese. I also type like machine-translated Japanese. I don't like voice calling because I have difficulty talking.
 
 > 2. Deficits in nonverbal communicative behaviors used for social interaction, ranging, for example, from poorly integrated verbal and nonverbal communication; to abnormalities in eye contact and body language or deficits in understanding and use of gestures; to a total lack of facial expressions and nonverbal communication.
 
-I find eye contact extremely stressful and I'll literally look anywhere else. As explained previously, I don't emote or gesture.
+Eye contact is extremely stressful and I'll literally look anywhere else. As explained previously, I don't emote or gesture.
 
 > 3. Deficits in developing, maintaining, and understanding relationships, ranging, for example, from difficulties adjusting behavior to suit various social contexts; to difficulties in sharing imaginative play or in making friends; to absence of interest in peers.
 
-I don't understand people at all to the point where I refuse to make friends. I have the same behavior, all the time. When I was younger I was always disliked for no reason.
+Making friends is so difficult for me that I don't even try most of the time anymore and I actively avoid any social situation
 
 > **B. Restricted, repetitive patterns of behavior, interests, or activities, as manifested by at least two of the following, currently or by history (examples are illustrative, not exhaustive; see text):**  
 >   
@@ -99,5 +99,5 @@ My thoughts are very distratcting! I swear I have literally done the "oh look a 
 I need to be reminded so many times to do things and even then I still probably won't do it
 
 
-## Other
+## Et cetera
 Besides ADHD and Autism,  I was also diagnosed with an adjustment disorder, but I don't count that, because adjustment disorder is a meaningless diagnosis.
