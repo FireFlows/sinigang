@@ -23,9 +23,11 @@ My website:
 
 ## Now
 
-I cleaned my room. Also remind me when I finish The Message From Deep Space to look up Akers x Bautista fanart
+I've been working on my website, and in real life I'm about to try out new ADHD medication. In January, I'm going to a social group for autistic young adults. How fun. My life is starting to look up! There's still hope everyone! Keep breathing in your hopeium!
 
-December 2nd, 2026
+I'm so excited for Christmas. I love Christmas! I love the holidays! Ho ho ho! (santa impression)
+
+December 8, 2026
 
 <span class="d-js-required">
 
