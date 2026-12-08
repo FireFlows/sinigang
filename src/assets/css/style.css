@@ -11,14 +11,14 @@ https://coolors.co/generate
     --bg: #fafafa;
     --aside: #f1f1f1;
     --accent:#8936d6;
-    --bq:#62556e;
+    --bq:#635570;
 }
  [theme="dark"]{
     --main:#f6f2f9;
     --bg: #18151b;
     --aside: #221e25;
     --accent:#A783FC;
-    --bq: #b3aab9;
+    --bq: #aea2b6;
 }
 .npf_color_pheobe {
     color: #db2408;

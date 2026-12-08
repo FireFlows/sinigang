@@ -34,6 +34,9 @@ After popular demand ~~like one person asked me a few months ago~~, I finally cr
 
 ## Fun
 
+### Button
+<iframe src="//incr.easrng.net/badge?key=sinigang" style="background: url(//incr.easrng.net/bg.gif)" title="increment badge" width="88" height="31" frameborder="0"></iframe>
+
 ### Cliques
 
 <a href="https://bungle.online/clique"><img src="/assets/img/angel.png" alt="Angel resting upon a computer"></a>
