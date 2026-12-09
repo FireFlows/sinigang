@@ -9,7 +9,7 @@ date: git Last Modified
 Hi! My name is Fire and I like websites so much I made my own. Please make yourself at home.
 
 My website:
-* is responsive and [accessible](posts/accessibility.html)
+* is responsive and [accessible](posts/accessibility)
 * contains *some* swearing and suggestive themes, but nothing beyond a teen ESRB rating
 * is run by an adult (me!)
 * [uses 0.14g of CO2/view](https://www.websitecarbon.com/website/sinigang-neocities-org/)
@@ -47,14 +47,15 @@ Plays a (randomized) song from my [playlist](https://www.youtube.com/playlist?li
 </span>
 
 <script>
-  
 /* 
+
 This is not my code; I'm not good at Javascript.
  I found it after a very long time searching 
 for something that would work. Here is a link to the code 
 and the Stack Overflow exchange I found it from:
-// https://codepen.io/jcb01/pen/ZEKpYgV 
-// https://stackoverflow.com/a/66088633
+https://codepen.io/jcb01/pen/ZEKpYgV 
+https://stackoverflow.com/a/66088633
+
 */ 
 
 //your playlist here

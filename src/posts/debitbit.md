@@ -61,6 +61,14 @@ The song and music video kind of put you in this sickness mindset. Like, the col
 
 One of my favorite parts of the MV isn't a part of the MV at all: it's how avogado6 released pretty much every single asset for DebitBit for free on their website! You can experiment with the music, illustration, and even the DaVinci Resolve project!
 
+### Wait, who the hell is Calogado (Yamai)?
+
+[Calogado](https://avogado6.wixsite.com/calogado/calogado-001) is an UTAU voicebank voiced, designed, and illustrated by avogado6. Their name comes from Vo**calo**id and avo**gado**. 
+
+Yamai is specifically an [append voicebank](https://vocadb.net/T/24/append-voicebank), created after avogado6 tested positive for COVID-19. Yamai means "sick" in Japanese. DebitBit is Calogado (Yamai)'s demo song. 
+
+They don't have an official gender; avogado6 calls their gender "unknown" in some comics they've drawn. In this post, I use they/them pronouns for Calogado. Unless I'm specifically talking about Yamai, I call them "Calogado" in this post.
+
 ## Lyrics & Romanization & Translation & Analysis
 
 Lyrics/romanization/translation in <span class="npf_color_ross">green</span>; notes are in whatever color your text normally is. Reminder: I am not fluent in Japanese, I'm a hobbyist trying their best. Please feel free to correct me if you see any issues.

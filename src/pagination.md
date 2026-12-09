@@ -14,7 +14,7 @@ eleventyComputed:
 
 <h1> {{ title }} </h1>
 
-{% set taglist = collections[ tag ]  %}
+{% set taglist = collections[ tag ] | reverse  %}
 
 {% for post in taglist %}
 
