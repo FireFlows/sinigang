@@ -47,31 +47,31 @@ The voicebank also comes with some extra phonemes I recorded under a folder call
 
 Solfège sample<br>
 <audio controls>
-  <source src="https://file.garden/alh0moWNqEglM4TP/sample.wav" type="audio/wav">
+  <source src="/assets/utau/mp3/sample.wav" type="audio/wav">
 </audio><br>
 
 song/ustx: <a href="https://www.nicovideo.jp/watch/sm46705438">デビットビット by アボガド6</a>
 <br>
 <audio controls>
-   <source src="https://file.garden/alh0moWNqEglM4TP/debitbit.wav" type="audio/wav">
+   <source src="/assets/utau/mp3/debitbit.wav" type="audio/wav">
 </audio>
 
 song: <a href="http://www.nicovideo.jp/watch/sm45965243">放送✴︎ by 原口沙輔 </a>  
 ust: <a href="https://youtu.be/-LA9xys4mBQ">gampyre</a>
 
 <audio controls>
-  <source src="https://file.garden/alh0moWNqEglM4TP/broadcast.wav" type="audio/wav">
+  <source src="/assets/utau/mp3/broadcast.wav" type="audio/wav">
 </audio><br>
 
 song: <a href="http://www.nicovideo.jp/watch/sm44681607">自己会談 by タガク</a><br>
 ust: <a href="https://youtu.be/sr6DlS0VI-8">まきの</a>
 
 <audio controls>  
-  <source src="https://file.garden/alh0moWNqEglM4TP/selfconference.wav" type="audio/wav">
+  <source src="/assets/utau/mp3/selfconference.wav" type="audio/wav">
 </audio>
 
 
-<button onclick="window.location.href = 'https://file.garden/alh0moWNqEglM4TP/shiro20261004.zip';">Direct Download</button><br>
+<button onclick="window.location.href = '/assets/utau/zip/shiro20261004.zip'">Direct Download</button><br>
 
 <a href="https://bowlroll.net/file/361800">Alternate download link (bowlroll)</a>
 

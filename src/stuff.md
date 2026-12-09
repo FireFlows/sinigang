@@ -9,7 +9,7 @@ div {text-decoration:none;}
 
 ## Art
 
-I love to draw. I don't plan on creating a gallery *but* I've created [a zip file](https://file.garden/alh0moWNqEglM4TP/art.zip) which includes *some* of my art (definitely not all or most but I'll try to keep up with it). **Note that some drawings may be unpleasant to some; please read the "readme" file for more details.**
+I love to draw. I don't plan on creating a gallery *but* I've created [a zip file](/assets/zip/art.zip) which includes *some* of my art (definitely not all or most but I'll try to keep up with it). **Note that some drawings may be unpleasant to some; please read the "readme" file for more details.**
 
 A lot of my art is scattered throughout this website. Everything on [/calogado](calogado) and [/utau](utau) was drawn by me. My avatar was drawn by me. In fact, most drawings on here are mine, unless otherwise specified. 
 
@@ -57,7 +57,7 @@ I am an [EDM/drum and bass](https://reef.kingdra.net/) connoisseur
 
 [OTF](https://cliqued.wings.nu/fandom.php) / Vocaloid 
 
-[rainbow](https://cliqued.wings.nu/various.php) 🌈 PURPLE!!! all shades
+[rainbow](https://cliqued.wings.nu/various.php) 🌈 **PURPLE**!!! all shades
 
 [scented](https://scented.minty.nu/) / ube
 
@@ -69,9 +69,8 @@ Fave Calogado variant : Yamai. This is a clique I just made up
 
 Fave Vocaloid Producers : d.j. xaneiro, FLAVOR FOLEY, frog96, iyowa, john, Masarada, NILFRUITS, Onuma Parsley, r-906, Sasuke Haraguchi, Satou no Kanzume, Sheeno Mirin, Yomitan Akane, ~~I made this one up too sorry~~
 
-### Fanlistings
-![ ](/assets/img/mikuv250x50.png)  
-[Miku fanlisting](https://mikufan3939.neocities.org/fanlist/home)
+### Fanlisting
+[![Miku fanlisting](/assets/img/mikuv250x50.png)](https://mikufan3939.neocities.org/fanlist/home)
 
 ### Webrings
 

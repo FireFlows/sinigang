@@ -11,4 +11,4 @@ date: git Last Modified
 * [YouTube](https://www.youtube.com/@fire_7541)
 * [realfire7541@gmail.com](mailto:realfire7541@gmail.com) 
 
-I prefer communication through Tumblr or email. If you need to contact me but can't do it through any of the above methods, you can use [my guestbook](guestbook.html).
+I prefer communication through Tumblr or email. If you need to contact me but can't do it through any of the above methods, you can use [my guestbook](guestbook.html). I don't really check social media and am blissfully unaware of most things.

@@ -11,6 +11,26 @@ date: git Last Modified
 * mixed Filipino/white
 * speaks English, <span lang="ja">少し日本語</span>, <span lang="zh">和一点中文</span>
 
+<details><summary>Fire Fun Facts</summary>
+
+* I've gone outside the country to the Philippines and Canada
+    * and South Korea, but only for a layover to the Philippines (Incheon).
+* I've been to Florida, Nevada, South Carolina, Virginia, Tennessee, Arizona, New York (not New York City), and probably a couple other states that I am forgetting. I was very young for most of these.
+* I want to go to Japan, South Korea, Taiwan, the Philippines (again), among other places.
+* My typing speed is over 100 WPM.
+* I learned to read at around two (and a half) years old, and also started to speak around that time. I was a late talker.
+* My best subject is school is English, followed by art. My worst subjects are math and science (but I still like math and science, I'm just bad at them).
+* I have 20/100 vision in my left eye and 20/20 vision in my right eye.
+* I'm right-handed.
+* My personality type is INTP, [which means nothing](https://en.wikipedia.org/wiki/Myers%E2%80%93Briggs_Type_Indicator#Accuracy_and_validity).
+* My favorite animals are bunnies.
+* I've been writing ever since I could pick up a pencil, and I've been drawing since I was nine years old.
+* In the future, I want to get a degree in linguistics.
+* I've never broken a bone.
+* I went to three different high schools.
+
+</details>
+
 ### Interests
 My favorite things of all time
 * Drawing
@@ -42,6 +62,8 @@ I like these but a bit less
 * **UTAU**: OpenUTAU, OREMO, vLabeler, setParam
 * **Web browser**: Firefox
 * **Word processor**: Ellipsus
+
+
 
 <!--
 make a table?

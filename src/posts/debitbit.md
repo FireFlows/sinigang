@@ -69,7 +69,7 @@ Yamai is specifically an [append voicebank](https://vocadb.net/T/24/append-voice
 
 They don't have an official gender; avogado6 calls their gender "unknown" in some comics they've drawn. In this post, I use they/them pronouns for Calogado. Unless I'm specifically talking about Yamai, I call them "Calogado" in this post.
 
-## Lyrics & Romanization & Translation & Analysis
+## Lyrics & Analysis
 
 Lyrics/romanization/translation in <span class="npf_color_ross">green</span>; notes are in whatever color your text normally is. Reminder: I am not fluent in Japanese, I'm a hobbyist trying their best. Please feel free to correct me if you see any issues.
 
