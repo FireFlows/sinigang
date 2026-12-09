@@ -49,9 +49,6 @@ My favorite HTML tag is the anchor tag, so here are a bunch of anchor tags, all 
 <dt><a href="https://jbc.lol/">jb's site</a>
 <dd>Quite possibly the main inspiration towards this website's design. I definitely remember that I wanted to use the font Inter because of JB.
 
-<dt><a href="https://john-doe.neocities.org/">John Doe's page</a>
-<dd>A whole website trapped in a single HTML file! How impressive! I might have to use this for one of my pages.
-
 <dt><a href="https://kalechips.net/">Kalechips</a>
 <dd>A website with a focus on accessibility and responsiveness. Very chill. I have taken a lot of inspiration from them, too. And a couple of lines of code.
 

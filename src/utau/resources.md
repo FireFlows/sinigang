@@ -34,7 +34,7 @@ Links that work on your browser are marked with (browser). I've also **bolded** 
 * [Gakuya](https://k-uta.jp/gakuya/) (browser)
 * [Resamplers and wavtools](https://utau-4-you.tumblr.com/post/714525209418481664/resamplerwavtool-directory)
 * **[UtaFormatix](https://sdercolin.github.io/utaformatix3/)**
-* [Utaloader](https://utaloader.net/) (JA)
+* [Utaloader](https://utaloader.net/) (in Japanese)
 * [Vocaloader](https://vocaloader.app/)
 
 ## Community 
