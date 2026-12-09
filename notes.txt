@@ -22,7 +22,7 @@ Thanks for viewing
 * # header links
 * guide to creating an utau
 * how to make the pagination display correctly. how how how howhow 
-* hosting files on filegarden is no longer necessary
+* improve /index page
 
 https://aishagpt.love/ I want to add something like This
 https://nomnomnami.com/ask/ or this
