@@ -22,5 +22,5 @@ jobs:
         api_key: ${{ secrets.NEOCITIES_API_TOKEN }}
         cleanup: true
         neocities_supporter: true 
-        preview_before_deploy: true
+        preview_before_deploy: false
         dist_dir: dist
