@@ -11,9 +11,8 @@ eleventyComputed:
 ---
 {% extends "base.html" %}
 {% block content %}
-
 <h1> {{ title }} </h1>
-{% for post in collections.postsFolder %}
+{% for post in collections[tag] | reverse %}
   <p><a style="font-weight:600;" href="{{ post.url }}"> {{ post.data.title }}</a> 
   <br><span style="font-size:.95rem;"> {{ post.data.created.toLocaleString('en-US', {
     timeZone: "UTC",
@@ -31,6 +30,7 @@ eleventyComputed:
 {% endblock %}
 
 <!-- 
+
 for post in collections.postsFolder:
 if post.data.tag contains [tag]
 something like that?
@@ -38,5 +38,5 @@ something like that?
 https://stackoverflow.com/questions/65523507/how-to-check-in-nunjucks-if-an-array-contains-another-array-value-with-eleventy
 https://openlab.bmcc.cuny.edu/mmp-350-sp24/collections-in-eleventy/
 https://mozilla.github.io/nunjucks/templating.html
-
+https://www.11ty.dev/docs/collections-api/
 >
