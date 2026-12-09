@@ -15,7 +15,7 @@ My website:
 * [uses 0.14g of CO2/view](https://www.websitecarbon.com/website/sinigang-neocities-org/)
 * uses Javascript for:
   * local time display
-  * some webrings
+  * some [webrings](stuff)
   * switching themes (light/dark)
   * guestbook 
   * status.cafe (below)

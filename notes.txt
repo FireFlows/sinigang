@@ -22,9 +22,7 @@ do u really need to. git commit twice (?) How to fix? how to fix. do i just keep
 * organization of webrings (maybe into some sort of grid thing) like jbc.lol < Is this even possible?
 * more posts! always! kyu! love!
 * # header links
-
-whenever I finish creating my UTAU i want to make a guide to create one cuz 
-the tutorials we have rn are so fucking ancient bruh like don't piss me off
+* guide to creating an utau
 
 https://aishagpt.love/ I want to add something like This
 https://nomnomnami.com/ask/ or this
@@ -62,7 +60,6 @@ misc
 https://skaetlett.gay/resources/link-bouquet
 https://smoothsailing.asclaria.org/
 https://ranmpy.neocities.org/misc/urls
-https://flashpointarchive.org/
 
 https://www.boia.org/blog/no-you-dont-need-a-separate-accessible-version-of-your-website
 
@@ -81,6 +78,7 @@ https://heart143.love-dissection.cc/pages/2026/12/04/linkshake-1
 to join:
 purple webring
 https://purple-ring.neocities.org/
+
 
 pending applications:
 websites for a free palenstine

@@ -31,7 +31,7 @@ My favorite HTML tag is the anchor tag, so here are a bunch of anchor tags, all 
 <dt><a href="https://brennan.day">Brennan's Weblog</a>
 <dd>Good articles, has done a lot of stuff for the IndieWeb community. Always has nice responsive layouts for his websites.
 
-<dt><a href="https://bechnokid.com/"> Bechno Kid's site</a>
+<dt><a href="https://bechnokid.com/"> Bechno Kid's Hideout</a>
 <dd>Another inspiration for the layout, design, and design philosophy of my website. I've told my friends her site is one of my favorites on the IndieWeb. 
 
 <dt><a href="https://changemymind.neocities.org/">Change my mind</a>

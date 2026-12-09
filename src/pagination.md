@@ -1,19 +1,20 @@
 ---
-title: By tag
 pagination:
   data: collections
   size: 1
   alias: tag
-  filter: ['all', 'postsAscending','sortedNav', 'postsFolder']
+  filter: ['all', 'postsFolder']
 permalink: /tags/{{ tag }}/
 date: git Last Modified
+eleventyComputed:
+  title: 'Tagged "{{ tag }}"'
 ---
 {% extends "base.html" %}
 {% block content %}
 
-<h1>Tagged "{{ tag }}"</h1>
+<h1> {{ title }} </h1>
 
-{% set taglist = collections[ tag ] | reverse%}
+{% set taglist = collections[ tag ]  %}
 
 {% for post in taglist %}
 

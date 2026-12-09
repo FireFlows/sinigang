@@ -478,13 +478,13 @@ We all can't get what we want in this life, though, and I'm unfortunately in the
 
 Avogado6 released a video showcasing how they made DebitBit. If you haven't seen it, you definitely should. Not only is it super interesting, there's also a cute little Yamai-chan dancing along to the MV. They got moves, you could say. I was surprised to see that the MV was actually a 3D environment. 
 
-It is so cool that avogado6 is so willing to share their video making process. You don't see this that often.
+It is so cool that avogado6 is so willing to share their video making process. You don't see that that often.
 
 <iframe width="560" height="315" src="https://www.youtube.com/embed/_Kj7GexYQGE?si=FP0PL7llXa_3DleQ" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 Watching this video is what finally made me realize Calogado (Yamai)'s hat has a "6" on it. I thought it was like, a folder or something. Well at least I know now. That's like three months I didn't know
 
-## An aside: Why's DebitBit so popular!?
+## Meta
 Okay. I want to talk about this. I need to talk about it so bad. 
 
 Something that surprised me about DebitBit was its immediate popularity. The first preview has 76k likes on Twitter. [The second](https://x.com/avogado6/status/2088971666831577124) has 46k; [the third](https://x.com/avogado6/status/2089695725508776122) 40k; [the fourth](https://x.com/avogado6/status/2089695725508776122) 24k; and the ["DebitBit WIP 1" 40 second audio](https://x.com/avogado6/status/2090414209599410574) has 72k. It's mental.
