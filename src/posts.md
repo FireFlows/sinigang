@@ -3,7 +3,6 @@ title: "Posts"
 layout: "main.html"
 date: git Last Modified
 ---
-
 {% for post in collections.postsFolder %}
   <p>
   <a style="font-weight:600;" href="{{ post.url }}"> {{ post.data.title }}</a> 
@@ -19,4 +18,4 @@ date: git Last Modified
 		year:"numeric"
     } )}}) </span>in {% set comma = joiner() %}{% for tag in post.data.tags %}{{comma()}} <a href="../../tags/{{ tag }}/">{{ tag }}</a>{%- endfor %}</span>
 </p>
-{%- endfor %}
+{% endfor %}
