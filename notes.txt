@@ -56,7 +56,7 @@ https://www.rssboard.org
 
 <?xml-stylesheet href="/assets/styles.xslt" type="text/xml"?>
 
-
+https://cloudcover.neocities.org/digital/badges
 misc
 https://skaetlett.gay/resources/link-bouquet
 https://smoothsailing.asclaria.org/

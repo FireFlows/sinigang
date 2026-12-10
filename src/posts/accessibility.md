@@ -39,7 +39,8 @@ Making your website more accessible [makes it more pleasant for *all* users](htt
 * minimal distractions
     * no flashing images
     * no popups
-    * no autoplaying audio, videos, GIFs, etc.
+    * no autoplaying audio or videos
+    * GIFs hidden under dropdown
 * navigable using the tab and arrow keys
 * responsive
 * semantic HTML whenever possible
