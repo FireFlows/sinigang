@@ -12,6 +12,8 @@ https://coolors.co/generate
     --aside: #f1f1f1;
     --accent:#8936d6;
     --bq:#635570;
+    --green: #0d962d;
+    --blue: #177aa1;
 }
  [theme="dark"]{
     --main:#f6f2f9;
@@ -19,6 +21,8 @@ https://coolors.co/generate
     --aside: #211c24;
     --accent:#A783FC;
     --bq: #aea2b6;
+    --green: #16c442;
+    --blue: #1da5db;
 }
 .npf_color_pheobe {
     color: #db2408;
@@ -27,10 +31,10 @@ https://coolors.co/generate
     color: #d48429;
 }
 .npf_color_ross {
-    color: #13a337;
+    color: var(--green);
 }
 .npf_color_rachel {
-    color: #2894be;
+    color: var(--blue);
 }
 .npf_color_niles {
     color: #5e3aee;

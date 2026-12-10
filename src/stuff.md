@@ -38,6 +38,8 @@ After popular demand ~~like one person asked me a few months ago~~, I finally cr
 
 ### Stamps
 
+![TBH creature](/assets/img/stamp/IMG_3786.PNG)
+
 <details><summary>GIFs</summary>
 
 <img src="/assets/img/gif/holidaystamp1.gif" alt="Never let anyone defeat you">
@@ -93,6 +95,16 @@ Fave Vocaloid Producers : d.j. xaneiro, FLAVOR FOLEY, frog96, iyowa, john, Masar
 <a href="https://webmasterwebring.netlify.app?sinigang-previous"><</a> <a href="https://webmasterwebring.netlify.app">Webmaster Webring</a> <a href="https://webmasterwebring.netlify.app?sinigang-random">(🔀)</a> <a href="https://webmasterwebring.netlify.app?sinigang-next">></a> 
 
 <a href="https://hotlinewebring.club/sinigang/previous"><</a> <a href="https://hotlinewebring.club/">Hotline Webring</a> <a href="https://hotlinewebring.club/sinigang/next">></a>
+
+<div id="palestinering">
+    <p style="margin: 8px 0;">Websites for a Free Palestine 🍉</p>
+    <div style="display: flex; gap: 8px;">
+        <a href="https://catboo.leprd.space/webring/redirect.php?prv&s=ksn">prev</a>
+        <a href="https://websitesforpalestine.neocities.org/" target="_blank">index</a>
+        <a href="https://catboo.leprd.space/webring/redirect.php?nxt&s=ksn">next</a>
+    </div>
+</div>
+
 <br><br>
 
 <iframe src="https://evehibi.nekoweb.org/doodlering/widget.html?theme=default" frameborder=0 margin=0 width=180 height=110></iframe>

@@ -40,7 +40,7 @@ Making your website more accessible [makes it more pleasant for *all* users](htt
     * no flashing images
     * no popups
     * no autoplaying audio or videos
-    * GIFs hidden under dropdown
+    * GIFs hidden under dropdown (and never flash [more than thrice in a second](https://www.w3.org/TR/WCAG22/#three-flashes-or-below-threshold))
 * navigable using the tab and arrow keys
 * responsive
 * semantic HTML whenever possible

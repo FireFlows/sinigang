@@ -25,10 +25,12 @@ date: git Last Modified
 * My personality type is INTP, [which means nothing](https://en.wikipedia.org/wiki/Myers%E2%80%93Briggs_Type_Indicator#Accuracy_and_validity).
 * My favorite animals are bunnies.
 * I've been writing ever since I could pick up a pencil, and I've been drawing since I was nine years old.
+* I started publishing my writing online at nine years old. However, my old stories are now lost to the ether.
 * In the future, I want to get a degree in linguistics.
 * I've never broken a bone.
 * I went to three different high schools.
 * My favorite Filipino food is actually [pancit bihon](https://commons.wikimedia.org/wiki/File:Pancit_bihon.jpg) or [lumpia](https://en.wikipedia.org/wiki/Lumpia) but sinigang is up there.
+* I've been using the name Fire for over ten years!
 
 </details>
 
