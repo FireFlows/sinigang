@@ -426,7 +426,7 @@ I will insist on the interpretation that "debt" is not monetary debt. Addictions
 The addiction quickly becomes too much to control, and you're too deep into it (<span class="npf_color_ross">it piles up, swells up, can't pay it back</span>). You try to quit your addiction (<span class="npf_color_ross">run away</span>).
 
 <p class="npf_color_ross">
-『養生今更　手続きどれだ　重い体じゃ　追手巻けぬまま』<br>
+『<ruby>養生<rt>ようせい</rt></ruby>今更　手続きどれだ　重い体じゃ　追手巻けぬまま』<br>
 「散財　ギャンブル　効率　ハイエナ　強者　名誉　正義　破滅」<br>
 (お好きでしょう？ねえ好きでしょう？)</p>
 

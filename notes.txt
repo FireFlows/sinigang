@@ -22,6 +22,7 @@ Thanks for viewing
 * # header links
 * guide to creating an utau
 * how to make the pagination display correctly. how how how howhow 
+    * maybe its fine like that? errrrm... its a feature not a bug.ehehehe
 * improve /index page
 
 https://aishagpt.love/ I want to add something like This

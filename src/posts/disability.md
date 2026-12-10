@@ -104,7 +104,7 @@ Besides ADHD and Autism,  I was also diagnosed with an adjustment disorder, but 
 
 ## Accomodations
 
-Please just be nice and patient with me. 
+As I've mentioned, I have **extreme difficulty** talking to people and making friends. Yes, even online. I know, it's hilarious. I would appreciate if you were nice and patient with me, and if you assumed [good faith](https://en.wikipedia.org/wiki/Good_faith). I'm a very nice person; I don't like being rude or hurting others' feelings.
 
 ## Opinions
 * **self diagnosis?**: I don't really care, but I think there is some nuance.

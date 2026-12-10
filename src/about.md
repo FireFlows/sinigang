@@ -28,6 +28,7 @@ date: git Last Modified
 * In the future, I want to get a degree in linguistics.
 * I've never broken a bone.
 * I went to three different high schools.
+* My favorite Filipino food is actually [pancit bihon](https://commons.wikimedia.org/wiki/File:Pancit_bihon.jpg) but sinigang is up there.
 
 </details>
 

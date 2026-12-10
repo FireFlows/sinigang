@@ -182,7 +182,7 @@ aside {
     max-width:230px;
     position: sticky;
     text-align: center;
-    top:3.5rem;
+    top:2.5rem;
     background-color: var(--aside);
 } 
 nav {    
@@ -221,7 +221,6 @@ iframe {max-width:100%;max-height:100%;}
 
 #statuscafe {
     padding: .5em;
-    font-size: 16.25px;
 
 }
 #statuscafe-username {
