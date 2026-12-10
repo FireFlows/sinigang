@@ -24,17 +24,15 @@ I post my art on Tumblr [with the hashtag #my art](https://www.tumblr.com/fire75
 
 After popular demand ~~like one person asked me a few months ago~~, I finally created not just one, but *two* buttons!
 
-<img src="/assets/img/button.jpg" alt="A small button of a black-haired character with red glasses. Their mouth is opem 'Sinigang' is written to the left." style="image-rendering: pixelated;height:31px;height:50px;">
-<img src="/assets/img/buttonALT.jpg" alt="Ditto, with no mouth." style="image-rendering: pixelated;height:31px;height:50px;">
+<img src="/assets/img/button.jpg" alt="A small button of a black-haired character with red glasses. Their mouth is opem 'Sinigang' is written to the left." style="image-rendering: pixelated;">
+<img src="/assets/img/buttonALT.jpg" alt="Ditto, with no mouth." style="image-rendering: pixelated;">
 
 
 ## Fun
 
 ### Buttons
 
-![Trans rights now!](/assets/img/88x31/transrights.png) ![Support Wikipedia](/assets/img/88x31/wiki.png)
-
-<iframe src="//incr.easrng.net/badge?key=sinigang" style="background: url(//incr.easrng.net/bg.gif)" title="increment badge" width="88" height="31" frameborder="0"></iframe> 
+![Trans rights now!](/assets/img/88x31/transrights.png) ![Support Wikipedia](/assets/img/88x31/wiki.png) ![Compact Disc: Digital Audio](/assets/img/88x31/cd.png) ![Made with cascading style sheets](/assets/img/88x31/css2.png) ![Graphic design is my passion](/assets/img/88x31/graphicdesign.png) ![I like computer](/assets/img/88x31/i_like_computer.png) ![internet archive](/assets/img/88x31/internetarchive.png) ![Have a smile!](/assets/img/88x31/smile.png) ![Powered by the void](/assets/img/88x31/void.png) <iframe src="//incr.easrng.net/badge?key=sinigang" style="background: url(//incr.easrng.net/bg.gif)" title="increment badge" width="88" height="31" frameborder="0"></iframe> 
 
 ### Stamps
 
