@@ -15,10 +15,6 @@ A lot of my art is scattered throughout this website. Everything on [/calogado](
 
 I post my art on Tumblr [with the hashtag #my art](https://www.tumblr.com/fire7541/tagged/my%20art), on [Twitter](https://twitter.com/fire7541), and my website (you're here). If you see my art somewhere else, it's honestly probably also me though I haven't encountered anyone reposting my artwork
 
-
-### Your Tumblr's only accesible to logged-in users!
-Okay
-
 ### Guidelines
 * Personal use OK 
     * Please credit me if using for PFP, banner, etc. ("by fire7541 on Twitter/Tumblr; by sinigang.neocities.org")
@@ -34,8 +30,24 @@ After popular demand ~~like one person asked me a few months ago~~, I finally cr
 
 ## Fun
 
-### Button
-<iframe src="//incr.easrng.net/badge?key=sinigang" style="background: url(//incr.easrng.net/bg.gif)" title="increment badge" width="88" height="31" frameborder="0"></iframe>
+### Buttons
+
+![Trans rights now!](/assets/img/88x31/transrights.png) ![Support Wikipedia](/assets/img/88x31/wiki.png)
+
+<iframe src="//incr.easrng.net/badge?key=sinigang" style="background: url(//incr.easrng.net/bg.gif)" title="increment badge" width="88" height="31" frameborder="0"></iframe> 
+
+
+### Stamps
+
+<details><summary>GIFs</summary>
+
+<img src="/assets/img/gif/holidaystamp1.gif" alt="Never let anyone defeat you">
+<img src="/assets/img/gif/holidaystamp3.gif" alt="I love you!!">
+<img src="/assets/img/gif/holidaystamp6.gif" alt="Do good every day">
+
+from [Dearstar's advent calendar](https://dearstar.neocities.org/advent2026)
+</details>
+
 
 ### Cliques
 

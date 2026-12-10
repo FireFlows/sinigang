@@ -6,12 +6,13 @@ date: git Last Modified
 
 ## Introduction
 
-Hi! My name is Fire and I like websites so much I made my own. Please make yourself at home.
+Hi! My name is **Fire** and I like websites so much I made my own. Please make yourself at home.
 
 My website:
 * is responsive and [accessible](posts/accessibility)
-* contains *some* swearing and suggestive themes, but nothing beyond a teen ESRB rating
 * is run by an adult (me!)
+* [does not use artificial intelligence](posts/ai)
+* has *some* swearing and suggestive themes, but nothing beyond a teen ESRB rating
 * [uses 0.14g of CO2/view](https://www.websitecarbon.com/website/sinigang-neocities-org/)
 * uses Javascript for:
   * local time display

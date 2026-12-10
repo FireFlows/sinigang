@@ -28,7 +28,7 @@ date: git Last Modified
 * In the future, I want to get a degree in linguistics.
 * I've never broken a bone.
 * I went to three different high schools.
-* My favorite Filipino food is actually [pancit bihon](https://commons.wikimedia.org/wiki/File:Pancit_bihon.jpg) but sinigang is up there.
+* My favorite Filipino food is actually [pancit bihon](https://commons.wikimedia.org/wiki/File:Pancit_bihon.jpg) or [lumpia](https://en.wikipedia.org/wiki/Lumpia) but sinigang is up there.
 
 </details>
 
@@ -72,14 +72,6 @@ make a table?
 
 ## About the Website
 *Also see: [100 Questions, Answered](/posts/100q.html)*
-
-### Accessibility
-*See: [Accessibility](/posts/accessibility.html)*
-
-### AI
-*Further reading:  [Artificial Intelligence](/posts/ai.html)*
-
-Nope.
 
 <span class="nomobile">
 
