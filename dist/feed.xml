@@ -9,7 +9,12 @@
     <lastBuildDate>Mon, 07 Dec 2026 00:52:00 -0500</lastBuildDate>
     <docs>https://www.rssboard.org/rss-specification</docs>
 	<item>
-	<pubDate>Thu, Dec 10
+	<pubDate>Thu, Dec 10 2026 12:00:00 -0500</pubDate>
+	<title>December 10, 2026</title>
+	<description>
+	&lt;li> added webring &lt;/li>
+	&lt;li>boosted contrast on green and blue test &lt;/li>
+	&lt;li>various random bullshit added to /stuff &lt;/li>
 
 	<item>
 	<pubDate>Wed, 09 Dec 2026 12:00:00 -0500</pubDate>
@@ -115,4 +120,7 @@
 		&lt;p>The main reason I haven't been updating this is because it's super ugly. Yeah. Okay. Well. For Christmas, I think I might be getting a new phone. Thank you mom. Writing that makes me sound like sixteen. I'm nineteen. Almost twenty. Twenty in April 2027. That's scary.
 
 		&lt;p>Can you do like automatic timestamps for xml feeds
-	</descript
+	</description>
+	</item>
+</channel>
+</rss>
