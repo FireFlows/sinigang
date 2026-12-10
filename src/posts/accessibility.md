@@ -35,7 +35,7 @@ Making your website more accessible [makes it more pleasant for *all* users](htt
     * with WebAIM's color contrast checker
     * my eyesight is also just not very good so the colors are also tested against my eyeballs
 * language text set to "en-US" on all pages
-* legible text at 200% zoom (and beyond)
+* legible text at 200%+ zoom 
 * minimal distractions
     * no flashing images
     * no popups
