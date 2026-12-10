@@ -36,7 +36,6 @@ After popular demand ~~like one person asked me a few months ago~~, I finally cr
 
 <iframe src="//incr.easrng.net/badge?key=sinigang" style="background: url(//incr.easrng.net/bg.gif)" title="increment badge" width="88" height="31" frameborder="0"></iframe> 
 
-
 ### Stamps
 
 <details><summary>GIFs</summary>
