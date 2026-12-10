@@ -13,5 +13,5 @@ Planned:
 
 * revamp of Shiro's vb (sometime in 2027)
 * Shiro ENG vbicebank (ditto)
-* new voicebank: Hanabi kuro (!?)
+* new voicebank: Hanabi Kuro (!?)
 * inanimate UTAU voicebank!?!?!

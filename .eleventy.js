@@ -1,6 +1,7 @@
 export default function(eleventyConfig) {
   	eleventyConfig.addFilter("numCommas", function(value) {return value.toLocaleString()});
   	eleventyConfig.addPassthroughCopy("src/assets");
+  	eleventyConfig.addPassthroughCopy("src/robots.txt");
 	eleventyConfig.addPassthroughCopy("src/feed.xml");
 	eleventyConfig.setInputDirectory('src');
 	eleventyConfig.setOutputDirectory('dist');
