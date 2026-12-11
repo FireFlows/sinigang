@@ -74,14 +74,6 @@ make a table?
 ## About the Website
 *Also see: [100 Questions, Answered](/posts/100q.html)*
 
-<span class="nomobile">
-
-### Avatar
-
-My avatar is my UTAU, Hanabi Shiro. I drew it myself! They have a Santa hat because it's Christmas!
-
-</span>
-
 ### Colophon
 Built with [Eleventy](https://www.11ty.dev/) (and LOVE) using VSCode on a 1920 x 1200 display. 
 
@@ -148,4 +140,3 @@ It's a popular Filipino soup. It's pretty sour. A lot of people tend to name the
 #### How do you pronounce that?
 
 [/siniˈɡaŋ/](https://en.wiktionary.org/wiki/sinigang#Pronunciation)
-

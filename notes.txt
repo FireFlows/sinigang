@@ -24,6 +24,7 @@ Thanks for viewing
 * how to make the pagination display correctly. how how how howhow 
     * maybe its fine like that? errrrm... its a feature not a bug.ehehehe
 * improve /index page
+* post: why you shouldn't pay for a premade layout (or a custom layou tin general)
 
 https://aishagpt.love/ I want to add something like This
 https://nomnomnami.com/ask/ or this
@@ -81,3 +82,7 @@ purple webring
 https://purple-ring.neocities.org/
 
 https://starryyeyes.neocities.org/tutorials/indieweb-accessibility
+
+https://addons.mozilla.org/en-US/firefox/addon/absolute-enable-right-click/ or shift+rightclick
+
+https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements

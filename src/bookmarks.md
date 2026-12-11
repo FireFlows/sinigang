@@ -241,6 +241,7 @@ My favorite HTML tag is the anchor tag, so here are a bunch of anchor tags, all 
 <dt><a href="https://classic-mahjong.com/">Classic Mahjong</a>
 
 <dt><a href="https://lichess.org">Lichess</a>
+<dd>Free and open-source online chess. Better than the other website!
 
 <dt><a href="https://solitaireowl.com">Solitaire Owl</a>
 
@@ -249,8 +250,8 @@ My favorite HTML tag is the anchor tag, so here are a bunch of anchor tags, all 
 ### Horror
 <dl>
 
-<dt><a href="https://lomando.com">Lomando.com</a> 
-<dd>"Scary" Japanese site (there is also an English version). Lots of jumpscares and loud noises
+<dt><a href="https://lomando.com">Fancy Island</a> (jumpscares, loud noises, gore, etc.; read the site warnings!)
+<dd>Also known by its URL, lomando.com. "Scary" Japanese site (there is also an English version). Lots of jumpscares and loud noises
 
 <dt><a href="https://ztul.itch.io/the-uncle-who-works-for-nintendo">The Uncle who works for Nintendo</a>
 <dd>Text-based game where you stay over at your friends' house
@@ -344,6 +345,17 @@ Games that change their answer every day and end in "-le"
 
 </dl>
 
+### Visual Novels
+<dl>
+
+<dt><a href="https://vgperson.com/games/yourturntodie.htm">Your Turn to Die</a>
+<dd>It's a death game (by majority). 
+
+<dt><a href="https://novelgame.jp/">Novel Game Collection</a> (in Japanese) 
+<dd>Website where people can upload their own visual novels. Works with popup dictionaries like Yomitan and rikaikun
+
+</dl>
+
 ### Misc
 <dl>
 
@@ -367,9 +379,6 @@ Games that change their answer every day and end in "-le"
 
 <dt><a href="https://nationstates.net">Nation States</a>
 <dd>Manage your own nation
-
-<dt><a href="https://novelgame.jp/">Novel Game Collection</a> (in Japanese) 
-<dd>Website where people can upload their own visual novels. Works with popup dictionaries like Yomitan and rikaikun
 
 <dt><a href="https://microfictiongames.neocities.org/">Micro Fiction Game Jam</a></dd>
 <dd>A jam where people try to design a game in 280 characters (or less), fitting a certain theme. 
@@ -433,11 +442,14 @@ Games that change their answer every day and end in "-le"
 ## Utility
 <dl>
 
+<dt><a href="https://greasyfork.org/en/scripts/23772-absolute-enable-right-click-copy">Absolute Enable Right Click & Copy</a> 
+<dd>Some websites will bring up their own menu when you try to right-click; here's how to bring back the normal menu. This also lets you copy text if that function is disabled. 
+
 <dt><a href="https://dithermark.com/">Dither Mark</a>
 <dd>Pixel ditherer
 
 <dt><a href="https://doodad.dev/dither-me-this/">Dither Me This</a>
-<dd>Pixel dithererer
+<dd>Another pixel ditherer.
 
 <dt><a href="https://drawabox.com/">Draw a Box</a>
 <dd>Beginner's drawing course

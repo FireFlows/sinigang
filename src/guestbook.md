@@ -14,4 +14,4 @@ Also, if you would like, please tell me how you found my website, because I am v
 
 </span>
 
-<noscript>Please enable Javascript to use the guestbook!</span></noscript>
+<noscript>Please enable Javascript to use the guestbook!</noscript>

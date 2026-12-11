@@ -7,6 +7,8 @@ date: git Last Modified
 div {text-decoration:none;}
 </style>
 
+Various web-related things like buttons, stamps, webrings, etc.
+
 ## Art
 
 I love to draw. I don't plan on creating a gallery *but* I've created [a zip file](/assets/zip/art.zip) which includes *some* of my art (definitely not all or most but I'll try to keep up with it). **Note that some drawings may be unpleasant to some; please read the "readme" file for more details.**
@@ -28,11 +30,11 @@ After popular demand ~~like one person asked me a few months ago~~, I finally cr
 <img src="/assets/img/buttonALT.jpg" alt="Ditto, with no mouth." style="image-rendering: pixelated;">
 
 
-## Fun
+## Collections 
 
 ### Buttons
 
-![Trans rights now!](/assets/img/88x31/transrights.png) ![Support Wikipedia](/assets/img/88x31/wiki.png) ![Compact Disc: Digital Audio](/assets/img/88x31/cd.png) ![Made with cascading style sheets](/assets/img/88x31/css2.png) ![Graphic design is my passion](/assets/img/88x31/graphicdesign.png) ![I like computer](/assets/img/88x31/i_like_computer.png) ![internet archive](/assets/img/88x31/internetarchive.png) ![Have a smile!](/assets/img/88x31/smile.png) ![Powered by the void](/assets/img/88x31/void.png) <iframe src="//incr.easrng.net/badge?key=sinigang" style="background: url(//incr.easrng.net/bg.gif)" title="increment badge" width="88" height="31" frameborder="0"></iframe> 
+![Trans rights now!](/assets/img/88x31/transrights.png) ![Support Wikipedia](/assets/img/88x31/wiki.png) ![Compact Disc: Digital Audio](/assets/img/88x31/cd.png) ![Made with cascading style sheets](/assets/img/88x31/css2.png) ![Graphic design is my passion](/assets/img/88x31/graphicdesign.png) ![I like computer](/assets/img/88x31/i_like_computer.png) ![internet archive](/assets/img/88x31/internetarchive.png) ![Have a smile!](/assets/img/88x31/smile.png) ![Powered by the void](/assets/img/88x31/void.png) ![Responsive website](/assets/img/88x31/responsive.png) <img src="/assets/img/88x31/neocities.png" alt="Neocities.org - the web is yours" width="88" height="31"> <iframe src="//incr.easrng.net/badge?key=sinigang" style="background: url(//incr.easrng.net/bg.gif)" title="increment badge" width="88" height="31" frameborder="0"></iframe> 
 
 ### Stamps
 
@@ -80,10 +82,10 @@ Fave Calogado variant : Yamai. This is a clique I just made up
 
 Fave Vocaloid Producers : d.j. xaneiro, FLAVOR FOLEY, frog96, iyowa, john, Masarada, NILFRUITS, Onuma Parsley, r-906, Sasuke Haraguchi, Satou no Kanzume, Sheeno Mirin, Yomitan Akane, ~~I made this one up too sorry~~
 
-### Fanlisting
+## Fanlisting
 [![Miku fanlisting](/assets/img/mikuv250x50.png)](https://mikufan3939.neocities.org/fanlist/home)
 
-### Webrings
+## Webrings
 
 <a href="https://baccyflap.com/noai/?prv&s=ksn" target="_top" title="previous"><</a>
 <a href="https://baccyflap.com/noai">No AI Webring</a>

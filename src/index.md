@@ -6,7 +6,7 @@ date: git Last Modified
 
 ## Introduction
 
-Hi! My name is **Fire** and I like websites so much I made my own. Please make yourself at home.
+Hello! <span aria-hidden="true">(づ ◕‿◕ )づ ♡</span> I'm Fire and I like websites so much that I decided to create my own!
 
 My website:
 * is responsive and [accessible](posts/accessibility)
@@ -22,6 +22,10 @@ My website:
   * status.cafe (below)
   * choosing a random song from my Vocaloid playlist (below)
 
+### Points of interest
+
+I definitely recommend you check out my posts on [Ongentoro](/posts/ongentoro) and [DebitBit](/posts/debitbit). Or, get to learn a little more about me and my website with my [100 questions post](/posts/100q).
+
 ## Now
 
 I've been working on my website, and in real life I'm about to try out new ADHD medication. In January, I'm going to a social group for autistic young adults. How fun. My life is starting to look up! There's still hope everyone! Keep breathing in your hopeium!
@@ -35,9 +39,13 @@ December 8, 2026
 ## status.cafe widget
 <div id="statuscafe"><div id="statuscafe-username"></div><div id="statuscafe-content"></div></div>
 
+## Song of the whenever
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/54VQpXKK27s?si=s3bh3LzCT60WLFuR" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
 ## Random Vocaloid song I like
 
-<div style=" top: 0; left: 0; width: 95%; height: 53.5vh" 
+<div style=" top: 0; left: 0; width: 560px; height: 315px" 
 id='player'></div>
 <br>
     <button onclick="shuff_list()">Shuffle again</button>
