@@ -7,9 +7,7 @@ tags:
     - personal
     - questions
 ---
-<style>
-    dt {font-weight:bold;color:var(--accent)}
-</style>
+
 I love answering questions. Here are a hundred of my answers. [Source for questions](https://burypink.neocities.org/gifts).
 
 <dl>
