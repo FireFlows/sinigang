@@ -80,6 +80,4 @@ to join:
 purple webring
 https://purple-ring.neocities.org/
 
-
-pending applications:
-websites for a free palenstine
+https://starryyeyes.neocities.org/tutorials/indieweb-accessibility

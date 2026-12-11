@@ -52,6 +52,7 @@ Making your website more accessible [makes it more pleasant for *all* users](htt
 * [Accessible Webmastery](https://accessible-webmastery.neocities.org/)
 * [ADHD-Friendly Web Design](https://www.boia.org/blog/adhd-friendly-web-design-minimizing-distractions)
 * [Atkinson Hyperlegible font](https://www.brailleinstitute.org/freefont/) (it's free!)
+* [Basic Accessibility for IndieWeb](https://starryyeyes.neocities.org/tutorials/indieweb-accessibility)
 * [beepbird's articles on accessibility](https://www.beepbird.net/articles/index.html)
 * [Color Contrast Checker](https://webaim.org/resources/contrastchecker/)
 * [Hyper Text Muck-up Language](https://mouseling.net/posts/2025-09-12-hypertextmuckup) (not mobile compatible)
