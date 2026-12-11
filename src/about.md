@@ -32,6 +32,7 @@ date: git Last Modified
 * I've never broken a bone.
 * I went to three different high schools.
 * My favorite Filipino food is actually [pancit bihon](https://commons.wikimedia.org/wiki/File:Pancit_bihon.jpg) or [lumpia](https://en.wikipedia.org/wiki/Lumpia) but sinigang is up there.
+* I was a NEET for a couple months (Feburary 2026 - August 2026) and to this day barely go outside. 
 
 </details>
 

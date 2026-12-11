@@ -21,6 +21,7 @@ I post my art on Tumblr [with the hashtag #my art](https://www.tumblr.com/fire75
 * Personal use OK 
     * Please credit me if using for PFP, banner, etc. ("by fire7541 on Twitter/Tumblr; by sinigang.neocities.org")
 * Reposting outside of Tumblr/Twitter OK (with credit)
+    * Honestly as long as you're chill it's OK to repost even on Tumblr/Twitter
 
 ## Button
 

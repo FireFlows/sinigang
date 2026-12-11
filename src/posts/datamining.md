@@ -172,7 +172,7 @@ I love answering questions. Here are a hundred of my answers. [Source for questi
 <dd>Yes, I've been to Asia (the Philippines, South Korea for the layover to the Philippines)
 
 <dt>54. whats your worst habit?
-I have a bad sleep schedule and scroll social media too much. And drink too much soda
+<dd>I have a bad sleep schedule and scroll social media too much. And drink too much soda
 
 <dt>55. favorite vegetable?
 <dd>Broccoli 

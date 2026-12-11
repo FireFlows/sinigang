@@ -8,14 +8,8 @@ tags:
 ---
 <style>
 img {
-    max-width:60%;
-    max-height:100%;
-    }
-@media screen and (max-width: 700px) {
-    img {
     max-width:70%;
     max-height:100%;
-    }
 }
 @media screen and (max-width: 600px) {
     img {
@@ -24,7 +18,6 @@ img {
     }
 }
 </style>
-
 ## Introduction
 
 On May 17th, 2026, I published [a Tumblr post](https://www.tumblr.com/fire7541/816918342990544896/ongentoro?source=share) translating and analyzing the song [Ongentoro](https://vocadb.net/S/932592) by [avogado6](https://vocadb.net/Ar/2436). I've made tons of edits to the post since then, and it's garnered some positive reception. 

@@ -6,11 +6,11 @@ date: git Last Modified
 
 ## Welcome
 
-Hello! <span aria-hidden="true">(づ ◕‿◕ )づ ♡</span> I'm Fire and I like websites so much that I decided to create my own!
+Hello! <span aria-hidden="true">(づ ◕‿◕ )づ **♡**</span> My name is Fire and I like websites so much that I decided to create my own! I hope you enjoy your stay.
 
 ### Website features
 * responsive and [accessible](posts/accessibility)
-* run by an adult (me!)
+* run by an adult
 * [does not use artificial intelligence](posts/ai)
 * has *some* swearing and suggestive themes, but nothing beyond a teen ESRB rating
 * [uses 0.14g of CO2/view](https://www.websitecarbon.com/website/sinigang-neocities-org/)
@@ -26,7 +26,7 @@ Hello! <span aria-hidden="true">(づ ◕‿◕ )づ ♡</span> I'm Fire and I li
 
 If you're interested in learning more about me, check out [my answers to 300+ questions](/tags/questions/) or my [/now page](/now).
 
-If you're into Vocaloid/UTAU, check out [my post on Ongentoro](/posts/ongentoro), [my post on DebitBit](/posts/debitbit), my [Calogado page](calogado), or, of course my [UTAU subsite](/utau). ~~I'm realizing a lot of my site is very Vocaloid-specific. Sorry, sorry. I like it too much, okay? I can talk about other things too.~~
+If you're into Vocaloid/UTAU, check out [my post on Ongentoro](/posts/ongentoro), [my post on DebitBit](/posts/debitbit), my [Calogado page](calogado), or, (of course,) my [UTAU subsite](/utau). ~~I'm realizing a lot of my site is very Vocaloid-specific. Sorry, sorry. I like it too much, okay? I can talk about other things too.~~
 
 <span class="d-js-required">
 

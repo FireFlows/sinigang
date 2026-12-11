@@ -8,15 +8,8 @@ tags:
 ---
 <style>
 img {
-    max-width:60%;
-    max-height:100%;
-}
-
-@media screen and (max-width: 700px) {
-    img {
     max-width:70%;
     max-height:100%;
-    }
 }
 @media screen and (max-width: 600px) {
     img {
@@ -24,7 +17,6 @@ img {
     max-height:100%;
     }
 }
-
 </style>
 
 ## Introduction
@@ -218,11 +210,17 @@ suki deshou? nee suki deshou?</i></p>
 Video games, cigarettes, the internet, staying up late;<br>
 you like those, right? Hey. You like those, right?</p>
 
-[Read as "SNS"](https://en.wikipedia.org/wiki/Furigana#Other_effects) (**s**ocial **n**etworking **s**ervice: social media) but pronounced as "internet" (ネット, *netto*). This change is kind of interesting to me since ネット could fit where "SNS" is on Calogado's torso.
+![Calogado gets cut up](/assets/img/debitbit/cutup.png)
+
+During this part of the song, Calogado gets torn apart. The words "video games, cigarettes, the internet, staying up late" are etched on the parts where they were cut. It's a super interesting visualization that I immediately fell in love with.
+
+This is what happens every time Calogado's torn apart. They get torn apart so many times in this MV. I feel bad for them. Almost.
+
+"SNS" (**s**ocial **n**etworking **s**ervice: social media) is actually [pronounced as "internet" (ネット, *netto*) here](https://en.wikipedia.org/wiki/Furigana#Other_effects). This change is kind of interesting to me since ネット could fit where "SNS" is on Calogado's torso.
 
 ![Calogado's SNS torso](/assets/img/debitbit/sns.jpg)
 
-To be fair, one of the first things you think when you think "internet" isn't Wikipedia, or online dictionaries, or Steam. Social media is basically what the internet is at this point… 
+To be fair, one of the first things you think when you think "internet" isn't Wikipedia, or online dictionaries, or Steam. Social media is basically what the internet is at this point… that's kinda dark. Or maybe it's just because *netto* sounds better than SNS.
 
 <p class="npf_color_ross">
 自堕落　寝不足　サボり　横着<br>

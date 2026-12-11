@@ -6,13 +6,13 @@ date: git Last Modified
 
 ## December 11, 2026
 
-Life is still going good! Ever since I stopped using social media, the grass has looked a little greener. I'm all cozy in my bed right now.
-
-Christmas! Holidays! Winter! New Year's! So many fun things in December. Plus, Persona 6 and Ace Attorney 7 news! 
+Life is still going good! Christmas! Holidays! Winter! New Year's! So many fun things in December. Plus, Persona 6 and Ace Attorney 7 news! 
 
 I've continued messing with my website. You'll notice that I moved my now page from my index to here. I wanted a new page for it, so I could write more stuff!
 
 My new ADHD medication, Strattera, hasn't done anything to me yet, but apparently it's not supposed to work immediately, so I'm not worried. Well, it makes me really sleepy. I've fallen asleep at so many inopportune times and it's only been a few days.
+
+I'm still on copious amounts of hopeium.
 
 
 ## Archives
@@ -31,7 +31,6 @@ I'm so excited for Christmas. I love Christmas! I love the holidays! Ho ho ho! (
 I cleaned my room. Also remind me when I finish The Message From Deep Space to look up Akers x Bautista fanart
 
 </details>
-
 <br>
 <details><summary>November 2026</summary>
 
@@ -49,7 +48,7 @@ I've been obsessively playing The Mesage from Deep Space. It's so good. I think 
 
 I never thought I would be excited to do math before, but I guess I kind of am now. 
 
-## November 21, 2026
+### November 21, 2026
 
 Today's my aunt's birthday! I revamped the UTAU part of my website so it should look less ugly now. You may argue it is still a little ugly but I like simplicity. Check out the songs I have below in my status.cafe and Vocaloid playlist.
 
