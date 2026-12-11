@@ -4,6 +4,8 @@ layout: "main.html"
 date: git Last Modified
 ---
 ## About the Webmaster
+*Also see: my [answers to various questions](/tags/questions/).*
+
 * 19 years old (April 30th, 2007)
 * they/them
 * from USA, North Carolina <span class="showmobile">([time right now](https://time.is/ET))</span>
@@ -72,7 +74,6 @@ make a table?
 -->
 
 ## About the Website
-*Also see: [100 Questions, Answered](/posts/100q.html)*
 
 ### Colophon
 Built with [Eleventy](https://www.11ty.dev/) (and LOVE) using VSCode on a 1920 x 1200 display. 

@@ -12,7 +12,7 @@ eleventyComputed:
 {% extends "base.html" %}
 {% block content %}
 <h1> {{ title }} </h1>
-{% for post in collections[tag] | reverse %}
+{% for post in collections[tag]  %}
   <p><a style="font-weight:600;" href="{{ post.url }}"> {{ post.data.title }}</a> 
   <br><span style="font-size:.95rem;"> {{ post.data.created.toLocaleString('en-US', {
     timeZone: "UTC",

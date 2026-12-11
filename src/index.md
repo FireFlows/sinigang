@@ -4,13 +4,13 @@ layout: "main.html"
 date: git Last Modified
 ---
 
-## Introduction
+## Welcome
 
 Hello! <span aria-hidden="true">(づ ◕‿◕ )づ ♡</span> I'm Fire and I like websites so much that I decided to create my own!
 
-My website:
-* is responsive and [accessible](posts/accessibility)
-* is run by an adult (me!)
+### Website features
+* responsive and [accessible](posts/accessibility)
+* run by an adult (me!)
 * [does not use artificial intelligence](posts/ai)
 * has *some* swearing and suggestive themes, but nothing beyond a teen ESRB rating
 * [uses 0.14g of CO2/view](https://www.websitecarbon.com/website/sinigang-neocities-org/)
@@ -22,17 +22,11 @@ My website:
   * status.cafe (below)
   * choosing a random song from my Vocaloid playlist (below)
 
-### Points of interest
+## Points of interest
 
-I definitely recommend you check out my posts on [Ongentoro](/posts/ongentoro) and [DebitBit](/posts/debitbit). Or, get to learn a little more about me and my website with my [100 questions post](/posts/100q).
+If you're interested in learning more about me, check out [my answers to 300+ questions](/tags/questions/) or my [/now page](/now).
 
-## Now
-
-I've been working on my website, and in real life I'm about to try out new ADHD medication. In January, I'm going to a social group for autistic young adults. How fun. My life is starting to look up! There's still hope everyone! Keep breathing in your hopeium!
-
-I'm so excited for Christmas. I love Christmas! I love the holidays! Ho ho ho! (santa impression)
-
-December 8, 2026
+If you're into Vocaloid/UTAU, check out [my post on Ongentoro](/posts/ongentoro), [my post on DebitBit](/posts/debitbit), my [Calogado page](calogado), or, of course my [UTAU subsite](/utau). ~~I'm realizing a lot of my site is very Vocaloid-specific. Sorry, sorry. I like it too much, okay? I can talk about other things too.~~
 
 <span class="d-js-required">
 

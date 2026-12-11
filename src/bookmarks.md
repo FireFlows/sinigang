@@ -71,10 +71,10 @@ My favorite HTML tag is the anchor tag, so here are a bunch of anchor tags, all 
 <dd>Really good art. Also, very funny. I've only watched the first season of Mob Psycho but I do remember liking it. This site has the only tasteful use of bright lights that I've seen. (It fits, too. Because of Reigen.)
 
 <dt><a href="https://skep.place/">Skep's Place</a>
-<dd>Very cheesy website. 
+<dd>Very cheesy website. (Quite literally)
 
 <dt><a href="https://slushiecafe.neocities.org/">Slushie's Cafe</a>
-<dd>Cute and calming. 
+<dd>Cute and calming. It gives off garden vibes
 
 <dt><a href="https://squirrelz.xyz/">squirrelz.xyz</a>
 <dd>The webmaster that I stole (I mean borrowed) the local time display from. Is also very nice.
@@ -82,12 +82,11 @@ My favorite HTML tag is the anchor tag, so here are a bunch of anchor tags, all 
 <dt><a href="https://tabf5.com/">TabF5</a>
 <dd>I love the tablings. I've recieved some free stickers from TabF5 too, and I have one on my laptop (the one I'm writing this on).
 
-
 <dt><a href="https://vgperson.com/">vgperson</a>
 <dd>Translator of Japanese RPG Maker horror and Vocaloid songs. Has been doing monthly Vocaloid Highlights for over a decade.
 
 <dt><a href="https://yatagarasu.nekoweb.org/">Yataragasu</a>
-<dd>I really enjoy the compactness. Cute!!!
+<dd>Lovely little website. I feel calm and at peace when looking through here.
 
 </dl>
 
@@ -121,28 +120,19 @@ My favorite HTML tag is the anchor tag, so here are a bunch of anchor tags, all 
 
 ### Resources
 * [32-bit cafe](https://32bit.cafe/)
-    * [32-bit cafe's resource list for the personal web](https://discourse.32bit.cafe/t/resources-list-for-the-personal-web/49)
-* [Ayano's Neocities Comment Widget](https://virtualobserver.moe/ayano/comment-widget)
-* [Deploying Your Site to Neocities](https://nenrikido.neocities.org/blog/post/deploy-site/)
-* [Eleventy](https://www.11ty.dev/)
-    * [Collections in Eleventy](https://openlab.bmcc.cuny.edu/mmp-350-sp24/collections-in-eleventy/)
-    * [Learn Eleventy](https://learneleventy.dev)
 * [HTML for people](https://htmlforpeople.com)
 * [Josh W. Comeau's website](https://www.joshwcomeau.com/)
 * [Loveberry](https://loveberry.nekoweb.org/)
 * [MDN Web Docs](https://developer.mozilla.org/)
-* [Native Neocities hit counter](https://dannarchy.com/tut/tut_002)
-* [Responsive YouTube Shuffled Playlist Player](https://codepen.io/jcb01/pen/ZEKpYgV)
 * [slash.pages](https://slashpages.net/)
 * [Tiny identity buttons](https://idbuttons.neocities.org/database/)
 * [W3 Markup Validation service](https://validator.w3.org/)
 * [W3C Feed Validation Service](https://validator.w3.org/feed/)
 * [w3schools](https://www.w3schools.com/html/)
-* [Widget Star](https://widget.st)
 
 #### Resource lists
+* [32-bit cafe's resource list for the personal web](https://discourse.32bit.cafe/t/resources-list-for-the-personal-web/49)
 * [Indie Web Database](https://petrapixel.neocities.org/indiewebdb/)
-* [Resource list for the personal web](https://discourse.32bit.cafe/t/resources-list-for-the-personal-web/49)
 * [Rentry Resource](https://rentryresource.neocities.org/)
 * [Resource webring](https://pixelsafari.neocities.org/webring/)
 * [ribo.zone's webcraft supplies](https://ribo.zone/free/)
@@ -152,19 +142,27 @@ My favorite HTML tag is the anchor tag, so here are a bunch of anchor tags, all 
 * [Brisray's webring list](https://brisray.com/web/webring-list.htm)
 
 ### Templates
+
 * [eggramen's layouts](https://eggramen.neocities.org/code/css_testpages)
 * [nomnomnami's templates](https://nomnomnami.com/templates/)
-* [petrapixel's layouts](https://petrapixel.neocities.org/coding/layout-base-code)
 * [Ranmpy's themes](https://ranmpy.neocities.org/themes/)
 * [ribo.zone's layouts](https://ribo.zone/free/layouts/)
 * [Rice's templates](https://rice.place/template.html)
 * [sadgrl.online's layouts](https://codepen.io/sadness97/full/XJbLxZM)
 * [Teppy's Layouts](https://teppyslayouts.neocities.org/)
 
+### What I use 
+* [Ayano's Neocities Comment Widget](https://virtualobserver.moe/ayano/comment-widget)
+* [Deploying Your Site to Neocities](https://nenrikido.neocities.org/blog/post/deploy-site/)
+* [Eleventy](https://www.11ty.dev/)
+    * [Collections in Eleventy](https://openlab.bmcc.cuny.edu/mmp-350-sp24/collections-in-eleventy/)
+    * [Learn Eleventy](https://learneleventy.dev)
+* [Responsive YouTube Shuffled Playlist Player](https://codepen.io/jcb01/pen/ZEKpYgV)
+
 ### Meta
-* [Finding the Neocities "Algorithm"](https://mew151.neocities.org/cyber/neocities)
+* [Finding the Neocities "Algorithm"](https://www.mew151.net/cyber/neocities.html)
 * [r/neocities frequently asked questions and (my) answers](https://mevdik.net/guides/r-neocities-faq-and-my-answers) (by Mevdik)
-* [Some Undocumented Neocities Mechanics](https://suboptimalism.neocities.org/writings/undocumented)
+* [Some Undocumented Neocities Mechanics](https://suboptimalism.neocities.org/writings/undocumented) 
 
 ## Language and Linguistics
 
@@ -271,8 +269,8 @@ My favorite HTML tag is the anchor tag, so here are a bunch of anchor tags, all 
 <dt><a href="https://www.swarmsim.com">Swarm Simulator</a> 
 <dd>A minimalist game where you manage a swarm of bees
 
-<dt><a href="https://www.decisionproblem.com/paperclips/">Universal Paperclips</a> 
-<dd>Make paperclips. Not mobile compatible
+<dt><a href="https://www.decisionproblem.com/paperclips/">Universal Paperclips</a> (not mobile compatible)
+<dd>Make paperclips. 
 
 </dl>
 
@@ -281,13 +279,13 @@ My favorite HTML tag is the anchor tag, so here are a bunch of anchor tags, all 
 ### Game lists and compilations
 <dl>
 <dt><a href="https://rentry.co/tumblr-webgames">Browser Games, Interactive Fiction, Tools & More </a>
-<dd>Originally a series of Tumblr posts.
+<dd>Originally a series of Tumblr posts, now a Rentry list of fun browser stuff.
 
 <dt><a href="https://flashpointarchive.org">Flashpoint Archive</a>
 <dd>Not browser based, but I felt like I couldn't not include this. It's an archive of hundreds of thousands of Flash games.
 
-<dt><a href="https://jamesland.org/">Jamesland</a>
-<dd>Old flash games, preserved. Limited mobile compatibility
+<dt><a href="https://jamesland.org/">Jamesland</a> (limited mobile compatibility; only a few games available)
+<dd>Old flash games, preserved.
 
 <dt><a href="https://itch.io/games/free/platform-web">Sorting itch.io by free browser games</a>
 
@@ -305,8 +303,8 @@ My favorite HTML tag is the anchor tag, so here are a bunch of anchor tags, all 
 ### Music
 <dl>
 
-<dt> <a href="https://sdaw.neocities.org">sdaw</a> 
-<dd> Pretty good monochromatic digital audio workstation. Not mobile compatible
+<dt> <a href="https://sdaw.neocities.org">sdaw</a> (not mobile compatible)
+<dd> Monochromatic digital audio workstation. 
 
 <dt> <a href="https://klatts.ch/play/">Klattsch</a> 
 <dd> Primitive voice synthesizer. Browser version is already quite robust but <a href="https://crashunited.itch.io/klattsch">full version</a> can be bought on itch.io
@@ -322,8 +320,8 @@ My favorite HTML tag is the anchor tag, so here are a bunch of anchor tags, all 
 ### Roguelikes
 <dl>
 
-<dt><a href="https://purplemosscollectors.itch.io/dndg">Dungeons and Degenerate Gamblers</a> 
-<dd>Extensive demo of <a href="https://store.steampowered.com/app/2400510/Dungeons__Degenerate_Gamblers/">the full game</a>. Technically works on mobile, but I wouldn't recommend it
+<dt><a href="https://purplemosscollectors.itch.io/dndg">Dungeons and Degenerate Gamblers</a> (technically works on mobile, but don't recommend)
+<dd>Extensive demo of <a href="https://store.steampowered.com/app/2400510/Dungeons__Degenerate_Gamblers/">the full game</a>.
 
 <dt><a href="https://poncle.itch.io/vampire-survivors">Vampire Survivors</a>
 <dd>Extensive demo of <a href="https://store.steampowered.com/app/1794680/Vampire_Survivors/">the full game</a>
@@ -394,7 +392,7 @@ Games that change their answer every day and end in "-le"
 <dl>
 
 <dt><a href="https://baccyflap.com/res/robots/">Bot-proofing your website</a>
-<dd>A guide on how to stop (some) AI bots from scraping your website.
+<dd>A guide on how to stop (some) AI bots from scraping your website — with a robust robots.txt file!
 
 <dt><a href="https://www.scientificamerican.com/article/chatgpt-and-gemini-ai-have-uniquely-different-writing-styles/">Each AI Chatbot Has Its Own Distinctive Writing Style—Just as Humans Do</a>
 <dd>An article about chatbot idiolects. Also see "<a href="https://arxiv.org/abs/2502.12150v2">Idiosyncrasies in Large Language Models</a>," a paper diving deeper into the topic.
@@ -463,6 +461,9 @@ Games that change their answer every day and end in "-le"
 
 ## Misc
 <dl>
+
+<dt><a href="https://www.sbnation.com/a/17776-football"> 17776 - What football will look like in the future</a>
+<dd>In the year 17776, will football still be played? What will it look like? And who will be watching? A great speculative fiction story. Don't worry, you don't need to understand football to enjoy this!
 
 <dt><a href="https://genderdysphoria.fyi/en/">That's Gender Dysphoria, FYI / The Gender Dysphoria Bible</a>
 <dd>An in-depth look into gender dysphoria. 
