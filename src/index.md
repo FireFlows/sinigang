@@ -11,7 +11,7 @@ Hello! <span aria-hidden="true">(づ ◕‿◕ )づ **♡**</span> My name is **
 ### Website features
 * responsive and [accessible](posts/accessibility)
 * run by an adult
-* [does not use artificial intelligence](posts/ai)
+* [completely AI-free](posts/ai)
 * has *some* swearing and suggestive themes, but nothing beyond a teen ESRB rating
 * [uses 0.14g of CO2/view](https://www.websitecarbon.com/website/sinigang-neocities-org/)
 * uses Javascript for:
