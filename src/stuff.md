@@ -13,8 +13,6 @@ Various web-related things like buttons, stamps, webrings, etc.
 
 I love to draw. I don't plan on creating a gallery *but* I've created [a zip file](/assets/zip/art.zip) which includes *some* of my art (definitely not all or most but I'll try to keep up with it). **Note that some drawings may be unpleasant to some; please read the "readme" file for more details.**
 
-A lot of my art is scattered throughout this website. Everything on [/calogado](calogado) and [/utau](utau) was drawn by me. My avatar was drawn by me. In fact, most drawings on here are mine, unless otherwise specified. 
-
 I post my art on Tumblr [with the hashtag #my art](https://www.tumblr.com/fire7541/tagged/my%20art), on [Twitter](https://twitter.com/fire7541), and my website (you're here). If you see my art somewhere else, it's honestly probably also me though I haven't encountered anyone reposting my artwork
 
 ### Guidelines
