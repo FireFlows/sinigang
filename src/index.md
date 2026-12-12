@@ -9,10 +9,8 @@ date: git Last Modified
 Hello! <span aria-hidden="true">(づ ◕‿◕ )づ **♡**</span> My name is **Fire** and I like websites so much that I decided to create my own!
 
 ### Quick about me
-* 19 years old
-* they
-* USA
-* My current time: **<span id="local-time-main"></span>**
+* 19 / they / USA
+* my current time: **<span id="local-time-main"></span>**
   * <span id="local-time-extra"></span>
 
 read more about me in [/about](/about), find out what I'm doing [/now](/now), or check out my [answers to 300+ questions](/tags/questions/)!
@@ -23,9 +21,8 @@ read more about me in [/about](/about), find out what I'm doing [/now](/now), or
 * has *some* swearing and suggestive themes, but nothing beyond a teen ESRB rating
 * [uses 0.14g of CO2/view](https://www.websitecarbon.com/website/sinigang-neocities-org/)
 * uses Javascript for:
-  * local time display
+  * local time display (above)
   * some [webrings](stuff)
-  * switching themes (light/dark)
   * guestbook 
   * status.cafe (below)
   * choosing a random song from my Vocaloid playlist (below)
@@ -55,10 +52,8 @@ Plays a (randomized) song from my [playlist](https://www.youtube.com/playlist?li
 I also wanted to just pick out a song I like.
 
 <script>
-
 // Thank you to https://squirrelz.xyz/ for letting me steal.
 // Basically, all I did was change the timezones.
-
 function getTime() {
     const now = new Date();
 
@@ -105,10 +100,8 @@ function getTime() {
     document.getElementById("local-time-main").textContent = `${timeStr} ${tzName}`;
     document.getElementById("local-time-extra").innerHTML = diffText;
 }
-
 getTime();
 setInterval(getTime, 20000);
-
 /* 
 
 This is not my code; I'm not good at Javascript.
@@ -171,6 +164,4 @@ function shuff_list() {
   // starts at first video in the new list sequence. index 0
   player.playVideoAt(0);
 }
-
-
 </script>

@@ -34,9 +34,6 @@
 				<li><a href="/bookmarks.html">Bookmarks</a></li>
 			</ul>
 		</nav>
-	<button id="button" class="d-js-required" onclick="toggle()">
-		Toggle dark mode
-		</button>
 	</aside>
 	<main id="main"> 
 		
@@ -45,10 +42,8 @@
 <p>Hello! <span aria-hidden="true">(づ ◕‿◕ )づ <strong>♡</strong></span> My name is <strong>Fire</strong> and I like websites so much that I decided to create my own!</p>
 <h3>Quick about me</h3>
 <ul>
-<li>19 years old</li>
-<li>they</li>
-<li>USA</li>
-<li>My current time: <strong><span id="local-time-main"></span></strong>
+<li>19 / they / USA</li>
+<li>my current time: <strong><span id="local-time-main"></span></strong>
 <ul>
 <li><span id="local-time-extra"></span></li>
 </ul>
@@ -63,9 +58,8 @@
 <li><a href="https://www.websitecarbon.com/website/sinigang-neocities-org/">uses 0.14g of CO2/view</a></li>
 <li>uses Javascript for:
 <ul>
-<li>local time display</li>
+<li>local time display (above)</li>
 <li>some <a href="stuff">webrings</a></li>
-<li>switching themes (light/dark)</li>
 <li>guestbook</li>
 <li>status.cafe (below)</li>
 <li>choosing a random song from my Vocaloid playlist (below)</li>
@@ -87,10 +81,8 @@ id='player'></div>
 <iframe width="560" height="315" src="https://www.youtube.com/embed/54VQpXKK27s?si=s3bh3LzCT60WLFuR" title="YouTube video player"></iframe>
 <p>I also wanted to just pick out a song I like.</p>
 <script>
-
 // Thank you to https://squirrelz.xyz/ for letting me steal.
 // Basically, all I did was change the timezones.
-
 function getTime() {
     const now = new Date();
 
@@ -137,10 +129,8 @@ function getTime() {
     document.getElementById("local-time-main").textContent = `${timeStr} ${tzName}`;
     document.getElementById("local-time-extra").innerHTML = diffText;
 }
-
 getTime();
 setInterval(getTime, 20000);
-
 /* 
 
 This is not my code; I'm not good at Javascript.
@@ -203,16 +193,14 @@ function shuff_list() {
   // starts at first video in the new list sequence. index 0
   player.playVideoAt(0);
 }
-
-
 </script>
 
 
 	</main>
 	<footer>
 		by <strong>Fire</strong> 2020 - ∞ | <a href="#">Top</a> | <a href="https://github.com/FireFlows/sinigang">GitHub repo</a> | <a href="/feed.xml">RSS</a>
-		<br>Page last updated: Dec 11, 2026, 10:00 AM EST<br>
-		Site last updated: Dec 12, 2026, 3:08 AM EST
+		<br>Page last updated: Dec 12, 2026, 3:09 AM EST<br>
+		Site last updated: Dec 12, 2026, 3:51 AM EST
 	</footer>
 </body>
 </html>

@@ -24,8 +24,8 @@ My favorite HTML tag is the anchor tag, so here are a bunch of anchor tags, all 
 [Aid's Little Corner](https://zhongvie.neocities.org/)
 :  A green, modern, responsive, and accessible website! And a very talented artist. One of my inspirations for design.
 
-<a href="https://axetrax1.neocities.org/calogado/home">Axetrax1's Calogado Dungeon</a> (not mobile compatible)
-: The only other person talking about Calogado extensively on Neocities. The design is very cute! I was so inspired by this fanpage that I <a href="/calogado">created my own</a>.
+[Axetrax1's Calogado Dungeon](https://axetrax1.neocities.org/calogado/home) (not mobile compatible)
+: The only other person talking about Calogado extensively on Neocities. The design is very cute! The drawings are very cute! Love!
 
 <a href="https://brennan.day">Brennan's Weblog</a>
 : Good articles, has done a lot of stuff for the IndieWeb community. Always has nice responsive layouts for his websites.
@@ -339,8 +339,7 @@ Games that change their answer every day and end in "-le"
 <a href="https://littlealchemy2.com/">Little Alchemy 2</a>
 : The sequel to Little Alchemy. Merge more elements to make even more elements
 
-<a href="https://science.nasa.gov/apod/">NASA Astro Pix</a>
-: Daily astronomy photos/videos
+
 
 <a href="https://nationstates.net">Nation States</a>
 : Manage your own nation
@@ -437,6 +436,11 @@ Games that change their answer every day and end in "-le"
 <a href="https://www.sbnation.com/a/17776-football"> 17776 - What football will look like in the future</a>
 : In the year 17776, will football still be played? What will it look like? And who will be watching? A great speculative fiction story. Don't worry, you don't need to understand football to enjoy this!
 
+[NASA Astro Pix](https://science.nasa.gov/apod/)
+: Daily astronomy photos/videos
+
 <a href="https://genderdysphoria.fyi/en/">That's Gender Dysphoria, FYI / The Gender Dysphoria Bible</a>
 : An in-depth look into gender dysphoria. 
+
+
 

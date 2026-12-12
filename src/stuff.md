@@ -33,7 +33,7 @@ After popular demand ~~like one person asked me a few months ago~~, I finally cr
 
 ### Buttons
 
-![Trans rights now!](/assets/img/88x31/transrights.png) ![Support Wikipedia](/assets/img/88x31/wiki.png) ![Compact Disc: Digital Audio](/assets/img/88x31/cd.png) ![Made with cascading style sheets](/assets/img/88x31/css2.png) ![Graphic design is my passion](/assets/img/88x31/graphicdesign.png) ![I like computer](/assets/img/88x31/i_like_computer.png) ![internet archive](/assets/img/88x31/internetarchive.png) ![Have a smile!](/assets/img/88x31/smile.png) ![Powered by the void](/assets/img/88x31/void.png) ![Responsive website](/assets/img/88x31/responsive.png) <img src="/assets/img/88x31/neocities.png" alt="Neocities.org - the web is yours" width="88" height="31"> <iframe src="//incr.easrng.net/badge?key=sinigang" style="background: url(//incr.easrng.net/bg.gif)" title="increment badge" width="88" height="31" frameborder="0"></iframe> 
+![Trans rights now!](/assets/img/88x31/transrights.png) ![Support Wikipedia](/assets/img/88x31/wiki.png) ![Compact Disc: Digital Audio](/assets/img/88x31/cd.png) ![Made with cascading style sheets](/assets/img/88x31/css2.png) ![Graphic design is my passion](/assets/img/88x31/graphicdesign.png) ![I like computer](/assets/img/88x31/i_like_computer.png) ![internet archive](/assets/img/88x31/internetarchive.png) ![Have a smile!](/assets/img/88x31/smile.png) ![Powered by the void](/assets/img/88x31/void.png) ![Responsive website](/assets/img/88x31/responsive.png) <img src="/assets/img/88x31/neocities.png" alt="Neocities.org - the web is yours" width="88" height="31"> ![Valid RSS](/assets/img/88x31/rss.png) <iframe src="//incr.easrng.net/badge?key=sinigang" style="background: url(//incr.easrng.net/bg.gif)" title="increment badge" width="88" height="31" frameborder="0"></iframe> 
 
 ### Stamps
 
@@ -61,7 +61,7 @@ I am an [EDM/drum and bass](https://reef.kingdra.net/) connoisseur
 
 [fan](https://reef.kingdra.net/) & artist, writer, animator (rarely), translator (rarely), cover artist (rarely)
 
-[Internet Obsession](https://lockheart.love/collections/cliques) ! everything
+[Internet Obsession](https://lockheart.love/collections/cliques) ! everything, especially websites!
 
 [Language Learning](https://lockheart.love/collections/cliques) ! English (forever), Japanese, Chinese, any I find interesting
 
