@@ -92,6 +92,7 @@ sup a {
     text-decoration: none;
     color: var(--accent);
 }
+iframe {border:none;}
 /* headers */
 h1, h2, h3, h4 {
     font-family: Inter, sans-serif;
