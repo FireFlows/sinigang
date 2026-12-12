@@ -1,5 +1,17 @@
+import markdownIt from "markdown-it";
+import markdownItFootnote from 'markdown-it-footnote'
+import markdownItDefList from 'markdown-it-deflist'
+import markdownItAttrs from 'markdown-it-attrs'
+
+
 export default function(eleventyConfig) {
-  	eleventyConfig.addFilter("numCommas", function(value) {return value.toLocaleString()});
+  let markdownLibrary = markdownIt({
+    html: true,
+  })
+    .use(markdownItFootnote)
+	.use(markdownItDefList)
+	.use(markdownItAttrs)
+  	eleventyConfig.setLibrary("md", markdownLibrary);
   	eleventyConfig.addPassthroughCopy("src/assets");
   	eleventyConfig.addPassthroughCopy("src/robots.txt");
 	eleventyConfig.addPassthroughCopy("src/feed.xml");

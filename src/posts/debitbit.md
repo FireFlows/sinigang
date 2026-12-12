@@ -45,7 +45,7 @@ There's a lack of color, like in Ongentoro, with black, white (more of an off-wh
 
 One word that I'd use to describe both the song and music video is grotesque. On [VocaDB](https://vocadb.net/S/1021885), one of the tags for DebitBit is "[eroguro](https://vocadb.net/T/4753/ero-guro)." I get this tag. The video is a little erotic.
 
-And that's the reason why everyone has been freaking out about Calogado (Yamai) online. They're super sexy and [dosukebe](https://en.wiktionary.org/wiki/%E5%8A%A9%E3%81%91%E5%B9%B3#Japanese)<sup><a href="#fn1" id="r1">[1]</a></sup>. A *dosukebe nurse*, if you will. 
+And that's the reason why everyone has been freaking out about Calogado (Yamai) online. They're super sexy and [dosukebe](https://en.wiktionary.org/wiki/%E5%8A%A9%E3%81%91%E5%B9%B3#Japanese)[^1]. A *dosukebe nurse*, if you will. 
 
 See, I've been saying Yamai was my favorite Calogado design for a while, but it took everyone else a couple months to catch up to me. That's no problem for me — I'm an early innovator.
 
@@ -328,7 +328,7 @@ are your rash.</p>
 
 他人 is spelled as *tanin* (other people), but pronounced as *hito* (people).
 
-During this part in the MV, Calogado goes ahead and circles [ご欠席](https://en.wiktionary.org/wiki/%E6%AC%A0%E5%B8%AD) (*gokesseki*, not attending)<sup><a href="#fn2" id="r2">[2]</a></sup> for you, in a big black marker. 
+During this part in the MV, Calogado goes ahead and circles [ご欠席](https://en.wiktionary.org/wiki/%E6%AC%A0%E5%B8%AD) (*gokesseki*, not attending)[^2] for you, in a big black marker. 
 
 I touched on it previously, but this is another social isolation thing. You can't attend weddings, nor can you be happy for others. 
 
@@ -581,7 +581,6 @@ A big thank you forever and ever to the people who supported my Ongentoro post b
 
 And thank you for reading my post! I hope you liked it! Rate 1-10? Haha. No. Don't rate it
 
-## Footnotes
- <p id="fn1"><a href="#r1">[1]</a> <a href="https://en.wiktionary.org/wiki/%E3%81%A9#Etymology_2"><i>do</i></a> is an intensifier. So <i>dosukebe</i> might be "super pervert(ed)."
+[^1]: <a href="https://en.wiktionary.org/wiki/%E3%81%A9#Etymology_2"><i>do</i></a> is an intensifier. So <i>dosukebe</i> might be "super pervert(ed)."
 
- <p id="fn2"><a href="#r2">[2]</a> ご (<i>go</i>) or お (<i>o</i>) before a word (御 in kanji for both) <a href="https://en.wikipedia.org/wiki/Honorific_speech_in_Japanese#Honorific_prefixes"> makes the word more formal</a>.</p>
+[^2]: ご (<i>go</i>) or お (<i>o</i>) before a word (御 in kanji for both) <a href="https://en.wikipedia.org/wiki/Honorific_speech_in_Japanese#Honorific_prefixes"> makes the word more formal</a>.

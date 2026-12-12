@@ -22,6 +22,7 @@ Colors
     --green: #17CF45;
     --blue: #2BAFE3;
 }
+
 .npf_color_pheobe {
     color: #db2408;
 }
@@ -173,7 +174,6 @@ a:visited:hover {
     color:var(--accent);
 }
 strong,b{ color:var(--accent)}
-.time {font-size:1.05rem;}
 aside {
     margin-left:1.75rem;
     img {
@@ -181,20 +181,21 @@ aside {
         max-width:220px;
         border:5px solid var(--aside);
     }
-    height: 700px;
+    height: 610px;
     grid-area: aside;
     max-width:230px;
     position: sticky;
-    text-align: center;
+    text-align:center;
     top:2.5rem;
     background-color: var(--aside);
 } 
 nav {    
     font-weight:600;
+    padding-bottom:6px;
     ul {
         list-style-type: none;
         padding:0;
-        margin:5px;
+        margin:0px;
         background-color: var(--aside);
     }
     li a, li a:visited {
@@ -206,8 +207,7 @@ nav {
     li a:hover, li a:visited:hover {
     background-color: var(--bg);
     color: var(--main);
-}
-
+    }
 }
 footer {
     grid-area: footer;

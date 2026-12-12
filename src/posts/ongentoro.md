@@ -56,12 +56,12 @@ Throughout this post, I'll be referring to the song as Ongentoro, because I'm ve
 
 ## In General
 
-The main premise is that Calogado (voiced by avogado6) is trying to force <a href="https://vocadb.net/Ar/175965">Mayoi Heki</a><sup><a href="#fn1" id="r1">[1]</a></sup> (voiced by <a href="https://vocadb.net/Ar/100578">Hasegawa Maigo</a>) to sing so they<sup><a href="#fn2" id="r2">[2]</a></sup> can turn him into an UTAU.
+The main premise is that Calogado (voiced by avogado6) is trying to force <a href="https://vocadb.net/Ar/175965">Mayoi Heki</a>[^1] (voiced by <a href="https://vocadb.net/Ar/100578">Hasegawa Maigo</a>) to sing so they[^2] can turn him into an UTAU.
 
 ### Music Video: In General
 The MV is super cute and I like it a lot. It includes fun rhythm game/visual novel segments that you sadly can't play and just have to stare at forlornly.
 
-When Ongentoro was inducted into the [Vocaloid Hall of Fame](https://vocaloid.fandom.com/wiki/Hall_of_Fame), avogado6 released an Ongentoro Stalker Solo Practice Video on Niconico Douga Shorts<sup><a href="#fn3" id="r3">[3]</a></sup> (later released on YouTube Shorts), which is still not a rhythm game because it's a video. (You can't embed NND videos so here's the upload on YouTube shorts)
+When Ongentoro was inducted into the [Vocaloid Hall of Fame](https://vocaloid.fandom.com/wiki/Hall_of_Fame), avogado6 released an Ongentoro Stalker Solo Practice Video on Niconico Douga Shorts[^3] (later released on YouTube Shorts), which is still not a rhythm game because it's a video. (You can't embed NND videos so here's the upload on YouTube shorts)
 
 <iframe loading="lazy" height="512" src="https://www.youtube.com/embed/H-YNSBt1AaY?si=RQDaHHkmac5s1ykj" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
@@ -142,7 +142,7 @@ While The Little Mermaid is not about sirens, I can't help but think about siren
 In 8 morae and around 200 lines,
 </blockquote>
 
-This is a reference to <a href="https://note.com/96s_km4osm/n/nff459f924057">a specific reclist created by Kurosu</a><sup><a href="#fn4" id="r4">[4]</a></sup> (first .txt file). Reclists, <a href="https://utau.felinewasteland.com/ref/vocab">short for recording lists, are lists of all the sounds you need to record for a voicebank</a><sup><a href="#fn5" id="r5">[5]</a></sup>. A mora is the <a href="https://en.wikipedia.org/wiki/Mora_(linguistics)">shortest unit of timing, around the same time as a syllable, but importantly not a syllable</a>.
+This is a reference to <a href="https://note.com/96s_km4osm/n/nff459f924057">a specific reclist created by Kurosu</a>[^4] (first .txt file). Reclists, <a href="https://utau.felinewasteland.com/ref/vocab">short for recording lists, are lists of all the sounds you need to record for a voicebank</a>[^5]. A mora is the <a href="https://en.wikipedia.org/wiki/Mora_(linguistics)">shortest unit of timing, around the same time as a syllable, but importantly not a syllable</a>.
 
 Since there are a lot of sounds to record, reclists are broken up into lines. Kurosu's 8 morae list method has 8 morae in each line, and really moreso around 150 linesbut I guess 200 is close enough to 150. <a href="https://x.com/avogado6_vocalo/status/1845362271712940449">Calogado loves Kurosu's 8 morae list method.</a>
 
@@ -268,7 +268,7 @@ In the background of this part, there's some text scrolling horizontally (what I
 > 勧誘に注意しましょう！
 
 *Announcement from UTAU Prefectural police:*   
-*Sending .wav files via Gigafile-bin<sup><a href="#fn6" id="r6">[6]</a></sup>, Google Drive, Dropbox, etc., is a scam! (on a case-by-case basis)*    
+*Sending .wav files via Gigafile-bin[^6], Google Drive, Dropbox, etc., is a scam! (on a case-by-case basis)*    
 *Let's exercise caution around solicitations!*
 
 This is *also* taken from the tweet in question, besides the "UTAU県警からお知らせ" (announcement from UTAU Prefectural police) part, which is new!
@@ -403,7 +403,7 @@ My vocal cords are being ripped out</blockquote>
 
 ぶん (*bun*) is [another way of saying ぶち](https://en.wiktionary.org/wiki/%E3%81%B6%E3%82%93#Prefix). BTW: these are not synonyms, they are different versions of the same word, like "don't" vs "do not."
 
-Here, *torare* is being pronounced like *dorare*. (This is not standard at all and never happens<sup><a href="#fn7" id="r7">[7]</a></sup>.) Along with the aforementioned <i>bun</i>, this makes ぶん盗られ sound like <a href="https://jisho.org/word/%E5%88%86%E6%8D%95%E3%82%8B">分捕られ</a> (being plundered/captured/seized).
+Here, *torare* is being pronounced like *dorare*. (This is not standard at all and never happens[^7].) Along with the aforementioned <i>bun</i>, this makes ぶん盗られ sound like <a href="https://jisho.org/word/%E5%88%86%E6%8D%95%E3%82%8B">分捕られ</a> (being plundered/captured/seized).
 
 It's probably just in English, but the word "plundered" sort of connects with The Little Mermaid (plunder > ship > prince was on a ship, and that's how the little mermaid meets the prince).
 
@@ -962,22 +962,16 @@ Some of my favorite covers are:
 
 Let's all enjoy UTAU together~~
 
-## Footnotes
- <p id="fn1"><a href="#r1">[1]</a> Japanese name order (family name first, given name second)</p>
+[^1]: Japanese name order (family name first, given name second)
 
-<p id="fn2"><a href="#r2">[2]</a> For clarity, I'll use they/them for Calogado and he/him for Heki. <a href="https://avogado6.wixsite.com/calogado/qa"> Calogado has no pronoun preference, but Mayoi Heki uses he/him (officially)</a>.
+[^2]: For clarity, I'll use they/them for Calogado and he/him for Heki. [Calogado has no pronoun preference, but Mayoi Heki uses he/him (officially)](https://avogado6.wixsite.com/calogado/qa).
 
-<p id="fn3"><a href="#r3">[3]</a> which exists. I was surprised at first but I guess it makes sense… YouTube has YouTube Shorts, after all. By the way, (if you don't know already,) on NND creators can leave a little message to people who like their video. When you like <a href="https://www.nicovideo.jp/watch/ss46193726">the video on NND</a>, avogado6 comments that it's a "shitty BeatMania." (カスのビートマニア)</p>
+[^3]: which exists. I was surprised at first but I guess it makes sense… YouTube has YouTube Shorts, after all. By the way, (if you don't know already,) on NND creators can leave a little message to people who like their video. When you like <a href="https://www.nicovideo.jp/watch/ss46193726">the video on NND</a>, avogado6 comments that it's a "shitty BeatMania." (カスのビートマニア)<p>And if you're curious about <a href="https://www.nicovideo.jp/watch/sm46062437">Ongentoro's like message</a>, it says: "At first, I had plans to make this a duet with <a href="https://avogado6.wixsite.com/calogado/caloon-001">Caloon</a>, but the adults didn't allow me to, so Mayoi Heki was sacrificed instead." (当初カローンとのデュエット予定だったが大人の許可が下りず真宵ヘキが犠牲になった) </p><p>In an alternate universe, perhaps people are shipping Calogado and Caloon. Caloon is literally a folder with an eye on it, so this would be really funny. Damn, I was born in the wrong universe.
 
-And if you're curious about <a href="https://www.nicovideo.jp/watch/sm46062437">Ongentoro's like message</a>, it says: "At first, I had plans to make this a duet with <a href="https://avogado6.wixsite.com/calogado/caloon-001">Caloon</a>, but the adults didn't allow me to, so Mayoi Heki was sacrificed instead." (当初カローンとのデュエット予定だったが大人の許可が下りず真宵ヘキが犠牲になった)
+[^4]: Their name is くろ州 which would more accurately be Kuroshuu, but <a href="https://vocadb.net/Ar/53298">VocaDB has it as Kurosu</a>, so I'll use that instead. 
 
-In an alternate universe, perhaps people are shipping Calogado and Caloon. Caloon is literally a folder with an eye on it, so this would be really funny. Damn, I was born in the wrong universe.
+[^5]: I came up with that definition myself, but I really wanted to link that website since it has a lot of useful definitions and other fun UTAU stuff too.
 
-<p id="fn4"><a href="#r4">[4]</a> Their name is くろ州 which would more accurately be Kuroshuu, but <a href="https://vocadb.net/Ar/53298">VocaDB has it as Kurosu</a>, so I'll use that instead. 
+[^6]: a Japan-exclusive file-sharing service. Perhaps, if you wanted to Anglophone-ize this, it'd be mega.nz or mediafire.
 
-
-<p id="fn5"><a href="#r5">[5]</a> I came up with that definition myself, but I really wanted to link that website since it has a lot of useful definitions and other fun UTAU stuff too.
-
-<p id="fn6"><a href="#r6">[6]</a> a Japan-exclusive file-sharing service. Perhaps, if you wanted to Anglophone-ize this, it'd be mega.nz or mediafire.
-
-<p id="fn7"><a href="#r7">[7]</a> While the Wiktionary article I linked says <i>buchi</i> becomes <i>bun</i> if the verb following it starts with an <i>n</i> or <i>m</i>, neither <i>torare</i> nor <i>dorare</i> start with a nasal. Luckily, in song lyrics you can do whatever you want so this is fine.
+[^7]: While the Wiktionary article I linked says <i>buchi</i> becomes <i>bun</i> if the verb following it starts with an <i>n</i> or <i>m</i>, neither <i>torare</i> nor <i>dorare</i> start with a nasal. Luckily, in song lyrics you can do whatever you want so this is fine.

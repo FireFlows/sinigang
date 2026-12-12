@@ -1,6 +1,6 @@
 ---
 title: "100 Datamining Questions: Answered"
-layout: "main.html"
+layout: "post.html"
 created: 2026-07-26
 date: git Last Modified
 tags: 

@@ -8,9 +8,17 @@ date: git Last Modified
 
 Hello! <span aria-hidden="true">(づ ◕‿◕ )づ **♡**</span> My name is **Fire** and I like websites so much that I decided to create my own!
 
+### Quick about me
+* 19 years old
+* they
+* USA
+* My current time: **<span id="local-time-main"></span>**
+  * <span id="local-time-extra"></span>
+
+read more about me in [/about](/about), find out what I'm doing [/now](/now), or check out my [answers to 300+ questions](/tags/questions/)!
+
 ### Website features
 * responsive and [accessible](posts/accessibility)
-* run by an adult
 * [completely AI-free](posts/ai)
 * has *some* swearing and suggestive themes, but nothing beyond a teen ESRB rating
 * [uses 0.14g of CO2/view](https://www.websitecarbon.com/website/sinigang-neocities-org/)
@@ -24,15 +32,11 @@ Hello! <span aria-hidden="true">(づ ◕‿◕ )づ **♡**</span> My name is **
 
 ## Points of interest
 
-If you're interested in learning more about me, check out  my [/now page](/now) or my [answers to 300+ questions](/tags/questions/).
-
 If you're into Vocaloid/UTAU, check out my [post on Ongentoro](/posts/ongentoro), my [post on DebitBit](/posts/debitbit), my [Calogado page](calogado), or, (of course,) my [UTAU subsite](/utau). ~~I'm realizing a lot of my site is very Vocaloid-specific. Sorry, sorry. I like it too much, okay? I can talk about other things too.~~
-
-<span class="d-js-required">
 
 ## status.cafe widget
 <div id="statuscafe"><div id="statuscafe-username"></div><div id="statuscafe-content"></div></div>
-
+<script src="https://status.cafe/current-status.js?name=fire" defer></script>
 
 ## Random Vocaloid song I like
 
@@ -40,19 +44,71 @@ If you're into Vocaloid/UTAU, check out my [post on Ongentoro](/posts/ongentoro)
 id='player'></div>
 <br>
     <button onclick="shuff_list()">Shuffle again</button>
-  </div>
+
 
 Plays a (randomized) song from my [playlist](https://www.youtube.com/playlist?list=PLFCCsWwB4Mxk).
 
-</span>
-
 ## Song of the whenever
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/54VQpXKK27s?si=s3bh3LzCT60WLFuR" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<iframe width="560" height="315" src="https://www.youtube.com/embed/54VQpXKK27s?si=s3bh3LzCT60WLFuR" title="YouTube video player"></iframe>
 
 I also wanted to just pick out a song I like.
 
 <script>
+
+// Thank you to https://squirrelz.xyz/ for letting me steal.
+// Basically, all I did was change the timezones.
+
+function getTime() {
+    const now = new Date();
+
+    const laFormatter = new Intl.DateTimeFormat('en-US', {
+        timeZone: 'America/New_York',
+        hour: 'numeric',
+        minute: '2-digit',
+        hour12: true,
+        timeZoneName: 'short'
+    });
+
+    const parts = laFormatter.formatToParts(now);
+
+    let timeStr = "";
+    let tzName = "";
+
+    for (const p of parts) {
+        if (p.type !== "timeZoneName") {
+            timeStr += p.value;
+        } else {
+            tzName = p.value;
+        }
+    }
+
+    const laTime = new Date(now.toLocaleString("en-US", { timeZone: "America/New_York" }));
+    const localTime = new Date();
+
+    const diffMs = laTime - localTime;
+    const diffHours = diffMs / (1000 * 60 * 60);
+
+    let diffText = " ";
+
+    if (Math.abs(diffHours) < 0.1) {
+        diffText = "...we share a timezone!";
+    } else {
+        const rounded = Math.round(diffHours);
+        if (rounded > 0) {
+            diffText = `...${rounded}h ahead of you`;
+        } else {
+            diffText = `...${Math.abs(rounded)}h behind you`;
+        }
+    }
+
+    document.getElementById("local-time-main").textContent = `${timeStr} ${tzName}`;
+    document.getElementById("local-time-extra").innerHTML = diffText;
+}
+
+getTime();
+setInterval(getTime, 20000);
+
 /* 
 
 This is not my code; I'm not good at Javascript.
@@ -115,5 +171,6 @@ function shuff_list() {
   // starts at first video in the new list sequence. index 0
   player.playVideoAt(0);
 }
+
+
 </script>
-<script src="https://status.cafe/current-status.js?name=fire" defer></script>

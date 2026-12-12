@@ -21,102 +21,95 @@ My favorite HTML tag is the anchor tag, so here are a bunch of anchor tags, all 
 
 ### Sites I like
 
-<dl>
-<dt><a href="https://zhongvie.neocities.org/">Aid's Little Corner</a>
-<dd> A green, modern, responsive, and accessible website! And a very talented artist. One of my inspirations for design.
+[Aid's Little Corner](https://zhongvie.neocities.org/)
+:  A green, modern, responsive, and accessible website! And a very talented artist. One of my inspirations for design.
 
-<dt><a href="https://axetrax1.neocities.org/calogado/home">Axetrax1's Calogado Dungeon</a> (not mobile compatible)
-<dd>The only other person talking about Calogado extensively on Neocities. The design is very cute! I was so inspired by this fanpage that I <a href="/calogado">created my own</a>.
+<a href="https://axetrax1.neocities.org/calogado/home">Axetrax1's Calogado Dungeon</a> (not mobile compatible)
+: The only other person talking about Calogado extensively on Neocities. The design is very cute! I was so inspired by this fanpage that I <a href="/calogado">created my own</a>.
 
-<dt><a href="https://brennan.day">Brennan's Weblog</a>
-<dd>Good articles, has done a lot of stuff for the IndieWeb community. Always has nice responsive layouts for his websites.
+<a href="https://brennan.day">Brennan's Weblog</a>
+: Good articles, has done a lot of stuff for the IndieWeb community. Always has nice responsive layouts for his websites.
 
-<dt><a href="https://bechnokid.com/"> Bechno Kid's Hideout</a>
-<dd>Another inspiration for the layout, design, and design philosophy of my website. I've told my friends her site is one of my favorites on the IndieWeb. 
+<a href="https://bechnokid.com/"> Bechno Kid's Hideout</a>
+: Another inspiration for the layout, design, and design philosophy of my website. I've told my friends her site is one of my favorites on the IndieWeb. 
 
-<dt><a href="https://changemymind.neocities.org/">Change my mind</a>
-<dd>Another talented writer with interesting articles and other varied writings. Love the simplicity of the website.
+<a href="https://changemymind.neocities.org/">Change my mind</a>
+: Another talented writer with interesting articles and other varied writings. Love the simplicity of the website.
 
-<dt><a href="https://howsoonisnow.org/">How soon is now?</a> (moving images)
-<dd>I'm into the aesthetics of this one a lot. It's almost like an art project (complementary). I remember seeing it for the first time and being completely surprised!
+<a href="https://howsoonisnow.org/">How soon is now?</a> (moving images)
+: I'm into the aesthetics of this one a lot. It's almost like an art project (complementary). I remember seeing it for the first time and being completely surprised!
 
-<dt><a href="https://inkwrought.neocities.org/">Inkwrought</a>
-<dd>Sleek and modern and beautiful web design. Lots of interesting things in here, including some <i>interactivity!</i>
+<a href="https://inkwrought.neocities.org/">Inkwrought</a>
+: Sleek and modern and beautiful web design. Lots of interesting things in here, including some <i>interactivity!</i>
 
-<dt><a href="https://ismile.neocities.org/">Ismail's website</a>
-<dd>A website that takes you through a few decades' worth of web design by changing its own design! The "socials" section is also very funny LOL
+<a href="https://ismile.neocities.org/">Ismail's website</a>
+: A website that takes you through a few decades' worth of web design by changing its own design! The "socials" section is also very funny LOL
 
-<dt><a href="https://jbc.lol/">jb's site</a>
-<dd>Quite possibly the main inspiration towards this website's design. I definitely remember that I wanted to use the font Inter because of JB.
+<a href="https://jbc.lol/">jb's site</a>
+: Quite possibly the main inspiration towards this website's design. I definitely remember that I wanted to use the font Inter because of JB.
 
-<dt><a href="https://kalechips.net/">Kalechips</a>
-<dd>A website with a focus on accessibility and responsiveness. Very chill. I have taken a lot of inspiration from them, too. And a couple of lines of code.
+<a href="https://kalechips.net/">Kalechips</a>
+: A website with a focus on accessibility and responsiveness. Very chill. I have taken a lot of inspiration from them, too. And a couple of lines of code.
 
-<dt><a href="https://layercake.moe/">Layercake</a>
-<dd>Absolutely adorable and so pink! I know my website's mainly purple but I love pink too. 
+<a href="https://layercake.moe/">Layercake</a>
+: Absolutely adorable and so pink! I know my website's mainly purple but I love pink too. 
 
-<dt><a href="https://n0thanky0u.neocities.org/">n0thanky0u</a>
-<dd>Good blogposts. Minimalism is always nice to see!
+<a href="https://n0thanky0u.neocities.org/">n0thanky0u</a>
+: Good blogposts. Minimalism is always nice to see!
 
-<dt><a href="https://nonexistentfandomsfandom.neocities.org/index.html">Nonexistent Fandoms Fandom</a>
-<dd>A website dedicated to things that don't (really) have a fandom. Great place to get lost in and learn about things you've never heard about in your life.
+<a href="https://nonexistentfandomsfandom.neocities.org/index.html">Nonexistent Fandoms Fandom</a>
+: A website dedicated to things that don't (really) have a fandom. Great place to get lost in and learn about things you've never heard about in your life.
 
-<dt><a href="https://nomnomnami.com/">Nami's site</a>
-<dd>Yet another design inspiration! Nami's art is so cute (and I love their games too)! <a href="https://nomnomnami.com/characters/treat">Treat</a> and I share a birthday, which I've always thought was cool.<br> <a href="https://nomnomnami.com/ask/archive/2026-september">Is, surprisingly, also a Calogado fan...!?</a>
+<a href="https://nomnomnami.com/">Nami's site</a>
+: Yet another design inspiration! Nami's art is so cute (and I love their games too)! [Treat](https://nomnomnami.com/characters/treat) and I share a birthday, which I've always thought was cool.
 
-<dt><a href="https://megapoopfart.neocities.org/">Poopfart's Place</a> (not mobile compatible)
-<dd>Love the bold aesthetic on this one! 
+<a href="https://megapoopfart.neocities.org/">Poopfart's Place</a> (not mobile compatible)
+: Love the bold aesthetic on this one! 
 
-<dt><a href="https://reigen.moe/">reigen.moe</a> (bright lights and moving images)
-<dd>Really good art. Also, very funny. I've only watched the first season of Mob Psycho but I do remember liking it. This site has the only tasteful use of bright lights that I've seen. (It fits, too. Because of Reigen.)
+<a href="https://reigen.moe/">reigen.moe</a> (bright lights and moving images)
+: Really good art. Also, very funny. I've only watched the first season of Mob Psycho but I do remember liking it. This site has the only tasteful use of bright lights that I've seen. (It fits, too. Because of Reigen.)
 
-<dt><a href="https://skep.place/">Skep's Place</a>
-<dd>Very cheesy website. (Quite literally)
+<a href="https://skep.place/">Skep's Place</a>
+: Very cheesy website. (Quite literally)
 
-<dt><a href="https://slushiecafe.neocities.org/">Slushie's Cafe</a>
-<dd>Cute and calming. It gives off garden vibes
+<a href="https://slushiecafe.neocities.org/">Slushie's Cafe</a>
+: Cute and calming. It gives off garden vibes
 
-<dt><a href="https://squirrelz.xyz/">squirrelz.xyz</a>
-<dd>The webmaster that I stole (I mean borrowed) the local time display from. Is also very nice.
+<a href="https://squirrelz.xyz/">squirrelz.xyz</a>
+: The webmaster that I stole (I mean borrowed) the local time display from. Is also very nice.
 
-<dt><a href="https://tabf5.com/">TabF5</a>
-<dd>I love the tablings. I've recieved some free stickers from TabF5 too, and I have one on my laptop (the one I'm writing this on).
+<a href="https://tabf5.com/">TabF5</a>
+: I love the tablings. I've recieved some free stickers from TabF5 too, and I have one on my laptop (the one I'm writing this on).
 
-<dt><a href="https://vgperson.com/">vgperson</a>
-<dd>Translator of Japanese RPG Maker horror and Vocaloid songs. Has been doing monthly Vocaloid Highlights for over a decade.
+<a href="https://vgperson.com/">vgperson</a>
+: Translator of Japanese RPG Maker horror and Vocaloid songs. Has been doing monthly Vocaloid Highlights for over a decade.
 
-<dt><a href="https://yatagarasu.nekoweb.org/">Yataragasu</a>
-<dd>Lovely little website. I feel calm and at peace when looking through here.
-
-</dl>
+<a href="https://yatagarasu.nekoweb.org/">Yataragasu</a>
+: Lovely little website. I feel calm and at peace when looking through here.
 
 #### UTAU sites I like
 
-<dl>
+[avogado6's Temporary Warehouse](https://avogado6.wixsite.com/calogado) (in Japanese)
+: Calogado, Mayoi Heki ~~and Caloon but that one's private~~.
 
-<dt><a href="https://avogado6.wixsite.com/calogado">avogado6's Temporary Warehouse</a> (in Japanese)
-<dd>Calogado, Mayoi Heki<s>, and Caloon but that one's private</s>.
+<a href="https://piku.page/@eiri7hamono/home">Hakomonnoji</a> (in Japanese)
+: Imibe Kodzuka, Motu, Tiyo, Kappa
 
-<dt><a href="https://piku.page/@eiri7hamono/home">Hakomonnoji</a> (in Japanese)
-<dd>Imibe Kodzuka, Motu, Tiyo, Kappa
+<a href="https://kasaneteto.jp/utau">Kasane Teto</a> (in Japanese)
 
-<dt><a href="https://kasaneteto.jp/utau">Kasane Teto</a> (in Japanese)
+<a href="https://krnr.top/">Kuranari Private Hospital</a> (in Japanese)
+: Nurse Robot Type T, Dr. Dareka, Inchou-san, etc.
 
-<dt><a href="https://krnr.top/">Kuranari Private Hospital</a> (in Japanese)
-<dd>Nurse Robot Type T, Dr. Dareka, Inchou-san, etc.
+<a href="https://kurukuru2suuzi.wixsite.com/kuzutokaze">KUZUTOKAZE</a> (has an English version but it's machine translated)
+: Gekiyaku, Kazehiki, Kuzuda Yone, Kuzuda Rou, Namae Shirezu, Nedjem, Choubi Chii
 
-<dt><a href="https://kurukuru2suuzi.wixsite.com/kuzutokaze">KUZUTOKAZE</a> (has an English version but it's machine translated)
-<dd>Gekiyaku, Kazehiki, Kuzuda Yone, Kuzuda Rou, Namae Shirezu, Nedjem, Choubi Chii
+<a href="https://mechanicalgirl.jp">Mechanical Girl</a> (in Japanese)
+: Adachi Rei, Tsukumo Shion
 
-<dt><a href="https://mechanicalgirl.jp">Mechanical Girl</a> (in Japanese)
-<dd>Adachi Rei, Tsukumo Shion
+<a href="https://satoishiyuka.wixsite.com/satoishi">Satoishi Yuka</a> (in Japanese)
 
-<dt><a href="https://satoishiyuka.wixsite.com/satoishi">Satoishi Yuka</a> (in Japanese)
-
-<dt><a href="https://utaneuta.utau-synth.com/index.html">Utane Uta's website</a> (in Japanese)
-<dd>Note that this is only for the character Utane Uta; you need to install UTAU (2008) for her voicebank.
-
-</dl> 
+<a href="https://utaneuta.utau-synth.com/index.html">Utane Uta's website</a> (in Japanese)
+: Note that this is only for the character Utane Uta; you need to install UTAU (2008) for her voicebank.
 
 ### Resources
 * [32-bit cafe](https://32bit.cafe/)
@@ -167,305 +160,283 @@ My favorite HTML tag is the anchor tag, so here are a bunch of anchor tags, all 
 ## Language and Linguistics
 
 ### Dictionaries
-<dl>
-<dt><a href="https://jisho.org">Jisho</a>
-<dd>Online Japanese/English dictionary. My favorite.
 
-<dt><a href="https://linku.la/">lipu Linku</a>
-<dd>toki pona dictionary
+<a href="https://jisho.org">Jisho</a>
+: Online Japanese/English dictionary. My favorite.
 
-<dt><a href="https://www.urbandictionary.com/">Urban Dictionary</a>
-<dd>For when I get really confused on new slang terms
+<a href="https://linku.la/">lipu Linku</a>
+: toki pona dictionary
 
-<dt><a href="https://wiktionary.org">Wiktionary</a>
-<dd>The free online dictionary that anyone can edit!
+<a href="https://www.urbandictionary.com/">Urban Dictionary</a>
+: For when I get really confused on new slang terms
 
-</dl>
+<a href="https://wiktionary.org">Wiktionary</a>
+: The free online dictionary that anyone can edit!
 
 ### IPA
 
-<dl>
+<a href="https://www.ipachart.com/">Interactive IPA Chart</a> 
 
-<dt><a href="https://www.ipachart.com/">Interactive IPA Chart</a> 
-
-<dt><a href="https://ipa-reader.com">IPA Reader</a>
-<dd>Reads out IPA in a TTS voice of your choice 
-
-</dl>
-
-<dl>
+<a href="https://ipa-reader.com">IPA Reader</a>
+: Reads out IPA in a TTS voice of your choice 
 
 ### Misc
 
-<dt><a href="https://graphemica.com/">Graphemica</a>
-<dd>Explore graphemes
+<a href="https://graphemica.com/">Graphemica</a>
+: Explore graphemes
 
-<dt><a href="https://wesleycrobertson.wordpress.com/2026/08/02/explaining-minihen/">Explaining Minihen by Scripting Japan</a>
-<dd>An article looking at Minihen (by Sasuke Haraguchi)'s lyrics.
+<a href="https://wesleycrobertson.wordpress.com/2026/08/02/explaining-minihen/">Explaining Minihen by Scripting Japan</a>
+: An article looking at Minihen (by Sasuke Haraguchi)'s lyrics.
 
-<dt><a href="https://wesleycrobertson.wordpress.com/2026/02/15/explaining-the-wordplay-in-the-song-%E8%A8%80%E8%91%89%E9%81%8A%E3%81%B3/">Explaining Wordplay in the song Wordplay (also by Scripting Japan)</a>
-<dd>An article looking at Wordplay (by d.j. xaneiro)'s lyrics.
+<a href="https://wesleycrobertson.wordpress.com/2026/02/15/explaining-the-wordplay-in-the-song-%E8%A8%80%E8%91%89%E9%81%8A%E3%81%B3/">Explaining Wordplay in the song Wordplay (also by Scripting Japan)</a>
+: An article looking at Wordplay (by d.j. xaneiro)'s lyrics.
 
-<dt><a href="https://libraryofbabel.info/">Library of Babel</a> 
-<dd>Explore every book that could ever exist. Also includes an image library, where you can explore every image that could ever exist!
+<a href="https://libraryofbabel.info/">Library of Babel</a> 
+: Explore every book that could ever exist. Also includes an image library, where you can explore every image that could ever exist!
 
-<dt><a href="https://lipu-sona.pona.la/">lipu sona pona</a>
-<dd>toki pona crash course
+<a href="https://lipu-sona.pona.la/">lipu sona pona</a>
+: toki pona crash course
 
-<dt><a href="https://dood.al/pinktrombone/">Pink Trombone</a> 
-<dd>Use a simulated throat and mouth to create weird sounds
-
-
-</dl>
-
+<a href="https://dood.al/pinktrombone/">Pink Trombone</a> 
+: Use a simulated throat and mouth to create weird sounds
 
 ## Fun and Games
 
 ### Art
 
-<dl>
+<a href="https://r9.whiteboardfox.com/">Whiteboard Fox</a>
+: Draw with friends on a virtual whiteboard
 
-<dt><a href="https://r9.whiteboardfox.com/">Whiteboard Fox</a>
-<dd>Draw with friends on a virtual whiteboard
-
-<dt><a href="https://internet-janitor.itch.io/wigglypaint">Wiggly Paint</a>
-<dd>Wiggly jiggly drawing program
-
-</dl>
+<a href="https://internet-janitor.itch.io/wigglypaint">Wiggly Paint</a>
+: Wiggly jiggly drawing program
 
 ### Classic games
-<dl>
 
-<dt><a href="https://classic-mahjong.com/">Classic Mahjong</a>
+<a href="https://classic-mahjong.com/">Classic Mahjong</a>
 
-<dt><a href="https://lichess.org">Lichess</a>
-<dd>Free and open-source online chess. Better than the other website!
+<a href="https://lichess.org">Lichess</a>
+: Free and open-source online chess. Better than the other website!
 
-<dt><a href="https://solitaireowl.com">Solitaire Owl</a>
+<a href="https://solitaireowl.com">Solitaire Owl</a>
 
-</dl>
 
 ### Horror
-<dl>
 
-<dt><a href="https://lomando.com">Fancy Island</a> (jumpscares, loud noises, gore, etc.; read the site warnings!)
-<dd>Also known by its URL, lomando.com. "Scary" Japanese site (there is also an English version). Lots of jumpscares and loud noises
+<a href="https://lomando.com">Fancy Island</a> (jumpscares, loud noises, gore, etc.; read the site warnings!)
+: Also known by its URL, lomando.com. "Scary" Japanese site (there is also an English version). Lots of jumpscares and loud noises
 
-<dt><a href="https://ztul.itch.io/the-uncle-who-works-for-nintendo">The Uncle who works for Nintendo</a>
-<dd>Text-based game where you stay over at your friends' house
-
-</dl>
-
+<a href="https://ztul.itch.io/the-uncle-who-works-for-nintendo">The Uncle who works for Nintendo</a>
+: Text-based game where you stay over at your friends' house
 
 ### Incremental
-<dl>
 
-<dt><a href="https://adarkroom.doublespeakgames.com/">A Dark Room</a> 
-<dd>Kindle a fire and launch a spaceship
+<a href="https://adarkroom.doublespeakgames.com/">A Dark Room</a> 
+: Kindle a fire and launch a spaceship
 
-<dt><a href="https://orteil.dashnet.org/cookieclicker">Cookie Clicker</a> 
-<dd>The original incremental. Bake cookies. Also <a href="https://store.steampowered.com/app/1454400/Cookie_Clicker/">on Steam</a>, but the browser and Steam version are the exact same game
+<a href="https://orteil.dashnet.org/cookieclicker">Cookie Clicker</a> 
+: The original incremental. Bake cookies. Also <a href="https://store.steampowered.com/app/1454400/Cookie_Clicker/">on Steam</a>, but the browser and Steam version are the exact same game
 
-<dt><a href="https://www.swarmsim.com">Swarm Simulator</a> 
-<dd>A minimalist game where you manage a swarm of bees
+<a href="https://www.swarmsim.com">Swarm Simulator</a> 
+: A minimalist game where you manage a swarm of bees
 
-<dt><a href="https://www.decisionproblem.com/paperclips/">Universal Paperclips</a> (not mobile compatible)
-<dd>Make paperclips. 
-
-</dl>
-
+<a href="https://www.decisionproblem.com/paperclips/">Universal Paperclips</a> (not mobile compatible)
+: Make paperclips. 
 
 
 ### Game lists and compilations
-<dl>
-<dt><a href="https://rentry.co/tumblr-webgames">Browser Games, Interactive Fiction, Tools & More </a>
-<dd>Originally a series of Tumblr posts, now a Rentry list of fun browser stuff.
 
-<dt><a href="https://flashpointarchive.org">Flashpoint Archive</a>
-<dd>Not browser based, but I felt like I couldn't not include this. It's an archive of hundreds of thousands of Flash games.
+<a href="https://rentry.co/tumblr-webgames">Browser Games, Interactive Fiction, Tools & More </a>
+: Originally a series of Tumblr posts, now a Rentry list of fun browser stuff.
 
-<dt><a href="https://jamesland.org/">Jamesland</a> (limited mobile compatibility; only a few games available)
-<dd>Old flash games, preserved.
+<a href="https://flashpointarchive.org">Flashpoint Archive</a>
+: Not browser based, but I felt like I couldn't not include this. It's an archive of hundreds of thousands of Flash games.
 
-<dt><a href="https://itch.io/games/free/platform-web">Sorting itch.io by free browser games</a>
+<a href="https://jamesland.org/">Jamesland</a> (limited mobile compatibility; only a few games available)
+: Old flash games, preserved.
 
-<dt><a href="https://neal.fun">neal.fun</a>
-<dd>Various things created by Neal Agarwal of Absurd Trolley Problems, The Password Game, etc. fame
+<a href="https://itch.io/games/free/platform-web">Sorting itch.io by free browser games</a>
 
-<dt><a href="https://ncase.me">ncase.me</a>
-<dd>Educational, fun interactive articles that are easy to understand. <br>Also see <a href="https://explorabl.es/">Explorable Explorations</a> for similar articles (curated by Nicky Case) <br>and <a href="https://pudding.cool/">The Pudding</a> (interactive articles, like <a href="https://pudding.cool/2018/04/birthday-paradox/">The Birthday Paradox</a>)
+<a href="https://neal.fun">neal.fun</a>
+: Various things created by Neal Agarwal of Absurd Trolley Problems, The Password Game, etc. fame
 
-<dt><a href="https://theuselessweb.com">The Useless Web</a> 
-<dd>Classic time-waster
+<a href="https://ncase.me">ncase.me</a>
+: Educational, fun interactive articles that are easy to understand. <br>Also see <a href="https://explorabl.es/">Explorable Explorations</a> for similar articles (curated by Nicky Case) <br>and <a href="https://pudding.cool/">The Pudding</a> (interactive articles, like <a href="https://pudding.cool/2018/04/birthday-paradox/">The Birthday Paradox</a>)
 
-</dl>
+<a href="https://theuselessweb.com">The Useless Web</a> 
+: Classic time-waster
+
+
 
 ### Music
-<dl>
 
-<dt> <a href="https://sdaw.neocities.org">sdaw</a> (not mobile compatible)
-<dd> Monochromatic digital audio workstation. 
 
-<dt> <a href="https://klatts.ch/play/">Klattsch</a> 
-<dd> Primitive voice synthesizer. Browser version is already quite robust but <a href="https://crashunited.itch.io/klattsch">full version</a> can be bought on itch.io
+ <a href="https://sdaw.neocities.org">sdaw</a> (not mobile compatible)
+:  Monochromatic digital audio workstation. 
 
-<dt> <a href="https://thirtydollar.website/">Thirty Dollar Website</a> 
-<dd> Create music from memes
+ <a href="https://klatts.ch/play/">Klattsch</a> 
+:  Primitive voice synthesizer. Browser version is already quite robust but <a href="https://crashunited.itch.io/klattsch">full version</a> can be bought on itch.io
 
-<dt> <a href="https://incredibox.com/demo">Incredibox Demo</a> 
-<dd>Dress-up beatboxing game
+ <a href="https://thirtydollar.website/">Thirty Dollar Website</a> 
+:  Create music from memes
 
-</dl>
+ <a href="https://incredibox.com/demo">Incredibox Demo</a> 
+: Dress-up beatboxing game
+
+
 
 ### Roguelikes
-<dl>
 
-<dt><a href="https://purplemosscollectors.itch.io/dndg">Dungeons and Degenerate Gamblers</a> (technically works on mobile, but don't recommend)
-<dd>Extensive demo of <a href="https://store.steampowered.com/app/2400510/Dungeons__Degenerate_Gamblers/">the full game</a>.
 
-<dt><a href="https://poncle.itch.io/vampire-survivors">Vampire Survivors</a>
-<dd>Extensive demo of <a href="https://store.steampowered.com/app/1794680/Vampire_Survivors/">the full game</a>
+<a href="https://purplemosscollectors.itch.io/dndg">Dungeons and Degenerate Gamblers</a> (technically works on mobile, but don't recommend)
+: Extensive demo of <a href="https://store.steampowered.com/app/2400510/Dungeons__Degenerate_Gamblers/">the full game</a>.
 
-</dl>
+<a href="https://poncle.itch.io/vampire-survivors">Vampire Survivors</a>
+: Extensive demo of <a href="https://store.steampowered.com/app/1794680/Vampire_Survivors/">the full game</a>
+
+
 
 ### Wordle-likes
 Games that change their answer every day and end in "-le"
-<dl>
 
-<dt><a href="https://globle-game.com">Globle</a> 
-<dd>Guess a country and it'll show how far away your guess is from the mystery country
 
-<dt><a href="https://murdle.com/">Murdle</a> 
-<dd>Solve a logic grid puzzle with a murder mystery flavor. Also: a daily cryptogram
+<a href="https://globle-game.com">Globle</a> 
+: Guess a country and it'll show how far away your guess is from the mystery country
 
-<dt><a href="https://semantle.com">Semantle</a> 
-<dd>Instead of trying to guess based on how far the letters are, you guess based on how far the meaning is
+<a href="https://murdle.com/">Murdle</a> 
+: Solve a logic grid puzzle with a murder mystery flavor. Also: a daily cryptogram
 
-</dl>
+<a href="https://semantle.com">Semantle</a> 
+: Instead of trying to guess based on how far the letters are, you guess based on how far the meaning is
+
+
 
 ### Visual Novels
-<dl>
 
-<dt><a href="https://vgperson.com/games/yourturntodie.htm">Your Turn to Die</a>
-<dd>It's a death game (by majority). 
 
-<dt><a href="https://novelgame.jp/">Novel Game Collection</a> (in Japanese) 
-<dd>Website where people can upload their own visual novels. Works with popup dictionaries like Yomitan and rikaikun
+<a href="https://vgperson.com/games/yourturntodie.htm">Your Turn to Die</a>
+: It's a death game (by majority). 
 
-</dl>
+<a href="https://novelgame.jp/">Novel Game Collection</a> (in Japanese) 
+: Website where people can upload their own visual novels. Works with popup dictionaries like Yomitan and rikaikun
+
+
 
 ### Misc
-<dl>
-
-<dt><a href="https://thomaswc.com/2025.html">2025</a>
-<dd>Sort 2025 things into 45 categories of 45
-
-<dt><a href="https://28awesomebugs.org/">28 Awesome Bugs</a>
-<dd>Fun bug-themed enrichment activities
-
-<dt><a href="https://www.coderelay.io/fontemon.html#player">Fontemon</a>
-<dd>The World's First Video Game in a Font. Pokemon fan game
-
-<dt><a href="https://littlealchemy.com/">Little Alchemy</a>
-<dd>Merge elements to make more elements
-
-<dt><a href="https://littlealchemy2.com/">Little Alchemy 2</a>
-<dd>The sequel to Little Alchemy. Merge more elements to make even more elements
-
-<dt><a href="https://science.nasa.gov/apod/">NASA Astro Pix</a>
-<dd>Daily astronomy photos/videos
-
-<dt><a href="https://nationstates.net">Nation States</a>
-<dd>Manage your own nation
-
-<dt><a href="https://microfictiongames.neocities.org/">Micro Fiction Game Jam</a></dd>
-<dd>A jam where people try to design a game in 280 characters (or less), fitting a certain theme. 
-
-<dt><a href="https://direkris.itch.io/you-are-jeff-bezos">You are Jeff Bezos</a>
-<dd>Text-based roleplaying game where you pretend to be Jeff Bezos and spend all his money
 
 
-</dl>
+<a href="https://thomaswc.com/2025.html">2025</a>
+: Sort 2025 things into 45 categories of 45
+
+<a href="https://28awesomebugs.org/">28 Awesome Bugs</a>
+: Fun bug-themed enrichment activities
+
+<a href="https://www.coderelay.io/fontemon.html#player">Fontemon</a>
+: The World's First Video Game in a Font. Pokemon fan game
+
+<a href="https://littlealchemy.com/">Little Alchemy</a>
+: Merge elements to make more elements
+
+<a href="https://littlealchemy2.com/">Little Alchemy 2</a>
+: The sequel to Little Alchemy. Merge more elements to make even more elements
+
+<a href="https://science.nasa.gov/apod/">NASA Astro Pix</a>
+: Daily astronomy photos/videos
+
+<a href="https://nationstates.net">Nation States</a>
+: Manage your own nation
+
+<a href="https://microfictiongames.neocities.org/">Micro Fiction Game Jam</a></dd>
+: A jam where people try to design a game in 280 characters (or less), fitting a certain theme. 
+
+<a href="https://direkris.itch.io/you-are-jeff-bezos">You are Jeff Bezos</a>
+: Text-based roleplaying game where you pretend to be Jeff Bezos and spend all his money
+
+
+
 
 
 ## Generative artificial intelligence
-<dl>
 
-<dt><a href="https://baccyflap.com/res/robots/">Bot-proofing your website</a>
-<dd>A guide on how to stop (some) AI bots from scraping your website — with a robust robots.txt file!
 
-<dt><a href="https://www.scientificamerican.com/article/chatgpt-and-gemini-ai-have-uniquely-different-writing-styles/">Each AI Chatbot Has Its Own Distinctive Writing Style—Just as Humans Do</a>
-<dd>An article about chatbot idiolects. Also see "<a href="https://arxiv.org/abs/2502.12150v2">Idiosyncrasies in Large Language Models</a>," a paper diving deeper into the topic.
+<a href="https://baccyflap.com/res/robots/">Bot-proofing your website</a>
+: A guide on how to stop (some) AI bots from scraping your website — with a robust robots.txt file!
 
-<dt><a href="https://libraryfreedom.org/resources/">Library Freedom's Free Resources</a>
-<dd>Resource list. Includes AI critical resources, including how to avoid AI
+<a href="https://www.scientificamerican.com/article/chatgpt-and-gemini-ai-have-uniquely-different-writing-styles/">Each AI Chatbot Has Its Own Distinctive Writing Style—Just as Humans Do</a>
+: An article about chatbot idiolects. Also see "<a href="https://arxiv.org/abs/2502.12150v2">Idiosyncrasies in Large Language Models</a>," a paper diving deeper into the topic.
 
-<dt><a href="https://www.librarian.net/NoToAI/">How to disable or avoid intrusive AI</a>
-<dd>Guide on disabiling and avoiding AI in your browser and general internet life
+<a href="https://libraryfreedom.org/resources/">Library Freedom's Free Resources</a>
+: Resource list. Includes AI critical resources, including how to avoid AI
 
-<dt><a href="https://www.llrx.com/2025/12/how-to-spot-ai-hallucinations-like-a-reference-librarian/">How to Spot AI Hallucinations Like a Reference Librarian</a>
-<dd>Guide on spotting when AI hallucinates references
+<a href="https://www.librarian.net/NoToAI/">How to disable or avoid intrusive AI</a>
+: Guide on disabiling and avoiding AI in your browser and general internet life
 
-<dt><a href="https://archive.org/details/fandom-has-a-hidden-generative-ai-problem-1">Fandom has a hidden Generative AI Problem</a>
-<dd>An easy way to tell if writing was generated by Claude. Also see <a href="https://x.com/heatedrivalryai/status/2071719219960426605">original thread on Twitter</a>
+<a href="https://www.llrx.com/2025/12/how-to-spot-ai-hallucinations-like-a-reference-librarian/">How to Spot AI Hallucinations Like a Reference Librarian</a>
+: Guide on spotting when AI hallucinates references
 
-<dt><a href="https://synthid.com/">SynthID Detector</a>
-<dd>Upload a file, and this will tell you if the file has a SynthID. A SynthID is an invisible AI watermark. Supports NVDIA, OpenAI, Google, and Kakao.
+<a href="https://archive.org/details/fandom-has-a-hidden-generative-ai-problem-1">Fandom has a hidden Generative AI Problem</a>
+: An easy way to tell if writing was generated by Claude. Also see <a href="https://x.com/heatedrivalryai/status/2071719219960426605">original thread on Twitter</a>
 
-<dt><a href="https://en.wikipedia.org/wiki/Wikipedia:Signs_of_AI_writing">Wikipedia: Signs of AI writing</a>
-<dd>Wikipedians lay out some features of "writing" generated with artificial intelligence. Mainly focused on Wikipedia-specific signs but can be used more generally.
+<a href="https://synthid.com/">SynthID Detector</a>
+: Upload a file, and this will tell you if the file has a SynthID. A SynthID is an invisible AI watermark. Supports NVDIA, OpenAI, Google, and Kakao.
 
-</dl>
+<a href="https://en.wikipedia.org/wiki/Wikipedia:Signs_of_AI_writing">Wikipedia: Signs of AI writing</a>
+: Wikipedians lay out some features of "writing" generated with artificial intelligence. Mainly focused on Wikipedia-specific signs but can be used more generally.
+
+
 
 ## Straight up just my bookmarks
-<dl>
 
 
 
-<dt><a href="https://p2r3.github.io/convert/">Convert to it!</a>
-<dd>Convert a file to any other file
+
+<a href="https://p2r3.github.io/convert/">Convert to it!</a>
+: Convert a file to any other file
 
 
-<dt><a href="https://wiki.07th-mod.com/Higurashi/Higurashi-Getting-started/">Higurashi 07th mod</a>
-<dd>Meant to improve the Higurashi experience
+<a href="https://wiki.07th-mod.com/Higurashi/Higurashi-Getting-started/">Higurashi 07th mod</a>
+: Meant to improve the Higurashi experience
 
-<dt><a href="https://www.ncbytrain.org/tickets/Pages/default.aspx">NC By Train</a>
-<dd>North Carolina's passenger train website. I've been on here three times (twice from Salisbury to Raleigh and once from Salisbury to Greensboro)
+<a href="https://www.ncbytrain.org/tickets/Pages/default.aspx">NC By Train</a>
+: North Carolina's passenger train website. I've been on here three times (twice from Salisbury to Raleigh and once from Salisbury to Greensboro)
 
-<dt><a href="https://www.pricecharting.com/trading-cards">Trading Card Price Charting</a>
+[Trading Card Price Charting](https://www.pricecharting.com/trading-cards)
+: Trading cards really gets serious, and with this tool you can tell how serious it gets.
 
 
-</dl>
 
 ## Utility
-<dl>
 
-<dt><a href="https://greasyfork.org/en/scripts/23772-absolute-enable-right-click-copy">Absolute Enable Right Click & Copy</a> 
-<dd>Some websites will bring up their own menu when you try to right-click; here's how to bring back the normal menu. This also lets you copy text if that function is disabled. 
 
-<dt><a href="https://dithermark.com/">Dither Mark</a>
-<dd>Pixel ditherer
+<a href="https://greasyfork.org/en/scripts/23772-absolute-enable-right-click-copy">Absolute Enable Right Click & Copy</a> 
+: Some websites will bring up their own menu when you try to right-click; here's how to bring back the normal menu. This also lets you copy text if that function is disabled. 
 
-<dt><a href="https://doodad.dev/dither-me-this/">Dither Me This</a>
-<dd>Another pixel ditherer.
+<a href="https://dithermark.com/">Dither Mark</a>
+: Pixel ditherer
 
-<dt><a href="https://drawabox.com/">Draw a Box</a>
-<dd>Beginner's drawing course
+<a href="https://doodad.dev/dither-me-this/">Dither Me This</a>
+: Another pixel ditherer.
 
-<dt><a href="https://jpeg.wavebeem.com/">JPEG Zone</a>
-<dd>Deep fried JPEG generator
+<a href="https://drawabox.com/">Draw a Box</a>
+: Beginner's drawing course
 
-<dt><a href="https://squoosh.app/">Squoosh</a>
-<dd>Image compressor
-</dl>
+<a href="https://jpeg.wavebeem.com/">JPEG Zone</a>
+: Deep fried JPEG generator
+
+[SponsorBlock](https://sponsor.ajay.app/)
+: Skips sponsored sections in YouTube videos. Never hear about sponsors ever again. I've used this for so long I don't even know about the newer sponsors.
+
+<a href="https://squoosh.app/">Squoosh</a>
+: Image compressor
+
+[uBlock Origin](https://addons.mozilla.org/en-US/firefox/addon/ublock-origin/)
+: The best ad-blocker. A must-have if you have Firefox! And if you don't use Firefox, switch to it so you can use uBlock!
 
 ## Misc
-<dl>
 
-<dt><a href="https://www.sbnation.com/a/17776-football"> 17776 - What football will look like in the future</a>
-<dd>In the year 17776, will football still be played? What will it look like? And who will be watching? A great speculative fiction story. Don't worry, you don't need to understand football to enjoy this!
 
-<dt><a href="https://genderdysphoria.fyi/en/">That's Gender Dysphoria, FYI / The Gender Dysphoria Bible</a>
-<dd>An in-depth look into gender dysphoria. 
+<a href="https://www.sbnation.com/a/17776-football"> 17776 - What football will look like in the future</a>
+: In the year 17776, will football still be played? What will it look like? And who will be watching? A great speculative fiction story. Don't worry, you don't need to understand football to enjoy this!
 
-</dl>
+<a href="https://genderdysphoria.fyi/en/">That's Gender Dysphoria, FYI / The Gender Dysphoria Bible</a>
+: An in-depth look into gender dysphoria. 
+

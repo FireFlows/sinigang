@@ -6,11 +6,12 @@
 	<description>sitely matters</description>
     <link>https://sinigang.neocities.org/</link>
     <language>en-US</language>
-    <lastBuildDate>Mon, 07 Dec 2026 00:52:00 -0500</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 10:00:00 -0500</lastBuildDate>
     <docs>https://www.rssboard.org/rss-specification</docs>
 	<item>
-	<pubDate> Fri, Dec 11 2026 12:00:00 -0500 </pubDate>
+	<pubDate>Fri, 11 Dec 2026 10:00:00 -0500</pubDate>
 	<title>December 11, 2026</title>
+	<link>https://sinigang.neocities.org</link>
 	<description>
 	&lt;p> I've updated a ton of stuff. This isn't all of it because I forget things pretty easily, but:
 	&lt;li> slight revamp of /index
@@ -28,8 +29,9 @@
 	</description>
 	</item>
 	<item>
-	<pubDate>Thu, Dec 10 2026 12:00:00 -0500</pubDate>
+	<pubDate>Thu, 10 Dec 2026 12:00:00 -0500</pubDate>
 	<title>December 10, 2026</title>
+	<link>https://sinigang.neocities.org</link>
 	<description>
 	&lt;li> added webring &lt;/li>
 	&lt;li>boosted contrast on green and blue test &lt;/li>

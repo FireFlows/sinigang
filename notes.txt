@@ -93,3 +93,8 @@ https://petrapixel.neocities.org/contest
 O__O
 
 https://www.tumblr.com/minothtime/785249906716803072/linguistic-games-a-non-comprehensive-list
+
+https://www.npmjs.com/search?q=keywords:markdown-it-plugin
+https://www.11ty.dev/docs/languages/markdown/
+https://craigofnz.github.io/posts/2023/extending-eleventy-markdown/
+https://mauhs.neocities.org/blog/posts/i-have-footnotes-now-and-im-unstoppable

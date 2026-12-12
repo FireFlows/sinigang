@@ -8,7 +8,7 @@ date: git Last Modified
 
 * 19 years old (April 30th, 2007)
 * they/them
-* from USA, North Carolina <span class="showmobile">([time right now](https://time.is/ET))</span>
+* from USA, North Carolina
 * [autistic ADHDer](/posts/disability)
 * mixed Filipino/white
 * speaks English, <span lang="ja">少し日本語</span>, <span lang="zh">和一点中文</span>
@@ -68,8 +68,6 @@ I like these but a bit less
 * **Web browser**: Firefox
 * **Word processor**: Ellipsus
 
-
-
 <!--
 make a table?
 -->
@@ -79,7 +77,7 @@ make a table?
 ### Colophon
 Built with [Eleventy](https://www.11ty.dev/) (and LOVE) using VSCode on a 1920 x 1200 display. 
 
-The favicon is [Toss Face's rabbit face emoji](https://emojipedia.org/toss-face/1.6/rabbit-face). The header font is Inter; the body font is whatever your default sans-serif typeface is.
+The favicon is [Toss Face's rabbit face emoji](https://emojipedia.org/toss-face/1.6/rabbit-face).
 
 ### Design
 

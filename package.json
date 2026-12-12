@@ -12,5 +12,10 @@
 	"license": "ISC",
 	"devDependencies": {
 		"@11ty/eleventy": "^3.1.8"
+	},
+	"dependencies": {
+		"markdown-it-attrs": "^5.0.1",
+		"markdown-it-deflist": "^4.0.0",
+		"markdown-it-footnote": "^4.0.0"
 	}
 }
