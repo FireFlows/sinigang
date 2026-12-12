@@ -19,7 +19,6 @@ read more about me in [/about](/about), find out what I'm doing [/now](/now), or
 * responsive and [accessible](posts/accessibility)
 * [completely AI-free](posts/ai)
 * has *some* swearing and suggestive themes, but nothing beyond a teen ESRB rating
-* [uses 0.14g of CO2/view](https://www.websitecarbon.com/website/sinigang-neocities-org/)
 * uses Javascript for:
   * local time display (above)
   * some [webrings](stuff)
@@ -44,12 +43,6 @@ id='player'></div>
 
 
 Plays a (randomized) song from my [playlist](https://www.youtube.com/playlist?list=PLFCCsWwB4Mxk).
-
-## Song of the whenever
-
-<iframe width="560" height="315" src="https://www.youtube.com/embed/54VQpXKK27s?si=s3bh3LzCT60WLFuR" title="YouTube video player"></iframe>
-
-I also wanted to just pick out a song I like.
 
 <script>
 // Thank you to https://squirrelz.xyz/ for letting me steal.
