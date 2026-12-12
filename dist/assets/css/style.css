@@ -8,8 +8,8 @@ Colors
     body {
     --main: #363536;
     --bg: #fafafa;
-    --aside: #ebebeb;
-    --accent:#8936d6;
+    --aside: #f3f3f3;
+    --accent:#731fe0;
     --bq:#635570;
     --green: #097B1E;
     --blue: #147094;
@@ -275,7 +275,7 @@ Responsiveness
     position:initial;
     height:fit-content;
     ul { 
-        gap: 7px;
+        gap: 8px;
         font-size:1.25rem;
         display:flex;
         align-items:center;
