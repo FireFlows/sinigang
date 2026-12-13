@@ -121,15 +121,13 @@ kanashii genjitsu choukushi dekitenai nee</i></p>
 Okay, look far away.<br>
 You can't gaze at your pitiful reality, eh?</p>
 
-<p>The font makes 視 look like 視. This is another older variant of the same kanji.</p>
+<p>The font makes 視 look like 視︀. This is another older variant of the same kanji.</p>
 
 ![Calogado points to a blurry "reality" with a pointer. Text above them shows the older variant kanji.](/assets/img/debitbit/caloreality.jpg)
 
 If you can't make out the text on the eye test, it's 現実 (*genjitsu*, reality).
 
-Dissociation from reality is another theme of this song that's shown through its lyrics, composition, and music video. Even the font is weird!
-
-The font makes 視 look like 視. This is another older variant of the same kanji.
+Dissociation from reality is another theme of this song that's shown through its lyrics, composition, and music video. Even the font is weird! 
 
 <p class="npf_color_ross">
 はーい手開いてー<br>

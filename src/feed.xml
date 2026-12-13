@@ -9,6 +9,14 @@
     <lastBuildDate>Fri, 11 Dec 2026 10:00:00 -0500</lastBuildDate>
     <docs>https://www.rssboard.org/rss-specification</docs>
 	<item>
+	<pubDate>Sun, 13 Dec 2026 08:00:00 -0500</pubDate>
+	<title>December 13, 2026</title>
+	<link>https://sinigang.neocities.org</link>
+	<description>
+	fanlisting; css corrections; fixed error in /debitbit; made it so /index displays the month, day, and year in full. miscellaneous. tried to deploy to github pages but it failed. i would really like a mirror of my site at some point tho. neocities can be weird
+	</description>
+	</item>
+	<item>
 	<pubDate>Sat, 12 Dec 2026 04:00:00 -0500</pubDate>
 	<title>December 12, 2026</title>
 	<link>https://sinigang.neocities.org</link>
