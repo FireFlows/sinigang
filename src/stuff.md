@@ -81,7 +81,7 @@ Fave Calogado variant : Yamai. This is a clique I just made up
 Fave Vocaloid Producers : d.j. xaneiro, FLAVOR FOLEY, frog96, iyowa, john, Masarada, NILFRUITS, Onuma Parsley, r-906, Sasuke Haraguchi, Satou no Kanzume, Sheeno Mirin, Yomitan Akane, ~~I made this one up too sorry~~
 
 ## Fanlistings
-[![Miku fanlisting](/assets/img/mikuv250x50.png)](https://mikufan3939.neocities.org/fanlist/home) [![UTAU fanlisting](/assets/img/utau50x50.png)](https://toonilumi.neocities.org/fanlistings/everyonesvoice)
+[![Miku fanlisting](/assets/img/mikuv250x50.png)](https://mikufan3939.neocities.org/fanlist/home) [![UTAU fanlisting](/assets/img/utau50x50.PNG)](https://toonilumi.neocities.org/fanlistings/everyonesvoice)
 
 ## Webrings
 
