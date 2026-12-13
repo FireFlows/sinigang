@@ -6,10 +6,10 @@ Colors
 */
 @media (prefers-color-scheme: light) {
     body {
-    --main: #363536;
+    --main: #342E38;
     --bg: #fafafa;
     --aside: #f3f3f3;
-    --accent:#731fe0;
+    --accent:#7C4BBB;
     --bq:#635570;
     --green: #097B1E;
     --blue: #147094;
@@ -20,7 +20,7 @@ Colors
     --main:#f6f2f9;
     --bg: #18151b;
     --aside: #211c24;
-    --accent:#A783FC;
+    --accent:#ba71f5;
     --bq: #aea2b6;
     --green: #17CF45;
     --blue: #2BAFE3;
