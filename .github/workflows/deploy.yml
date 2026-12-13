@@ -16,6 +16,14 @@ jobs:
 
     steps:
     - uses: actions/checkout@v4
+
+    - name: Deploy
+      uses: peaceiris/actions-gh-pages@v3.8.0
+      with:
+        github_token: ${{ secrets.GITHUB_TOKEN }}
+        publish_dir: dist
+        publish_branch: gh-pages
+    
     - name: Deploy to neocities
       uses: bcomnes/deploy-to-neocities@v3
       with:
@@ -24,3 +32,4 @@ jobs:
         neocities_supporter: true 
         preview_before_deploy: false
         dist_dir: dist
+
