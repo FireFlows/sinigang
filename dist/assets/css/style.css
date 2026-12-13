@@ -191,7 +191,7 @@ aside {
     max-width:230px;
     position: sticky;
     text-align:center;
-    top:5rem;
+    top:4rem;
     background-color: var(--aside);
 } 
 nav {    

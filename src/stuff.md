@@ -37,10 +37,9 @@ After popular demand ~~like one person asked me a few months ago~~, I finally cr
 
 ### Stamps
 
-![TBH creature](/assets/img/stamp/IMG_3786.PNG)
+![TBH creature](/assets/img/stamp/IMG_3786.PNG) ![Warning: this may have yaoi](/assets/img/stamp/mayhaveyaoi.png) ![Ace Attorney: based on gay manga](/assets/img/stamp/basedonwhat.png)
 
 <details><summary>GIFs</summary>
-
 <img src="/assets/img/gif/holidaystamp1.gif" alt="Never let anyone defeat you">
 <img src="/assets/img/gif/holidaystamp3.gif" alt="I love you!!">
 <img src="/assets/img/gif/holidaystamp6.gif" alt="Do good every day">
@@ -81,8 +80,8 @@ Fave Calogado variant : Yamai. This is a clique I just made up
 
 Fave Vocaloid Producers : d.j. xaneiro, FLAVOR FOLEY, frog96, iyowa, john, Masarada, NILFRUITS, Onuma Parsley, r-906, Sasuke Haraguchi, Satou no Kanzume, Sheeno Mirin, Yomitan Akane, ~~I made this one up too sorry~~
 
-## Fanlisting
-[![Miku fanlisting](/assets/img/mikuv250x50.png)](https://mikufan3939.neocities.org/fanlist/home)
+## Fanlistings
+[![Miku fanlisting](/assets/img/mikuv250x50.png)](https://mikufan3939.neocities.org/fanlist/home) [![UTAU fanlisting](/assets/img/utau50x50.png)](https://toonilumi.neocities.org/fanlistings/everyonesvoice)
 
 ## Webrings
 
@@ -95,14 +94,7 @@ Fave Vocaloid Producers : d.j. xaneiro, FLAVOR FOLEY, frog96, iyowa, john, Masar
 
 <a href="https://hotlinewebring.club/sinigang/previous"><</a> <a href="https://hotlinewebring.club/">Hotline Webring</a> <a href="https://hotlinewebring.club/sinigang/next">></a>
 
-<div id="palestinering">
-    <p style="margin: 8px 0;">Websites for a Free Palestine 🍉</p>
-    <div style="display: flex; gap: 8px;">
-        <a href="https://catboo.leprd.space/webring/redirect.php?prv&s=ksn">prev</a>
-        <a href="https://websitesforpalestine.neocities.org/" target="_blank">index</a>
-        <a href="https://catboo.leprd.space/webring/redirect.php?nxt&s=ksn">next</a>
-    </div>
-</div>
+[<](https://catboo.leprd.space/webring/redirect.php?prv&s=ksn) [Websites for a Free Palestine 🍉](https://websitesforpalestine.neocities.org/) [>](https://catboo.leprd.space/webring/redirect.php?nxt&s=ksn)
 
 <br><br>
 

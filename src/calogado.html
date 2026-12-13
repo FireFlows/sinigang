@@ -22,7 +22,7 @@ body {
 /* ------- Sections ------- */
 
 section {
-  padding: calc(6em + 5vw) 5vw 100vw 5vw;  /* ! Everything below is needed ! */
+  padding: calc(6em + 5vw) 5vw 1000vw 5vw;  /* ! Everything below is needed ! */
   display: none;
   position: absolute;
   top: 0;
@@ -108,6 +108,30 @@ a:hover {
 }
 
 main {line-height:1.6;}
+label {
+  cursor: pointer;
+  vertical-align: super;
+  line-height: 1;
+  font-size: .75em;
+  padding-left: .1em;
+}
+
+label:hover {
+  color: var(--highlight);
+}
+
+label:before {content:"[";}
+label:after {content:"]";}
+
+label + input,
+label + input + small {
+  display: none;
+}
+
+input:checked + small {
+  display: block;
+  padding: .8em 0 1em 2.5vw;;
+}
 
 </style>
 </head>
@@ -120,7 +144,7 @@ main {line-height:1.6;}
       <nav>
         <a href="#home">Home</a>
         <a href="#gallery">Gallery</a>
-        <a href="#etc">Et cetera</a>
+        <a href="#covers">Covers</a>
         <a href="/">back to main</a>
       </nav>
     </header>
@@ -129,7 +153,20 @@ main {line-height:1.6;}
 <p> It's the Calogado Zone of my website. Or, as I like to call it, the Calzone. IDRK what to put here but I needed to put more Caloslop on my website. <strong>Work in progress.</strong></p>
 
 <h2>Who?</h2>
-<p><a href="https://avogado6.wixsite.com/calogado/calogado-001">Calogado</a> is an UTAU created by avogado6 who I've been obsessed with for way too long. All I can think about is Calogado all day. Please help!</p>
+<p><a href="https://avogado6.wixsite.com/calogado/calogado-001">Calogado</a> is an UTAU created and voiced by avogado6.</p>
+
+<p>I was first introduced to Calogado in mid-March 2026, when avogado6 began posting WIPs of Ongentoro. I was immediately obsessed with the stalker character, Calogado. My favorite characters are weird creepy stalkers, and I love shipping them with their stalkee. (in this case, Mayoi Heki. I'm a serious caloheki<label for="fn1">1</label><input type="checkbox" id="fn1"><small>
+       I use "caloheki" but I don't care about ship dynamics, so it could be "hekicalo" just as easily.
+                    
+          </small> fan.)</p>
+          
+<p>When Ongentoro finally released on Niconico Douga, I listened to it over 400 times and was completely entranced by the music video. I was so inspired by the song that I created my own UTAU.</p>
+
+<p>My personal favorite version of Calogado is Calogado (Yamai), because I love nurse outfits and characters whose eye is covered by their hair.</p>
+
+<p>I imagine Calogado to be yandere.</p>
+
+<p>Fun fact: me and Calogado share a very similar height and weight. Remembering this makes me so happy. I'm so happy to look similar to my idol! (????)</p>
 
 <h2>To-do</h2>
 <ul>
@@ -144,7 +181,7 @@ main {line-height:1.6;}
 
 <h2>Credits</h2>
 
-<p>This part of my website is a single HTML file (including the CSS!), and it was created using code from <a href="https://john-doe.neocities.org/#home">John Doe's page</a>.</p>
+<p>This part of my website is a single HTML file (including the CSS!), and it was created using code from <a href="https://john-doe.neocities.org/#home">John Doe's page</a>. Unlike most of my pages which were built with Eleventy, I've hand-coded everything here.</p>
 
 <p>I used <a href="https://kalechips.net/projects/snippets/grid">Kalechips' grid image gallery</a> for the gallery page.</p>
 
@@ -179,8 +216,8 @@ main {line-height:1.6;}
 
 </section>
 
-<section id="etc">
-<h2> video</h2>
+<section id="covers">
+<h2>Covers</h2>
 <p>A while ago, I did an Ongentoro parody of DebitBit. Maybe that makes no sense but hopefully it will once you watch this video:</p>
 <video width="600" controls>
   <source src="/assets/mp4/ongentoroparo.mp4" type="video/mp4">
@@ -200,8 +237,6 @@ main {line-height:1.6;}
 
 <p><a href="https://youtu.be/vKVlibTh4HM">cover of gunpey by satou no kanzume feat. calogado and mayoi heki</a></p>
 
-<h2>fun fact</h2>
-<p> me and calogado...have a very similar height and weight... it makes me happy to remember this...</p>
 </section>
 </main>
 </body>
