@@ -224,7 +224,10 @@ footer {
 .showmobile {
     display:none;
 }
-
+.container {
+    display: flex;
+    flex-wrap:wrap;
+}
 iframe {max-width:100%;max-height:100%;}
 /* status.cafe */
 
@@ -303,6 +306,7 @@ Responsiveness
     /*phone sizes and such*/
     body {
         font-size:16.5px;
+        line-height:25px;
     }
     button{font-size:90%;}
     main {margin:1rem;}
