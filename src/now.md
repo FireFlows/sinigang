@@ -14,7 +14,6 @@ My new ADHD medication, Strattera, hasn't done anything to me yet, but apparentl
 
 I'm still on copious amounts of hopeium.
 
-
 ## Archives
 
 <details><summary>December 2026</summary>
