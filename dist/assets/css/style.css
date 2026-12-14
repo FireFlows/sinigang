@@ -183,16 +183,16 @@ strong,b{ color:var(--accent)}
 aside {
     margin-left:1.75rem;
     img {
-        max-height:220px;
-        max-width:220px;
+        max-height:200px;
+        max-width:200px;
         border:5px solid var(--aside);
     }
-    height: 572px;
+    height: 550px;
     grid-area: aside;
-    max-width:230px;
+    max-width:210px;
     position: sticky;
     text-align:center;
-    top:4rem;
+    top:3.5rem;
     background-color: var(--aside);
 } 
 nav {    
@@ -250,7 +250,7 @@ Responsiveness
         margin-left:10.5rem;
     }
     main {
-        margin-left:2rem;
+        margin-left:1rem;
     }
     aside {margin-left: .8rem;}
     body {margin-right:4rem;}

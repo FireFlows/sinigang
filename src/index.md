@@ -46,7 +46,7 @@ Plays a (randomized) song from my [playlist](https://www.youtube.com/playlist?li
 
 ## Song of the whenever
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/54VQpXKK27s?si=s3bh3LzCT60WLFuR" title="YouTube video player"></iframe>
+<iframe loading="lazy" width="560" height="315" src="https://www.youtube.com/embed/54VQpXKK27s?si=s3bh3LzCT60WLFuR" title="YouTube video player"></iframe>
 
 I also wanted to just pick out a song I like.
 
