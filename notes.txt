@@ -26,6 +26,7 @@ Thanks for viewing
 * improve /index page
 * post: why you shouldn't pay for a premade layout (or a custom layou tin general)
 * add avatar to /calogado
+* mirror site to github pages
 
 https://aishagpt.love/ I want to add something like This
 https://nomnomnami.com/ask/ or this

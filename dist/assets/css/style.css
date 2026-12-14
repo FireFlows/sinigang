@@ -65,6 +65,7 @@ header{
     background-color: var(--bg);
     text-align:right;
     padding:1.25rem;
+    font-family:Inter;
 }
 body{
     margin-right:15rem;
