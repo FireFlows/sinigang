@@ -125,6 +125,8 @@ The content of this site is under [CC-BY-SA](https://creativecommons.org/license
 ### Origins
 I made this website on August 18, 2020 for reasons that are beyond me. I left it alone for six years, and then picked it back up in February of 2026 because I was bored and wanted a space away from social media. I abandoned it for a few more months and came back again in July 2026, so I could host my UTAU here.
 
+Then I left it alone for a few more months and came back again. Hi.
+
 ### Sinigang?
 It's a popular Filipino soup. It's pretty sour. A lot of people tend to name themselves after food, so I wanted to try that too.
 
