@@ -4,7 +4,7 @@ layout: "main.html"
 date: git Last Modified
 ---
 {% for post in collections.postsFolder %}
-<p><a style="font-weight:600;" href="{{ post.url }}"> {{ post.data.title }}</a> 
+<p><a style="font-weight:700;font-family:Inter;" href="{{ post.url }}"> {{ post.data.title }}</a> 
   <br><span style="font-size:.95rem;"> {{ post.data.created.toLocaleString('en-US', {
     timeZone: "UTC",
 		month:"long",
