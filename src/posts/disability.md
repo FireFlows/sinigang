@@ -6,7 +6,49 @@ date: git Last Modified
 tags: 
     - personal
 ---
-I was diagnosed with ADHD and Autism in January 2026. I have listed out the DSM-5 symptoms for both ADHD and Autism and have attempted to describe how each symptom manifests for me.
+I was diagnosed with ADHD and autism in January 2026. I have listed out the DSM-5 symptoms for both ADHD and Autism and have attempted to describe how each symptom manifests for me.
+
+## ADHD
+
+My full diagnosis is attention deficit/hyperactivity disorder, predominatly inattentive presentation (F90.0). However, I also scored quite high in the hyperactive range; I'm very fidgety and impulsive.
+
+> Six or more of the following symptoms in children, and five or more in adults, excluding situations where these symptoms are better explained by another psychiatric or medical condition:  
+>   
+> * Frequently overlooks details or makes careless mistakes
+
+All the damn time. I struggled immensely with math in school, not because I'm bad at math, but because I accidentally input the wrong number and fucked up the whole equation. I'm slowly learning how to like math again but it was bad for a long time.
+
+> * Often has difficulty maintaining focus on one task or play activity
+
+I love to multitask. I particularly enjoy watching YouTube videos while I draw, do laundry, or clean.
+
+> * Often appears not to be listening when spoken to, including when there is no obvious distraction
+
+I easily get distracted by my own thoughts, and my mind wanders off to somewhere else far, far away.
+
+> * Frequently does not finish following instructions, failing to complete tasks
+
+Exactly.
+
+> * Often struggles to organise tasks and activities, to meet deadlines, and to keep belongings in order
+
+I've never met a deadline in my life.    
+
+> * Is frequently reluctant to engage in tasks which require sustained attention
+
+Unless I'm really fixated on it, I don't like doing things that take too much effort. This is why I only mask my autism by being quiet LOL because it doesn't require much effort at all to shut up.
+
+> * Frequently loses items required for tasks and activities
+
+I'm always losing things. Always.
+
+> * Is frequently easily distracted by extraneous stimuli, including thoughts in adults and older teenagers
+    
+My thoughts are very distratcting! I swear I have literally done the "oh look a squirrel" thing before, too.
+
+> * Often forgets daily activities, or is forgetful while completing them.
+
+I need to be reminded so many times to do things and even then I still probably won't do it
 
 ## Autism
 
@@ -56,51 +98,8 @@ I cannot socialize or talk to people at all. I had a job for three months but it
 
 I don't have an ID — I'm specifically diagnosed without an intellectual impairment, and I never had a global developmental delay.
 
-## ADHD
-
-My full diagnosis is attention deficit/hyperactivity disorder, predominatly inattentive presentation (F90.0). However, I also scored quite high in the hyperactive range; I'm very fidgety and impulsive.
-
-> Six or more of the following symptoms in children, and five or more in adults, excluding situations where these symptoms are better explained by another psychiatric or medical condition:  
->   
-> * Frequently overlooks details or makes careless mistakes
-
-All the damn time. I struggled immensely with math in school, not because I'm bad at math, but because I accidentally input the wrong number and fucked up the whole equation. I'm slowly learning how to like math again but it was bad for a long time.
-
-> * Often has difficulty maintaining focus on one task or play activity
-
-I love to multitask. I particularly enjoy watching YouTube videos while I draw, do laundry, or clean.
-
-> * Often appears not to be listening when spoken to, including when there is no obvious distraction
-
-I easily get distracted by my own thoughts, and my mind wanders off to somewhere else far, far away.
-
-> * Frequently does not finish following instructions, failing to complete tasks
-
-Exactly.
-
-> * Often struggles to organise tasks and activities, to meet deadlines, and to keep belongings in order
-
-I've never met a deadline in my life.    
-
-> * Is frequently reluctant to engage in tasks which require sustained attention
-
-Unless I'm really fixated on it, I don't like doing things that take too much effort. This is why I only mask my autism by being quiet LOL because it doesn't require much effort at all to shut up.
-
-> * Frequently loses items required for tasks and activities
-
-I'm always losing things. Always.
-
-> * Is frequently easily distracted by extraneous stimuli, including thoughts in adults and older teenagers
-    
-My thoughts are very distratcting! I swear I have literally done the "oh look a squirrel" thing before, too.
-
-> * Often forgets daily activities, or is forgetful while completing them.
-
-I need to be reminded so many times to do things and even then I still probably won't do it
-
-
 ## Et cetera
-Besides ADHD and Autism,  I was also diagnosed with an adjustment disorder, but I don't count that, because adjustment disorder is a meaningless diagnosis. If you don't know what an adjustment disorder is, look it up. And you'll see how meaningless it is.
+Besides ADHD and autism,  I was also diagnosed with an adjustment disorder, but I don't count that, because adjustment disorder is a meaningless diagnosis. If you don't know what an adjustment disorder is, look it up. And you'll see how meaningless it is.
 
 ## Accomodations
 
@@ -113,4 +112,4 @@ As I've mentioned, I have **extreme difficulty** talking to people and making fr
 * **differently abled or disabled?**: Disabled
 * **should level 1 autism be split off again?**: No
 * **are autism and ADHD the same thing?**: Absolutely not
-* **should AuDHD be its own diagnosis?**: I don't think so
+* **should AuDHD be its own diagnosis?**: ~~I don't think so~~ I don't think so, but I wouldn't be surprised if a combined diagnosis thingy ended up happening.
