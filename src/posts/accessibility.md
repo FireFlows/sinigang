@@ -4,7 +4,7 @@ layout: "post.html"
 created: 2026-07-26
 date: git Last Modified
 tags: 
-    - website
+    - webmastery
 ---
 I like to browse personal websites on Neocities. But sometimes, when I click on a website, I'm shown a warning like:
 
@@ -62,3 +62,4 @@ Making your website more accessible [makes it more pleasant for *all* users](htt
 * [Ultimate Motherfucking Website — A Field Guide on Web Accessibility](https://theultimatemotherfuckingwebsite.com/)
 * [Web design crime](https://mauhs.neocities.org/blog/posts/web-design-crime)
 * [WAVE Web Accessibility Evaluation Tool](https://wave.webaim.org/)
+* [Your website needs to work on phones](https://blog.kalechips.net/post/2022-09-09-Responsiveness)

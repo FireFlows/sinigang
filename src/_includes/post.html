@@ -23,7 +23,7 @@
 {% set previousPost = collections.postsFolder | getNextCollectionItem %}
 {% set nextPost = collections.postsFolder | getPreviousCollectionItem %}
 {% if previousPost or nextPost %}
-  <nav aria-label="pagination" style="text-align:center;">
+  <div aria-label="pagination" style="text-align:center;">
     {% if previousPost %}
       <a href="{{ previousPost.url }}"><span aria-hidden="true">←</span> previous</a>
     {% endif %}
@@ -31,6 +31,6 @@
 	{% if nextPost %}
       <a href="{{ nextPost.url }}">next <span aria-hidden="true">→</span></a>
     {% endif %}
-  </nav>
+  </div>
 {% endif %}
 {% endblock %}

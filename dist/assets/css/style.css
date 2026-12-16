@@ -1,11 +1,5 @@
-/*
-Fonts
-*/
 @import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900');
 @import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+JP&display=swap');
-/*
-Colors
-*/
 * {
     scrollbar-color: var(--accent) var(--bg);
 }
@@ -13,8 +7,8 @@ Colors
     :root {
     --main: #342E38;
     --bg: #fafafa;
-    --aside: #ececec;
-    --accent:#7C4BBB;
+    --aside: #eeeeee;
+    --accent:#7541b9;
     --bq:#635570;
     --green: #097B1E;
     --blue: #147094;
@@ -73,7 +67,7 @@ header {
     padding: 1.25rem;
     font-family: Inter;
 }
-body{
+body {
     margin-right: 15rem;
     line-height: 30px;
     background-color: var(--bg);
@@ -82,9 +76,9 @@ body{
     font-size: 1.15rem;
     display: grid;
     grid-template-areas:
-        ". header header  "
-        " aside main main  "
-        " .  footer . ";
+        ". header header"
+        "aside main main"
+        "  .  footer  . ";
     grid-template-columns: 275px 60% 10%;
 }
 main {
@@ -92,13 +86,13 @@ main {
     grid-area: main;
 }
 aside {
-    margin-left:1.75rem;
     img {
         max-height: 200px;
         max-width: 200px;
         border: 5px solid var(--aside);
     }
-    height: 545px;
+    margin-left:1.75rem;
+    height: fit-content;
     grid-area: aside;
     max-width: 210px;
     position: sticky;
@@ -109,21 +103,15 @@ aside {
 nav {    
     font-weight: 700;
     font-family: Inter, sans-serif;
-    ul {
-        list-style-type: none;
-        padding: 0;
-        margin: 0;
-        background-color: var(--aside);
-    }
-    li a, li a:visited {
+    padding:0;
+    margin:0px;
+    background-color: var(--aside);
+    a, 
+    a:visited {
         display: block;
         padding: 5px;
         color: var(--main);
         text-decoration:none;
-    }
-    li a:hover, li a:visited:hover {
-    background-color: var(--bg);
-    color: var(--main);
     }
 }
 footer {
@@ -305,15 +293,14 @@ Responsiveness
   }
     aside {
         max-width: 100%;
-        position:initial;
-        height:fit-content;
-    ul { 
+        position: initial;
+        height: fit-content;
+    nav { 
         gap: 8px;
         font-size: 1.25rem;
-        display:flex;
-        align-items:center;
-        justify-content:center;
-        flex-wrap:wrap;
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
       }
     }
     header {
@@ -321,7 +308,7 @@ Responsiveness
         padding-top: .75rem;
     }
     main {
-        margin:2rem;
+        margin: 2rem;
     }
     .nomobile {
         display: none;

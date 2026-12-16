@@ -133,7 +133,7 @@ Dissociation from reality is another theme of this song that's shown through its
 はーい手開いてー<br>
 スマホと孤独を握って離さないね～</p>
 
-<p class="npf_color_ross"><i>
+<p class="npf_color_ross" lang="ja-Latn"><i>
 haai te hiraitee<br>
 sumaho to kodaku o nigitte hanasenai nee</i></p>
 
@@ -147,7 +147,7 @@ Phones make you lonely despite being made to connect people. Many people also ha
 はーい顔出してー<br>
 良いね！実家に顔出さないのにね～</p>
 
-<p class="npf_color_ross"><i>
+<p class="npf_color_ross" lang="ja-Latn"><i>
 haai kaodashitee<br>
 iine! jikka ni kaodasenai noni nee</i></p>
 
@@ -160,7 +160,7 @@ Addicts tend to withdraw from society. Their family members may also choose to g
 <p class="npf_color_ross" lang="ja">
 口内炎の数を数えて</p>
 
-<p class="npf_color_ross"><i>
+<p class="npf_color_ross" lang="ja-Latn"><i>
 kounaien no kazu o kazoete</i></p>
 
 <p class="npf_color_ross">
@@ -172,7 +172,7 @@ Count and amount both end in -ount, like how *kazu* and *kazoete* sound similar 
 カロリー　カフェイン　脂質　糖質<br>
 好きでしょう？ねえ好きでしょう？</p>
 
-<p class="npf_color_ross"><i>
+<p class="npf_color_ross" lang="ja-Latn"><i>
 karorii kafein shishitsu doushitsu<br>
 suki deshou? nee suki deshou?</i></p>
 
@@ -271,7 +271,7 @@ You're a NEET and don't spend a lot of time outside. (NEET is also one of the ta
 はーいよく聞いてー<br>
 都合の悪い報告もよく聞いて～</p>
 
-<p class="npf_color_ross"><i>
+<p class="npf_color_ross" lang="ja-Latn"><i>
 haai yoku kiitee<br>
 tsugo no warui houkoku mo yoku kiitee</i></p>
 
@@ -286,7 +286,7 @@ The first line, <span class="npf_color_ross" lang="ja">はーいよく聞いて�
 はーい考えてー<br>
 <ruby>前借<rt>前借り</rt></ruby>健康返却考えて～</p>
 
-<p class="npf_color_ross"><i>
+<p class="npf_color_ross" lang="ja-Latn"><i>
 haai kangaetee<br>
 maegari kenkou henkyaku kangaetee</i></p>
 
@@ -316,7 +316,7 @@ Health is money, your account is your life… and "debt" is death. You'll die if
 <ruby>他人<rt>人</rt></ruby>の引き出物<br>
 君の吹き出物</p>
 
-<p class="npf_color_ross"><i>
+<p class="npf_color_ross" lang="ja-Latn"><i>
 hito no hikidemono<br>
 kimi no fukidemono</i></p>
 
@@ -337,7 +337,7 @@ I touched on it previously, but this is another social isolation thing. You can'
 野菜　お魚　ぬるま湯　薬<br>
 嫌いでしょう？ねえ嫌いでしょう？</p>
 
-<p class="npf_color_ross"><i>
+<p class="npf_color_ross" lang="ja-Latn"><i>
 yasai osakana nurumayu kusuri<br>
 kirai deshou? nee kirai deshou?</i></p>
 
@@ -351,7 +351,7 @@ you hate those, right? Hey. You hate those, right?</p>
 ビタミン　ミネラル　酵素　鉄分<br>
 嫌いでしょう？ねえ嫌いでしょう？</p>
 
-<p class="npf_color_ross"><i>
+<p class="npf_color_ross"lang="ja-Latn"><i>
 bitamin mineraru kouso tetsubun<br>
 kirai deshou? nee kirai deshou?</i></p>
 
@@ -375,7 +375,7 @@ you hate those, right? Hey. You hate those, right?</p>
 掃除　洗濯　社交　身支度<br>
 嫌いでしょう？ねえ嫌いでしょう？</p>
 
-<p class="npf_color_ross"><i>
+<p class="npf_color_ross" lang="ja-Latn"><i>
 souji sentaku shakou mijitaku<br>
 kirai deshou? nee kirai deshou?</i></p>
 
@@ -388,7 +388,7 @@ you hate those, right? Hey. You hate those, right?</p>
 「バター　砂糖　醤油　マヨネーズ　塩 生クリーム　ニンニク　マーガリン」<br>
 (お好きでしょう？ねえ好きでしょう？)</p>
 
-<p class="npf_color_ross"><i>
+<p class="npf_color_ross" lang="ja-Latn"><i>
 『sasai na fusai kono kurai iika tte mioku o mioku tsuzukete』<br>
 「bataa satou shouyu mayoneezu shio namakuriimu ninniku maagarin」<br>
 (osuki deshou? nee suki deshou?)</i></p>
@@ -409,7 +409,7 @@ I will insist on the interpretation that "debt" is not monetary debt. Addictions
 「ケーキ　ピザ　コーラ　アイスクリーム　油そば　揚げ物 チーズ　焼肉」<br>
 (お好きでしょう？ねえ好きでしょう？)</p>
 
-<p class="npf_color_ross"><i>
+<p class="npf_color_ross" lang="ja-Latn"><i>
 『tsumi kasanatte fukure agatte kaesenakutte nigeru shikanakute』<br>
 「keeki piza koora aisukuriimu aburasoba agemono chiizu yakiniku」<br>
 (osuki deshou? nee suki deshou?)</i></p>
@@ -426,7 +426,7 @@ The addiction quickly becomes too much to control, and you're too deep into it (
 「散財　ギャンブル　効率　ハイエナ　強者　名誉　正義　破滅」<br>
 (お好きでしょう？ねえ好きでしょう？)</p>
 
-<p class="npf_color_ross"><i>
+<p class="npf_color_ross" lang="ja-Latn"><i>
 『yousei imasara tetsuzuki doreda omoi karada ja oite makenumama』<br>
 「sanzai gyanburu kouritsu haiena kyousha meiyo seigi hametsu」<br>
 (osuki deshou? nee suki deshou?)</i></p>
@@ -448,7 +448,7 @@ Even though you quit, it's too late (<span class="npf_color_ross">a positive res
 『内臓とられ　おけらになって　ご臨終さま』<br>
 「治療　治療　治療　治療　治療　治療」</p>
 
-<p class="npf_color_ross"><i>
+<p class="npf_color_ross" lang="ja-Latn"><i>
 『naizou torare okera ni natte gorinjuusama』<br>
 「chiryou chiryou chiryou chiryou chiryou chiryou」</i></p>
 
@@ -461,7 +461,7 @@ I wanted to use the grossest word for 内蔵 (*naizou*), so I asked my Twitter f
 <p class="npf_color_ross" lang="ja">
 a lot　デビットビット</p>
 
-<p class="npf_color_ross"><i>
+<p class="npf_color_ross" lang="ja-Latn"><i>
 a lot debitto bitto</i></p>
 
 <p class="npf_color_ross">

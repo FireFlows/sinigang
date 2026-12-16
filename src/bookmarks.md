@@ -49,8 +49,8 @@ My favorite HTML tag is the anchor tag, so here are a bunch of anchor tags, all 
 <a href="https://jbc.lol/">jb's site</a>
 : Quite possibly the main inspiration towards this website's design. I definitely remember that I wanted to use the font Inter because of JB.
 
-<a href="https://kalechips.net/">Kalechips</a>
-: A website with a focus on accessibility and responsiveness. Very chill. I have taken a lot of inspiration from them, too. And a couple of lines of code.
+[Kalechips](https://kalechips.net/)
+: A website with a focus on accessibility and responsiveness. I've taken lots of inspiration ~~and a few lines of code~~ from them.
 
 <a href="https://layercake.moe/">Layercake</a>
 : Absolutely adorable and so pink! I know my website's mainly purple but I love pink too. 
@@ -415,7 +415,6 @@ Games that change their answer every day and end in "-le"
 
 ## Misc
 
-
 <a href="https://www.sbnation.com/a/17776-football"> 17776 - What football will look like in the future</a>
 : In the year 17776, will football still be played? What will it look like? And who will be watching? A great speculative fiction story. Don't worry, you don't need to understand football to enjoy this!
 
@@ -424,6 +423,3 @@ Games that change their answer every day and end in "-le"
 
 <a href="https://genderdysphoria.fyi/en/">That's Gender Dysphoria, FYI / The Gender Dysphoria Bible</a>
 : An in-depth look into gender dysphoria. 
-
-
-

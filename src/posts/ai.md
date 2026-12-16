@@ -4,7 +4,7 @@ layout: "post.html"
 created: 2026-11-15
 date: git Last Modified
 tags: 
-    - website
+    - webmastery
 ---
 **I did not use generative artificial intelligence in any part of this website.** Every word, drawing, or line of code is either created by me directly or sourced by humans. I did not ask an AI to generate code for me, I did not ask it for help with my code, I did not even ask it to correct my grammar (English has always been my best subject, thankyouverymuch).
 

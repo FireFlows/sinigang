@@ -1,23 +1,23 @@
 ---
-title: "Why not to pay for a website layout"
+title: "My opinion on paid website layouts"
 layout: "post.html"
-created: 2026-12-15
+created: 2026-12-16
 date: git Last Modified
 tags:
-    - personal
+    - webmastery
 ---
 
-You're allowed to spend your money however you'd like, but I don't think people should pay for premade personal website layouts, or even custom-made ones. I have a couple of reasons for this.
+Recently, I've been thinking a lot about paid personal website layouts. I have seen people buy and use them before, but the concept always confused me for a couple of reasons:
 
-## Reason 1: there are free templates
-There's no real difference between free and paid website layouts besides the fact that one is paywalled. It's not like there's some special secret code technique used exclusively for paid layouts; we all use the same HTML, CSS, and JavaScript.
+## 1. Free templates
+There's no real difference between free and paid website layouts (besides the fact that one is paywalled). We all use the same HTML, CSS, and JavaScript. So I don't understand the point in buying something that is offered for free in other places.
 
 There are many free templates. [I have some of them in /bookmarks](/bookmarks). ~~(I've been thinking about creating my own free templates too, so stay tuned???)~~ And they don't look worse because they're free or anything. Many free website layouts look better, even, than paid ones I've seen. 
 
-## Reason 2: less personalization
+## 2. Less personalization
 Despite paid layouts being for personal websites, I'd argue that they actually allow less personalization than their free counterparts.
 
-To be honest, I lied a little earlier when I said that there's no difference between free and paid layouts; I'd definitely say someone would be more comfortable modifying a free layout than a paid one, since you don't want to accidentally Ship of Theseus it.
+To be honest, I lied a little earlier when I said that there's no difference between free and paid layouts; I'd definitely say someone would be more comfortable modifying a free layout than a paid one. 
 
 And layout builders are the ultimate tool if you're not so good at CSS or HTML but you still want to join in on the fun of creating a website. You can customize a layout until you're satisfied without even having to touch an integrated development environment. 
 
@@ -25,23 +25,24 @@ If you're someone who's comfortable enough with CSS, you can try a [CSS grid gen
 
 Without personalization, a personal website just becomes... a website.
 
-## Reason 3: websites are for everyone
+## 3. Websites are for everyone
 My favorite thing about being a webmaster is that anyone can do it for basically free. You can have a computer from two decades ago and still make a website today: all you need is a PC, a place to write code, a place to publish your website, and an internet connection. 
 
-Gatekeeping resources from potential webmasters goes against the spirit of this. Even $1 is too much to pay for a layout[^1].
+Putting a price tag on web design goes completely against this concept. 
 
-## Unrelated yet important to address
-Paid website layouts basically run on an honor's system. It is incredibly easy for someone to completely steal a paid layout. Anyone can right click, use CTRL + U, etc. and copy and paste all the HTML, CSS, and Javascript. If you disable these options, it's trivial to re-enable them[^2]. 
+## Where do I put this
+Unless the previews are videos or photos, paid website layouts basically run on an honor's system, because anyone can easily look at your code and steal whatever portion they'd like. Disabling CTRL + U or right click doesn't work: it's trivial to re-enable them[^1]. 
 
-## Why write this?
+Basically, if you put your code on the Internet, you're agreeing that anyone can look at it. And even if they *don't* directly steal the code, they can still copy the layout. Sure, it's disrespectful, but anonymous people online aren't particularly known for respect.
 
+Also, there's no real way to tell if someone stole your layout or if they paid for it. 
 
-My intention is not to shit on people who have bought website layouts, or shit on people who make them. 
+## In conclusion
 
-I don't want to convince anyone to not purchase a website layout, as I said at the beginning (you're free to do whatever you want!). It's not like someone can go back an un-purchase a layout, even if they changed their mind. So, then, why even write this?
+A donation or tip jar while keeping your resources free makes more sense, to me at least. TBH I just don't really understand the point of paid website layouts, but I guess it's meaningful to the people who buy them.
 
-Well, I guess I don't know! This is just a topic I've been thinking about for a while, and I wanted to write about it and share my opinion. That's what a personal website is for, right? 
+My intention with this post isn't to encourage mass refunds or harassment of those who make paid website layouts because 1. not cool 2. I don't care that much. I just wanted to give my take on things.
 
-[^1]: I have no issue with optional donations, though, and I'm happy to support webmasters whose work I enjoy!
+Okay thanks for reading
 
-[^2]: Do not do any of that, please. I am not advocating for people to steal paid layouts; just use free ones. As much as I don't like the idea of paid layouts, I don't have any beef with people who make them.
+[^1]: I'm not encouraging people to steal the code from paid website layouts. As much as I don't like or understand them, I'd just use free layouts. Free stuff is cool.

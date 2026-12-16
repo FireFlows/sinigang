@@ -9,6 +9,19 @@ Thanks for viewing
 * Please do not enable hotlink protection; it breaks some of your webrings
 * Please do not add the site last updated thing to the utau footer unless you would like that to show up on every neocities status update whatever grrr growlws
 
+changes
+- removed tag pagination (RIP) because it didn't work the way i wanted it to
+- internal css edits
+- external css edits
+- moved /utau/home to just /utau 
+- gave names to all my posts
+- new post
+- new bookmarks
+- new COVER
+- new song of the whenever
+- internal editing to /posts/debitbit 
+- etc
+
 ## to add
 * make every link list into a description list
 * squoosh images
@@ -26,6 +39,7 @@ Thanks for viewing
 * post: how to spot ai fanfiction
 * post: about quitting spotify
 * post: favorite vocaloid songs of 2026
+* post: in case of death
 * add avatar to /calogado
 * mirror site to github pages
 
@@ -80,10 +94,6 @@ to join:
 purple webring
 https://purple-ring.neocities.org/
 
-https://starryyeyes.neocities.org/tutorials/indieweb-accessibility
-
-https://addons.mozilla.org/en-US/firefox/addon/absolute-enable-right-click/ or shift+rightclick
-
 https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements
 
 https://en.wikipedia.org/wiki/Wow!_signal
@@ -92,8 +102,3 @@ https://petrapixel.neocities.org/contest
 O__O
 
 https://www.tumblr.com/minothtime/785249906716803072/linguistic-games-a-non-comprehensive-list
-
-https://www.npmjs.com/search?q=keywords:markdown-it-plugin
-https://www.11ty.dev/docs/languages/markdown/
-https://craigofnz.github.io/posts/2023/extending-eleventy-markdown/
-https://mauhs.neocities.org/blog/posts/i-have-footnotes-now-and-im-unstoppable
