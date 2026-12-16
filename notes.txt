@@ -15,7 +15,7 @@ changes
 - external css edits
 - moved /utau/home to just /utau 
 - gave names to all my posts
-- new post
+- new post 
 - new bookmarks
 - new COVER
 - new song of the whenever
@@ -25,21 +25,17 @@ changes
 ## to add
 * make every link list into a description list
 * squoosh images
-* draw self portrait for your about page
 * buy custom domain sinigang.net ?
 * get custom domain utau.sinigang.net ?
 * organization of webrings (maybe into some sort of grid thing) like jbc.lol < Is this even possible?
 * more posts! always! kyu! love!
 * # header links
 * guide to creating an utau
-* how to make the pagination display correctly. how how how howhow 
-    * maybe its fine like that? errrrm... its a feature not a bug.ehehehe
-* improve /index page
-* post: why you shouldn't pay for a premade layout (or a custom layou tin general)
 * post: how to spot ai fanfiction
-* post: about quitting spotify
+* post: about quitting spotify + stress with last.fn
 * post: favorite vocaloid songs of 2026
 * post: in case of death
+* post: idk something positive
 * add avatar to /calogado
 * mirror site to github pages
 
@@ -77,9 +73,6 @@ https://smoothsailing.asclaria.org/
 https://ranmpy.neocities.org/misc/urls
 
 https://www.boia.org/blog/no-you-dont-need-a-separate-accessible-version-of-your-website
-
-https://mauhs.neocities.org/blog/posts/web-design-crime good post Lmfao 
-
 https://www.utctime.net/est-time-now
 
 ## Reading
@@ -102,3 +95,5 @@ https://petrapixel.neocities.org/contest
 O__O
 
 https://www.tumblr.com/minothtime/785249906716803072/linguistic-games-a-non-comprehensive-list
+
+https://bjhess.com/posts/you-re-a-blogger-not-an-essayist
