@@ -117,9 +117,9 @@ nav {
 footer {
     grid-area: footer;
     text-align: center;
-    padding: 2.25rem;
+    padding: 2rem;
     font-size: 16px;
-    margin-left: 14rem;
+    margin-left: 15.65rem;
 }
 
 /* headers */
@@ -262,7 +262,7 @@ Responsiveness
 */
 @media screen and (max-width:1400px){
     footer {
-        margin-left: 10.5rem;
+        margin-left: 7rem;
     }
     main {
         margin-left: 1rem;
@@ -323,5 +323,8 @@ Responsiveness
     }
     main {
         margin:1rem;
+    }
+    footer {
+        font-size: .85rem;
     }
 }

@@ -11,7 +11,7 @@ date: git Last Modified
 		day: "numeric",
 		year:"numeric"
     }) }} 
-  <span style="font-size:.85rem">(updated {{ post.date.toLocaleString('en-US', {
+  <span style="font-size:.75rem">(updated {{ post.date.toLocaleString('en-US', {
 		month:"long",
 		day: "numeric",
 		year:"numeric"
