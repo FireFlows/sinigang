@@ -10,6 +10,4 @@ Also, if you would like, please tell me how you found my website, because I am v
 
 <div id="c_widget"></div>
 <script src="/assets/js/comment-widget.js"></script>
-
-
 <noscript>Please enable Javascript to use the guestbook!</noscript>
