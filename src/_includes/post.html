@@ -4,7 +4,7 @@
     <p>Tagged: 
 {% set comma = joiner() %}
 {% for tag in tags -%}
-{{ comma() }} <a href="../../tags/{{ tag }}/">{{ tag }}</a>
+{{ comma() }} {{ tag }}
 {%- endfor %} <br> Posted: {{ created.toLocaleString('en-US', {
     	timeZone: "UTC",
 		month:"long",

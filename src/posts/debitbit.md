@@ -69,11 +69,11 @@ Please also note that everything is **my interpretation**. I am **not** being 10
 
 Firstly, the song starts us out with some samples from Calogado (Yamai)'s EX folder. These are the sneezing sounds at the beginning, if you didn't know. Well… you know now!
 
-<p class="npf_color_ross">
+<p class="npf_color_ross" lang="ja">
 はーい口開けてー<br>
 汚い言葉の歯石が取れないね～</p>
 
-<p class="npf_color_ross"><i>
+<p class="npf_color_ross" lang="ja-Latn"><i>
 haai kuchi aketee <br>
 kitanai kotoba no shiseki ga torenai nee</i></p>
 
@@ -103,17 +103,17 @@ While the song has a sickness/illness theme, you aren't actually (that) sick. [A
 
 ![YouTube comment in Japanese](/assets/img/debitbit/comment1.jpg)
 
-> ずっと病院のベッドにいる主人公に咳以外の病気要素？が見つからないのが、「些細なことで休む権利がほしい(または些細なことをおおごとにする)」みたいな感じがあって、個人的にはとても面白いなと感じた。 
+> <span lang="ja">ずっと病院のベッドにいる主人公に咳以外の病気要素？が見つからないのが、「些細なことで休む権利がほしい(または些細なことをおおごとにする)」みたいな感じがあって、個人的にはとても面白いなと感じた。</span>
 
 *The bed-bound protagonist doesn't seem to have any other illness besides a cough, so the "I want the right to rest for trivial things (or to make a huge deal out of trivialities)" sort of feeling, personally I found it very interesting.*
 
 <span class="npf_color_ross">I can't scrape tartar off dirty words you say, eh?</span> is Calogado saying "your words can never be taken back once you say them." (Tartar can easily be removed by a dentist, but memories? not so easily!) If you've ever been alive, you'll know addicts tend to lie and say hurtful things.
 
-<p class="npf_color_ross">
+<p class="npf_color_ross" lang="ja">
 はーい遠く見てー<br>
 悲しい現実直視できてないね～</p>
 
-<p class="npf_color_ross"><i>
+<p class="npf_color_ross" lang="ja-Latn"><i>
 haai tooku mite <br>
 kanashii genjitsu choukushi dekitenai nee</i></p>
 
@@ -121,7 +121,7 @@ kanashii genjitsu choukushi dekitenai nee</i></p>
 Okay, look far away.<br>
 You can't gaze at your pitiful reality, eh?</p>
 
-<p>The font makes 視 look like 視︀. This is another older variant of the same kanji.</p>
+<p>The font makes 視 look like <span style="font-family:sans-serif;">視︀</span>. This is another older variant of the same kanji.</p>
 
 ![Calogado points to a blurry "reality" with a pointer. Text above them shows the older variant kanji.](/assets/img/debitbit/caloreality.jpg)
 
@@ -129,7 +129,7 @@ If you can't make out the text on the eye test, it's 現実 (*genjitsu*, reality
 
 Dissociation from reality is another theme of this song that's shown through its lyrics, composition, and music video. Even the font is weird! 
 
-<p class="npf_color_ross">
+<p class="npf_color_ross" lang="ja">
 はーい手開いてー<br>
 スマホと孤独を握って離さないね～</p>
 
@@ -143,7 +143,7 @@ Your phone and loneliness are held and won't separate, eh?</p>
 
 Phones make you lonely despite being made to connect people. Many people also have a phone addiction, so they can't separate themselves from their phones. ~~I'm addicted to my laptop, which is different.~~
 
-<p class="npf_color_ross">
+<p class="npf_color_ross" lang="ja">
 はーい顔出してー<br>
 良いね！実家に顔出さないのにね～</p>
 
@@ -157,7 +157,7 @@ Yay! But you haven't shown it to your family in ages, eh?</p>
 
 Addicts tend to withdraw from society. Their family members may also choose to go no contact with them.
 
-<p class="npf_color_ross">
+<p class="npf_color_ross" lang="ja">
 口内炎の数を数えて</p>
 
 <p class="npf_color_ross"><i>
@@ -168,7 +168,7 @@ I'll count the amount of mouth ulcers you have.</p>
 
 Count and amount both end in -ount, like how *kazu* and *kazoete* sound similar and use the same kanji.
 
-<p class="npf_color_ross">
+<p class="npf_color_ross" lang="ja">
 カロリー　カフェイン　脂質　糖質<br>
 好きでしょう？ねえ好きでしょう？</p>
 
@@ -184,11 +184,11 @@ I'm not sure if it's accidentally or on purpose, but the<span class="npf_color_r
 
 ![My Ongentoro translation which is translated similarly](/assets/img/debitbit/callback.jpg)
 
-<p class="npf_color_ross">
+<p class="npf_color_ross" lang="ja">
 ポテチ　エナドリ　ラーメン　お酒<br>
 好きでしょう？ねえ好きでしょう？</p>
 
-<p class="npf_color_ross"><i>
+<p class="npf_color_ross" lang="ja-Latn"><i>
 potechi enadori raamen osake<br>
 suki deshou? nee suki deshou?</i></p>
 
@@ -196,11 +196,11 @@ suki deshou? nee suki deshou?</i></p>
 Potato chips, energy drinks, ramen, alcohol;<br>
 you like those, right? Hey. You like those, right?</p>
 
-<p class="npf_color_ross">
+<p class="npf_color_ross" lang="ja">
 ゲーム　タバコ　<ruby>SNS<rt>ネット</rt></ruby>　夜更かし<br>
 好きでしょう？ねえ好きでしょう？</p>
 
-<p class="npf_color_ross"><i>
+<p class="npf_color_ross" lang="ja-Latn"><i>
 geemu tabako netto yafukashi<br>
 suki deshou? nee suki deshou?</i></p>
 
@@ -220,11 +220,11 @@ This is what happens every time Calogado's torn apart. They get torn apart so ma
 
 To be fair, one of the first things you think when you think "internet" isn't Wikipedia, or online dictionaries, or Steam. Social media is basically what the internet is at this point… that's kinda dark. Or maybe it's just because *netto* sounds better than SNS.
 
-<p class="npf_color_ross">
+<p class="npf_color_ross" lang="ja">
 自堕落　寝不足　サボり　横着<br>
 好きでしょう？デビットビット</p>
 
-<p class="npf_color_ross"><i>
+<p class="npf_color_ross" lang="ja-Latn"><i>
 jidaraku nebusoku sabori ouchaku<br>
 suki deshou? debitto bitto</i></p>
 
@@ -238,11 +238,11 @@ I thought this was interesting, and fit the song well, so I used a bit of a non-
 
 [サボる](https://en.wiktionary.org/wiki/%E3%82%B5%E3%83%9C%E3%82%8B') (*saboru*) also can mean to skip work/school entirely.
 
-<p class="npf_color_ross">
+<p class="npf_color_ross" lang="ja">
 はーい声出してー<br>
 聞き返されないよう腹から出して～</p>
 
-<p class="npf_color_ross"><i>
+<p class="npf_color_ross" lang="ja-Latn"><i>
 haai koe dashitee<br>
 kikikaesarenai you hara kara dashitee</i></p>
 
@@ -251,7 +251,7 @@ Okay, open up and say<br>
 Say your true feelings so you won't repeat yourself again</p>
 
 
-<p class="npf_color_ross">
+<p class="npf_color_ross" lang="ja">
 はーい上向いてー<br>
 太陽の下で歩く練習して～</p>
 
@@ -267,7 +267,7 @@ and learn how to walk beneath the sun's rays</p>
 
 You're a NEET and don't spend a lot of time outside. (NEET is also one of the tags on VocaDB for this song.) You need to learn how to touch grass.
 
-<p class="npf_color_ross">
+<p class="npf_color_ross" lang="ja">
 はーいよく聞いてー<br>
 都合の悪い報告もよく聞いて～</p>
 
@@ -279,10 +279,10 @@ tsugo no warui houkoku mo yoku kiitee</i></p>
 Okay, listen closely.<br>
 Listen closely to my inconvenient reports, too.</p>
 
-The first line, <span class="npf_color_ross">はーいよく聞いてー</span>, is <a href="https://vocadb.net/Ar/195347">Calogado (Kasuka)</a>'s only line in the song, and it's a good one!
+The first line, <span class="npf_color_ross" lang="ja">はーいよく聞いてー</span>, is <a href="https://vocadb.net/Ar/195347">Calogado (Kasuka)</a>'s only line in the song, and it's a good one!
 
 
-<p class="npf_color_ross">
+<p class="npf_color_ross" lang="ja">
 はーい考えてー<br>
 <ruby>前借<rt>前借り</rt></ruby>健康返却考えて～</p>
 
@@ -312,7 +312,7 @@ Health is money, your account is your life… and "debt" is death. You'll die if
 
 (This is 1:05, by the way.)
 
-<p class="npf_color_ross">
+<p class="npf_color_ross" lang="ja">
 <ruby>他人<rt>人</rt></ruby>の引き出物<br>
 君の吹き出物</p>
 
@@ -333,7 +333,7 @@ I touched on it previously, but this is another social isolation thing. You can'
 !["Not attending" circled on the RSVP](/assets/img/debitbit/wedding.jpg)
 
 
-<p class="npf_color_ross">
+<p class="npf_color_ross" lang="ja">
 野菜　お魚　ぬるま湯　薬<br>
 嫌いでしょう？ねえ嫌いでしょう？</p>
 
@@ -347,7 +347,7 @@ you hate those, right? Hey. You hate those, right?</p>
 
 [ぬるま湯](https://en.wiktionary.org/wiki/%E3%81%AC%E3%82%8B%E3%81%BE%E3%82%86#Japanese) is literally "lukewarm water," but used figuratively to mean a boring/dull life. "Lukewarm" in English is also used similarly.
 
-<p class="npf_color_ross">
+<p class="npf_color_ross" lang="ja">
 ビタミン　ミネラル　酵素　鉄分<br>
 嫌いでしょう？ねえ嫌いでしょう？</p>
 
@@ -359,7 +359,7 @@ kirai deshou? nee kirai deshou?</i></p>
 Vitamins, minerals, enzymes, irons;<br>
 you hate those, right? Hey. You hate those, right?</p>
 
-<p class="npf_color_ross">
+<p class="npf_color_ross" lang="ja">
 早寝　早起き　勉強　運動<br>
 嫌いでしょう？ねえ嫌いでしょう？</p>
 
@@ -371,7 +371,7 @@ kirai deshou? nee kirai deshou?</i></p>
 Early to bed, early to rise, studying, exercise;<br>
 you hate those, right? Hey. You hate those, right?</p>
 
-<p class="npf_color_ross">
+<p class="npf_color_ross" lang="ja">
 掃除　洗濯　社交　身支度<br>
 嫌いでしょう？ねえ嫌いでしょう？</p>
 
@@ -383,7 +383,7 @@ kirai deshou? nee kirai deshou?</i></p>
 Cleaning, laundry, social interaction, dressing yourself;<br>
 you hate those, right? Hey. You hate those, right?</p>
 
-<p class="npf_color_ross">
+<p class="npf_color_ross" lang="ja">
 『<ruby>微細<rt>些細</rt></ruby>な負債　このくらいいいかって　見送りを　見送り続けて』<br>
 「バター　砂糖　醤油　マヨネーズ　塩 生クリーム　ニンニク　マーガリン」<br>
 (お好きでしょう？ねえ好きでしょう？)</p>
@@ -404,7 +404,7 @@ The lyrics here are choppy and strange on purpose, to represent your mind and bo
 
 I will insist on the interpretation that "debt" is not monetary debt. Addictions can start like, "well, if I do it just one time…" (<span class="npf_color_ross">"this much is okay" you say, letting go and moving on</span>)
 
-<p class="npf_color_ross">
+<p class="npf_color_ross" lang="ja">
 『積み重なって　膨れ上がって　返せなくって　逃げるしかなくて』<br>
 「ケーキ　ピザ　コーラ　アイスクリーム　油そば　揚げ物 チーズ　焼肉」<br>
 (お好きでしょう？ねえ好きでしょう？)</p>
@@ -421,7 +421,7 @@ I will insist on the interpretation that "debt" is not monetary debt. Addictions
 
 The addiction quickly becomes too much to control, and you're too deep into it (<span class="npf_color_ross">it piles up, swells up, can't pay it back</span>). You try to quit your addiction (<span class="npf_color_ross">run away</span>).
 
-<p class="npf_color_ross">
+<p class="npf_color_ross" lang="ja">
 『<ruby>養生<rt>ようせい</rt></ruby>今更　手続きどれだ　重い体じゃ　追手巻けぬまま』<br>
 「散財　ギャンブル　効率　ハイエナ　強者　名誉　正義　破滅」<br>
 (お好きでしょう？ねえ好きでしょう？)</p>
@@ -444,7 +444,7 @@ In Japanese, the word [hyena](https://ja.wiktionary.org/wiki/%E3%83%8F%E3%82%A4%
 
 Even though you quit, it's too late (<span class="npf_color_ross">a positive result too late</span>). You've already dug your own grave: your mental state is exhausted, and you can't continue further.
 
-<p class="npf_color_ross">
+<p class="npf_color_ross" lang="ja">
 『内臓とられ　おけらになって　ご臨終さま』<br>
 「治療　治療　治療　治療　治療　治療」</p>
 
@@ -458,7 +458,7 @@ Even though you quit, it's too late (<span class="npf_color_ross">a positive res
 
 I wanted to use the grossest word for 内蔵 (*naizou*), so I asked my Twitter followers "is viscera or entrails grosser?" and they said "entrails." It was an overwhelming "entrails" victory.
 
-<p class="npf_color_ross">
+<p class="npf_color_ross" lang="ja">
 a lot　デビットビット</p>
 
 <p class="npf_color_ross"><i>

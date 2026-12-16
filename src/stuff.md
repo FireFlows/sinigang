@@ -23,7 +23,7 @@ I post my art on Tumblr [with the hashtag #my art](https://www.tumblr.com/fire75
 
 ## Button
 
-After popular demand ~~like one person asked me a few months ago~~, I finally created not just one, but *two* buttons!
+After popular demand ~~like one person asked me a few months ago~~, I finally created not just one, but *two* buttons! You can slap them wherever! Hotlinking is fine, but the design may change in the future, and I think it's just better practice to host things on your own site.
 
 <img src="/assets/img/button.jpg" alt="A small button of a black-haired character with red glasses. Their mouth is opem 'Sinigang' is written to the left." style="image-rendering: pixelated;">
 <img src="/assets/img/buttonALT.jpg" alt="Ditto, with no mouth." style="image-rendering: pixelated;">

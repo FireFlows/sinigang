@@ -55,6 +55,9 @@ My favorite HTML tag is the anchor tag, so here are a bunch of anchor tags, all 
 <a href="https://layercake.moe/">Layercake</a>
 : Absolutely adorable and so pink! I know my website's mainly purple but I love pink too. 
 
+[Mevdik dot net](https://mevdik.net)
+: Her [guides](https://mevdik.net/guides/) are extremely comprehensive. Provides lots of help to neocitizens on the neocities subreddit. I'm obsessed with the cleanliness of her layout.
+
 <a href="https://n0thanky0u.neocities.org/">n0thanky0u</a>
 : Good blogposts. Minimalism is always nice to see!
 
@@ -69,6 +72,9 @@ My favorite HTML tag is the anchor tag, so here are a bunch of anchor tags, all 
 
 <a href="https://reigen.moe/">reigen.moe</a> (bright lights and moving images)
 : Really good art. Also, very funny. I've only watched the first season of Mob Psycho but I do remember liking it. This site has the only tasteful use of bright lights that I've seen. (It fits, too. Because of Reigen.)
+
+[Shen's World](https://shens.world)
+: Stylish and fun design while keeping it readable and cool. You could keep clicking links for hours here.
 
 <a href="https://skep.place/">Skep's Place</a>
 : Very cheesy website. (Quite literally)
@@ -97,6 +103,7 @@ My favorite HTML tag is the anchor tag, so here are a bunch of anchor tags, all 
 : Imibe Kodzuka, Motu, Tiyo, Kappa
 
 <a href="https://kasaneteto.jp/utau">Kasane Teto</a> (in Japanese)
+: All Kasane Teto voicebanks
 
 <a href="https://krnr.top/">Kuranari Private Hospital</a> (in Japanese)
 : Nurse Robot Type T, Dr. Dareka, Inchou-san, etc.
@@ -104,10 +111,11 @@ My favorite HTML tag is the anchor tag, so here are a bunch of anchor tags, all 
 <a href="https://kurukuru2suuzi.wixsite.com/kuzutokaze">KUZUTOKAZE</a> (has an English version but it's machine translated)
 : Gekiyaku, Kazehiki, Kuzuda Yone, Kuzuda Rou, Namae Shirezu, Nedjem, Choubi Chii
 
-<a href="https://mechanicalgirl.jp">Mechanical Girl</a> (in Japanese)
+[Mechanical Girl](https://mechanicalgirl.jp) (in Japanese)
 : Adachi Rei, Tsukumo Shion
 
 <a href="https://satoishiyuka.wixsite.com/satoishi">Satoishi Yuka</a> (in Japanese)
+: All Satoishi Yuka voicebanks
 
 <a href="https://utaneuta.utau-synth.com/index.html">Utane Uta's website</a> (in Japanese)
 : Note that this is only for the character Utane Uta; you need to install UTAU (2008) for her voicebank.
@@ -135,15 +143,18 @@ My favorite HTML tag is the anchor tag, so here are a bunch of anchor tags, all 
 * [Mem's resource list](https://vv0ltz.neocities.org/resources)
 * [Brisray's webring list](https://brisray.com/web/webring-list.htm)
 
-### Templates
+### Layouts/Templates/Themes
 
 * [eggramen's layouts](https://eggramen.neocities.org/code/css_testpages)
+* [Kalechips' layout thrift store](https://kalechips.net/projects/layouts/)
 * [nomnomnami's templates](https://nomnomnami.com/templates/)
-* [Ranmpy's themes](https://ranmpy.neocities.org/themes/)
+* [Petrapixel's layout generator](https://petrapixel.neocities.org/coding/layout-generator)
+* [Ranmpy's themes](https://ranmpy.neocities.org/themes/) (This one has a Hypnospace Outlaw theme, which is very cool.)
 * [ribo.zone's layouts](https://ribo.zone/free/layouts/)
 * [Rice's templates](https://rice.place/template.html)
-* [sadgrl.online's layouts](https://codepen.io/sadness97/full/XJbLxZM)
-* [Teppy's Layouts](https://teppyslayouts.neocities.org/)
+* [sadgrl's layout builder](https://codepen.io/sadness97/full/XJbLxNj)
+* [sadgrl's layouts](https://codepen.io/sadness97/full/XJbLxZM)
+
 
 ### What I use 
 * [Ayano's Neocities Comment Widget](https://virtualobserver.moe/ayano/comment-widget)
@@ -266,10 +277,7 @@ My favorite HTML tag is the anchor tag, so here are a bunch of anchor tags, all 
 <a href="https://theuselessweb.com">The Useless Web</a> 
 : Classic time-waster
 
-
-
 ### Music
-
 
  <a href="https://sdaw.neocities.org">sdaw</a> (not mobile compatible)
 :  Monochromatic digital audio workstation. 
@@ -283,10 +291,7 @@ My favorite HTML tag is the anchor tag, so here are a bunch of anchor tags, all 
  <a href="https://incredibox.com/demo">Incredibox Demo</a> 
 : Dress-up beatboxing game
 
-
-
 ### Roguelikes
-
 
 <a href="https://purplemosscollectors.itch.io/dndg">Dungeons and Degenerate Gamblers</a> (technically works on mobile, but don't recommend)
 : Extensive demo of <a href="https://store.steampowered.com/app/2400510/Dungeons__Degenerate_Gamblers/">the full game</a>.
@@ -294,11 +299,8 @@ My favorite HTML tag is the anchor tag, so here are a bunch of anchor tags, all 
 <a href="https://poncle.itch.io/vampire-survivors">Vampire Survivors</a>
 : Extensive demo of <a href="https://store.steampowered.com/app/1794680/Vampire_Survivors/">the full game</a>
 
-
-
 ### Wordle-likes
 Games that change their answer every day and end in "-le"
-
 
 <a href="https://globle-game.com">Globle</a> 
 : Guess a country and it'll show how far away your guess is from the mystery country
@@ -309,10 +311,7 @@ Games that change their answer every day and end in "-le"
 <a href="https://semantle.com">Semantle</a> 
 : Instead of trying to guess based on how far the letters are, you guess based on how far the meaning is
 
-
-
 ### Visual Novels
-
 
 <a href="https://vgperson.com/games/yourturntodie.htm">Your Turn to Die</a>
 : It's a death game (by majority). 
@@ -320,10 +319,7 @@ Games that change their answer every day and end in "-le"
 <a href="https://novelgame.jp/">Novel Game Collection</a> (in Japanese) 
 : Website where people can upload their own visual novels. Works with popup dictionaries like Yomitan and rikaikun
 
-
-
 ### Misc
-
 
 <a href="https://thomaswc.com/2025.html">2025</a>
 : Sort 2025 things into 45 categories of 45
@@ -340,8 +336,6 @@ Games that change their answer every day and end in "-le"
 <a href="https://littlealchemy2.com/">Little Alchemy 2</a>
 : The sequel to Little Alchemy. Merge more elements to make even more elements
 
-
-
 <a href="https://nationstates.net">Nation States</a>
 : Manage your own nation
 
@@ -350,10 +344,6 @@ Games that change their answer every day and end in "-le"
 
 <a href="https://direkris.itch.io/you-are-jeff-bezos">You are Jeff Bezos</a>
 : Text-based roleplaying game where you pretend to be Jeff Bezos and spend all his money
-
-
-
-
 
 ## Generative artificial intelligence
 
@@ -382,12 +372,7 @@ Games that change their answer every day and end in "-le"
 <a href="https://en.wikipedia.org/wiki/Wikipedia:Signs_of_AI_writing">Wikipedia: Signs of AI writing</a>
 : Wikipedians lay out some features of "writing" generated with artificial intelligence. Mainly focused on Wikipedia-specific signs but can be used more generally.
 
-
-
 ## Straight up just my bookmarks
-
-
-
 
 <a href="https://p2r3.github.io/convert/">Convert to it!</a>
 : Convert a file to any other file
@@ -402,10 +387,7 @@ Games that change their answer every day and end in "-le"
 [Trading Card Price Charting](https://www.pricecharting.com/trading-cards)
 : Trading cards really gets serious, and with this tool you can tell how serious it gets.
 
-
-
 ## Utility
-
 
 <a href="https://greasyfork.org/en/scripts/23772-absolute-enable-right-click-copy">Absolute Enable Right Click & Copy</a> 
 : Some websites will bring up their own menu when you try to right-click; here's how to bring back the normal menu. This also lets you copy text if that function is disabled. 

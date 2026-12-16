@@ -48,7 +48,6 @@ Making your website more accessible [makes it more pleasant for *all* users](htt
 
 <h2 id="links">Links</h2>
 
-* [A11y Project](https://www.a11yproject.com)
 * [Accessible Webmastery](https://accessible-webmastery.neocities.org/)
 * [ADHD-Friendly Web Design](https://www.boia.org/blog/adhd-friendly-web-design-minimizing-distractions)
 * [Atkinson Hyperlegible font](https://www.brailleinstitute.org/freefont/) (it's free!)

@@ -72,7 +72,7 @@ make a table?
 ## About the Website
 
 ### Colophon
-Built with [Eleventy](https://www.11ty.dev/) (and LOVE) using VSCode on a 1920 x 1200 display. The favicon is [Toss Face's rabbit face emoji](https://emojipedia.org/toss-face/1.6/rabbit-face). The fonts used on this website are Atkinson Hyperlegible and Inter.
+Built with [Eleventy](https://www.11ty.dev/) (and LOVE) using VSCode on a 1920 x 1200 display. The favicon is [Toss Face's rabbit face emoji](https://emojipedia.org/toss-face/1.6/rabbit-face). The fonts used on this website are IBM Plex Sans JP and Inter.
 
 ### License
 
@@ -131,5 +131,4 @@ Then I left it alone for a few more months and came back again. Hi.
 It's a popular Filipino soup. It's pretty sour. A lot of people tend to name themselves after food, so I wanted to try that too.
 
 #### How do you pronounce that?
-
-[/siniˈɡaŋ/](https://en.wiktionary.org/wiki/sinigang#Pronunciation)
+<span style="font-family:sans-serif;"> <a href="https://en.wiktionary.org/wiki/sinigang#Pronunciation">/siniˈɡaŋ/</a></span>

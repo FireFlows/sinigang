@@ -13,7 +13,7 @@ Hello! <span aria-hidden="true">(づ ◕‿◕ )づ **♡**</span> My name is **
 * my current time: **<span id="local-time-main"></span>**
   * <span id="local-time-extra"></span>
 
-read more about me in [/about](/about), find out what I'm doing [/now](/now), or check out my [answers to 300+ questions](/tags/questions/)!
+read more about me in [/about](/about) and find out what I'm doing [/now](/now)!
 
 ### Website features
 * responsive and [accessible](posts/accessibility)
@@ -32,22 +32,21 @@ If you're into Vocaloid/UTAU, check out my [post on Ongentoro](/posts/ongentoro)
 
 ## status.cafe widget
 <div id="statuscafe"><div id="statuscafe-username"></div><div id="statuscafe-content"></div></div>
-<script src="https://status.cafe/current-status.js?name=fire" defer></script>
 
 ## Random Vocaloid song I like
 
 <div style=" top: 0; left: 0; width: 560px; height: 315px" 
 id='player'></div>
 <br>
-    <button onclick="shuff_list()">Shuffle again</button>
-
+<button onclick="shuff_list()">Shuffle again</button>
 
 Plays a (randomized) song from my [playlist](https://www.youtube.com/playlist?list=PLFCCsWwB4Mxk).
 
 ## Song of the whenever
 
-<iframe loading="lazy" width="560" height="315" src="https://www.youtube.com/embed/54VQpXKK27s?si=s3bh3LzCT60WLFuR" title="YouTube video player"></iframe>
+<iframe loading="lazy" width="560" height="315" src="https://www.youtube-nocookie.com/embed/ACEBZ-KmuQo?si=gKeL0uWtGVXVt2H8" title="YouTube video player" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 I also wanted to just pick out a song I like.
 
+<script src="https://status.cafe/current-status.js?name=fire" defer></script>
 <script src="/assets/js/index.js"></script>
