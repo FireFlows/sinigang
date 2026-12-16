@@ -4,8 +4,6 @@ layout: "main.html"
 date: git Last Modified
 ---
 ## About the Webmaster
-*Also see: my [answers to various questions](/tags/questions/).*
-
 * 19 years old (April 30th, 2007)
 * they/them
 * from USA, North Carolina
