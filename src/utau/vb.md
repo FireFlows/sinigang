@@ -70,7 +70,6 @@ ust: <a href="https://youtu.be/sr6DlS0VI-8">まきの</a>
   <source src="/assets/utau/mp3/selfconference.wav" type="audio/wav">
 </audio>
 
-
 <button onclick="window.location.href = '/assets/utau/zip/shiro20261004.zip'">Direct Download</button><br>
 
 <a href="https://bowlroll.net/file/361800">Alternate download link (bowlroll)</a>

@@ -118,7 +118,7 @@ The content of this site is under [CC-BY-SA](https://creativecommons.org/license
 
 > I was inspired by a post I saw to add more accessibility features to my website.
 
-**This is also OK!** See above. (Of course, I think it'd be best to link the post in question, but I really don't care.) 
+**This is also OK!** See above. (Of course, I think it'd be best to link the post in question, but I really don't care.)  
 
 </details>
 
