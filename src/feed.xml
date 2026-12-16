@@ -8,6 +8,26 @@
     <language>en-US</language>
     <lastBuildDate>Fri, 11 Dec 2026 10:00:00 -0500</lastBuildDate>
     <docs>https://www.rssboard.org/rss-specification</docs>
+
+	<item>
+	<pubDate> Wed, 16 Dec 2026 07:00:00 -0500</pubDate>
+	<title> December 16, 2026 </title>
+	<link>https://sinigang.neocities.org</link>
+	<description>
+	&lt;li>removed tag pagination because it did not work as intended and i got frustrated (rip) maybe you'll come back someday but for now please use ctrl+f
+	&lt;li>internal css edits
+	&lt;li> external css edits
+	&lt;li> moved /utau/home to just /utau 
+	&lt;li> edited url of posts
+	&lt;li>new bookmarks
+	&lt;li> new song of the whenever
+	&lt;li> internal editing to /posts/debitbit
+	&lt;li> miscellaneous
+	</description>
+	</item>
+
+
+
 	<item>
 	<pubDate>Sun, 13 Dec 2026 08:00:00 -0500</pubDate>
 	<title>December 13, 2026</title>

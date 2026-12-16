@@ -28,7 +28,7 @@ My favorite HTML tag is the anchor tag, so here are a bunch of anchor tags, all 
 [Axetrax1's Calogado Dungeon](https://axetrax1.neocities.org/calogado/home) (not mobile compatible)
 : The only other person talking about Calogado extensively on Neocities. The design is very cute! The drawings are very cute! Love!
 
-<a href="https://brennan.day">Brennan's Weblog</a>
+[Brennan's Weblog](https://brennan.day)
 : Good articles, has done a lot of stuff for the IndieWeb community. Always has nice responsive layouts for his websites.
 
 <a href="https://bechnokid.com/"> Bechno Kid's Hideout</a>
