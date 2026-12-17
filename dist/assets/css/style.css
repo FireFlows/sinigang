@@ -69,7 +69,7 @@ header {
 }
 body {
     margin-right: 15rem;
-    line-height: 30px;
+    line-height: 1.95rem;
     background-color: var(--bg);
     color: var(--main);
     font-family: IBM Plex Sans JP, sans-serif;
@@ -228,6 +228,12 @@ sup a {
     color: var(--accent);
 }
 
+s, 
+strike {
+    text-decoration-color: var(--accent);
+    text-decoration-thickness: 3px;
+}
+
 .showmobile {
     display:none;
 }
@@ -320,7 +326,6 @@ Responsiveness
 @media screen and (max-width: 500px) {
     body {
         font-size:16.5px;
-        line-height: 25px;
     }
     main {
         margin:1rem;

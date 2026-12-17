@@ -38,6 +38,7 @@ changes
 * post: idk something positive
 * add avatar to /calogado
 * mirror site to github pages
+* mirror site to... nekoweb!?
 
 https://aishagpt.love/ I want to add something like This
 https://nomnomnami.com/ask/ or this
@@ -97,3 +98,4 @@ O__O
 https://www.tumblr.com/minothtime/785249906716803072/linguistic-games-a-non-comprehensive-list
 
 https://bjhess.com/posts/you-re-a-blogger-not-an-essayist
+https://cassidoo.co/post/things-to-do-on-your-website/
