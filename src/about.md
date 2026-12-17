@@ -9,7 +9,7 @@ date: git Last Modified
 * from USA, North Carolina
 * [autistic ADHDer](/posts/disability)
 * mixed Filipino/white
-* speaks English, <span lang="ja">少し日本語</span>, <span lang="zh">和一点中文</span>
+* speaks English, <span lang="ja">少し日本語</span>, <span lang="zh">和一点中文</span> 
 
 <details><summary>Fire Fun Facts</summary>
 
