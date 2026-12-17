@@ -13,3 +13,5 @@ date: git Last Modified
 * [realfire7541@gmail.com](mailto:realfire7541@gmail.com) 
 
 I prefer communication through email, but Tumblr is your next best option. If you need to contact me but can't do it through any of the above methods, you can use [my guestbook](guestbook).
+
+These are pretty much my only public accounts, so if you see any others they're either 1. not me or 2. not used enough to list.

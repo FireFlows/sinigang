@@ -133,7 +133,7 @@ h4 {
 h1 {
     line-height: 2.5rem;
     background-color: var(--aside);
-    padding:8px;
+    padding: 8px;
 }
 h2 {
     width: fit-content;
@@ -314,12 +314,13 @@ Responsiveness
         display: none;
     }
     .showmobile {
-    display: contents;
+        display: contents;
   }
 }
 @media screen and (max-width: 500px) {
     body {
         font-size:16.5px;
+        line-height: 25px;
     }
     main {
         margin:1rem;
