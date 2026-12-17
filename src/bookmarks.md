@@ -300,7 +300,7 @@ My favorite HTML tag is the anchor tag, so here are a bunch of anchor tags, all 
 : Extensive demo of <a href="https://store.steampowered.com/app/1794680/Vampire_Survivors/">the full game</a>
 
 ### Wordle-likes
-Games that change their answer every day and end in "-le"
+Games that change their answer every day and end in "-le" 
 
 <a href="https://globle-game.com">Globle</a> 
 : Guess a country and it'll show how far away your guess is from the mystery country
