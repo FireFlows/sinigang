@@ -4,7 +4,7 @@ layout: "main.html"
 date: git Last Modified
 ---
 <style>
-div {text-decoration:none;}
+div {border:none;}
 </style>
 
 Various web-related things like buttons, stamps, webrings, etc.
@@ -81,7 +81,7 @@ Fave Calogado variant : Yamai. This is a clique I just made up
 Fave Vocaloid Producers : d.j. xaneiro, FLAVOR FOLEY, frog96, iyowa, john, Masarada, NILFRUITS, Onuma Parsley, r-906, Sasuke Haraguchi, Satou no Kanzume, Sheeno Mirin, Yomitan Akane, ~~I made this one up too sorry~~
 
 ## Fanlistings
-[![Miku fanlisting](/assets/img/mikuv250x50.png)](https://mikufan3939.neocities.org/fanlist/home) [![UTAU fanlisting](/assets/img/utau50x50.PNG)](https://toonilumi.neocities.org/fanlistings/everyonesvoice)
+[![Miku fanlisting](/assets/img/mikuv250x50.png)](https://mikufan3939.neocities.org/fanlist/home) [![UTAU fanlisting](/assets/img/utau50x50.PNG)](https://toonilumi.neocities.org/fanlistings/everyonesvoice) [![Flavor Foley](/assets/img/ff50x50.png)](https://lazer-bunny.neocities.org/fanlisting/ff/)
 
 ## Webrings
 <a href="https://baccyflap.com/noai/?prv&s=ksn" target="_top" title="previous"><</a>

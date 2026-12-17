@@ -12,32 +12,12 @@ body {
   font-size: 20px;
   font-family: Georgia, serif;
   line-height: 1.4;
-  color: #444;
+  color: #454545;
   background: var(--bgcolor);
-  position: relative;
-  max-width: 64em;  /* remove this for a full-width layout */
-  margin: 0 auto;  /* centers the layout */
+  max-width: 1200px;  /* remove this for a full-width layout */
+  margin: 5% auto;  /* centers the layout */
 }
-
-/* ------- Sections ------- */
-
-section {
-  padding: calc(6em + 5vw) 5vw 1000vw 5vw;  /* ! Everything below is needed ! */
-  display: none;
-  position: absolute;
-  top: 0;
-  min-height: 100vh;
-  width: 100%;
-  background: #fffdfb;
-}
-
-section:target { /* Show section */
-  display: block;
-}
-
-section#home { /* Show #home by default */
-  display: block;
-}
+main {margin:5%;}
 
 /* ------- Header ------- */
 
@@ -45,7 +25,6 @@ header {
   padding: 5vw 5vw 0 5vw;
   display: flex;
   flex-wrap: wrap;
-  position: absolute;
   width: 100%;
   z-index: 2;
 }
@@ -55,7 +34,6 @@ margin:0;
   font-size: 1em;
   flex: 1; /* pushes nav to the right */
   white-space: nowrap;
-  padding: 0 5vw 0em 0;
 }
 
 nav a:not(:last-of-type) {
@@ -67,7 +45,6 @@ nav a:not(:last-of-type) {
         width:100%;
     }
     body{
-        margin:8px;
         font-size: 16px;
     }
 img,video {max-height:100%;max-width:100%;}
@@ -86,11 +63,11 @@ h2 {
 img, video {
     max-height:50%;
     max-width:50%;
-    border: 5px solid #444;
+    border: 5px solid #454545;
 }
 a{
-    color:#444;
-    text-decoration: underline #444 2px;
+    color:#454545;
+    text-decoration: underline #454545 2px;
 }
 a:hover {
     background-color: lightgreen;
@@ -142,14 +119,13 @@ input:checked + small {
         The Calzone
       </h1>
       <nav>
-        <a href="#home">Home</a>
+        <a href="#">Top</a>
         <a href="#gallery">Gallery</a>
         <a href="#covers">Covers</a>
         <a href="/">back to main</a>
       </nav>
     </header>
 <main>
-<section id="home">
 <p> It's the Calogado Zone of my website. Or, as I like to call it, the Calzone. IDRK what to put here but I needed to put more Caloslop on my website. <strong>Work in progress.</strong></p>
 
 <h2>Who?</h2>
@@ -189,11 +165,7 @@ input:checked + small {
 
 <p>Also, <i>who asked avogado6 about webshrines!?</i> I can't believe it...is there a webmaster I don't know about posting about Calogado!!? Please tell me. I would love to start an organization.</p>
 
-</section>
-
-<section id="gallery">
-
-<h2>Gallery</h2>
+<h2 id="gallery">Gallery</h2>
 <p>I would like to show off some drawings I did. (not in order)</p>
 <div class="gallery">
 <img id="galimg" src="/assets/img/calogado/IMG_2585.PNG" alt="Heki and Calogado in maid dresses.">
@@ -214,9 +186,6 @@ input:checked + small {
 <h2>Wow your art is so cute can I make it my PFP</h2>
 <p>Any personal use of my art is fine as long as you credit me</p>
 
-</section>
-
-<section id="covers">
 <h2>Covers</h2>
 <p>A while ago, I did an Ongentoro parody of DebitBit. Maybe that makes no sense but hopefully it will once you watch this video:</p>
 <video width="600" controls>

@@ -15,5 +15,5 @@ date: git Last Modified
 		month:"long",
 		day: "numeric",
 		year:"numeric"
-    } )}}) </span>in {% set comma = joiner() %}{% for tag in post.data.tags %}{{comma()}} {{ tag }}{%- endfor %}</span></p>
+    } )}}) </span></span></p>
 {% endfor %}
