@@ -28,7 +28,7 @@ read more about me in [/about](/about) and find out what I'm doing [/now](/now)!
 
 ## Points of interest
 
-If you're into Vocaloid/UTAU, check out my [post on Ongentoro](/posts/ongentoro), my [post on DebitBit](/posts/debitbit), my [Calogado page](calogado), or, (of course,) my [UTAU subsite](/utau). ~~I'm realizing a lot of my site is very Vocaloid-specific. Sorry, sorry. I like it too much, okay? I can talk about other things too.~~
+If you're into Vocaloid/UTAU, check out my [post on Ongentoro](/posts/ongentoro), my [post on DebitBit](/posts/debitbit), my [Calogado page](calogado), or, (of course,) my [UTAU subsite](/utau). ~~I'm realizing a lot of my site is very Vocaloid-specific. Sorry, sorry. I like it too much, okay? I can talk about other things too.~~ 
 
 ## status.cafe widget
 <div id="statuscafe"><div id="statuscafe-username"></div><div id="statuscafe-content"></div></div>
