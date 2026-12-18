@@ -70,6 +70,9 @@ My favorite HTML tag is the anchor tag, so here are a bunch of anchor tags, all 
 <a href="https://megapoopfart.neocities.org/">Poopfart's Place</a> (not mobile compatible)
 : Love the bold aesthetic on this one! 
 
+[The Ratlands](https://ratlands.net/)
+: The webmaster's personality is truly on display here. It's funny and there's a lot of fun things.
+
 <a href="https://reigen.moe/">reigen.moe</a> (bright lights and moving images)
 : Really good art. Also, very funny. I've only watched the first season of Mob Psycho but I do remember liking it. This site has the only tasteful use of bright lights that I've seen. (It fits, too. Because of Reigen.)
 
@@ -188,6 +191,7 @@ My favorite HTML tag is the anchor tag, so here are a bunch of anchor tags, all 
 ### IPA
 
 <a href="https://www.ipachart.com/">Interactive IPA Chart</a> 
+: Click on a sound to hear its sound!
 
 <a href="https://ipa-reader.com">IPA Reader</a>
 : Reads out IPA in a TTS voice of your choice 
