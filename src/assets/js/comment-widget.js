@@ -130,7 +130,7 @@ if (s_wordFilterOn) {
     v_filteredWords = new RegExp(String.raw `\b(${v_filteredWords})\b`, 'ig');
 }
 
-// The fake button is just a dummy placeholder for when comments are closed
+// The fake button is just a dummy/placeholder  for when comments are closed
 let c_submitButton;
 if (s_commentsOpen) {c_submitButton = document.getElementById('c_submitButton')}
 else {c_submitButton = document.createElement('button')}

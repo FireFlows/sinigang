@@ -11,9 +11,9 @@ Various web-related things like buttons, stamps, webrings, etc.
 
 ## Art
 
-I love to draw. I don't plan on creating a gallery *but* I've created [a zip file](https://drive.google.com/uc?export=download&id=1bjlrfSyNtxGPTc1rab_k4rwljNeCJU6B) which has some of my art. **File last updated: 2026-12-18**
+I love to draw. I don't plan on creating a gallery *but* I've created [a zip file](https://drive.google.com/uc?export=download&id=1bjlrfSyNtxGPTc1rab_k4rwljNeCJU6B) which has some of my art. **File last updated: December 18, 2026**
 
-I post my art on Tumblr [withs the hashtag #my art](https://www.tumblr.com/fire7541/tagged/my%20art), on [Twitter](https://twitter.com/fire7541), and my website (you're here). If you see my art somewhere else, it's honestly probably also me though I haven't encountered anyone reposting my artwork
+I post my art on Tumblr [with the hashtag #my art](https://www.tumblr.com/fire7541/tagged/my%20art), on [Twitter](https://twitter.com/fire7541), and my website (you're here). If you see my art somewhere else, it's honestly probably also me though I haven't encountered anyone reposting my artwork
 
 ### Guidelines
 * Personal use OK 
@@ -23,7 +23,7 @@ I post my art on Tumblr [withs the hashtag #my art](https://www.tumblr.com/fire7
 
 ## Button
 
-After popular demand ~~like one person asked me a few months ago~~, I finally created not just one, but *two* buttons! You can slap them wherever! Hotlinking is fine, but the design may change in the future, and I think it's just better practice to host things on your own site.
+After popular demand ~~like one person asked me a few months ago~~, I finally created not just one, but *two* buttons! You can slap them wherever, permission not required!! Hotlinking is fine, but the design may change in the future, and I think it's just better practice to host things on your own site.
 
 <img src="/assets/img/button.jpg" alt="A small button of a black-haired character with red glasses. Their mouth is opem 'Sinigang' is written to the left." style="image-rendering: pixelated;">
 <img src="/assets/img/buttonALT.jpg" alt="Ditto, with no mouth." style="image-rendering: pixelated;">
