@@ -11,8 +11,8 @@ date: git Last Modified
     * [Terms](utau/tou)
     * [Resources](utau/resources)
     * [Extra](utau/extra)
-* [Posts](posts) — my posts. Listed from newest to oldest:
-    <ul> {% for post in collections.postsFolder %}<li> <a href="{{ post.url }}"> {{ post.data.title }}</a></li> {% endfor %} </ul>
+* [Posts](posts) — my posts. Listed from oldest to newest:
+    <ul> {% for post in collections.postsFolder | reverse %}<li> <a href="{{ post.url }}"> {{ post.data.title }}</a></li> {% endfor %} </ul>
 * [Web Stuff](stuff) — graphics, cliques, fanlistings, webrings, etc.
 * [Elsewhere](elsewhere) — other places I'm at
 * [Guestbook](guestbook) — leave a message!

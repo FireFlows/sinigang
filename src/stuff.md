@@ -107,3 +107,15 @@ Fave Vocaloid Producers : d.j. xaneiro, FLAVOR FOLEY, frog96, iyowa, john, Masar
 </div>    
     
 <div id="vocaring"></div><link rel="stylesheet" href="https://electric-tenshi.nekoweb.org/vocaring/vocaring.css"><script src="https://electric-tenshi.nekoweb.org/vocaring/vocaring-variables.js"></script><script src="https://electric-tenshi.nekoweb.org/vocaring/vocaring-widget.js"></script></div>
+
+### Quiz result
+
+<div class="results" style="width: 200px;background-color: #fff;color: #000;padding: 10px;border: 1px solid;margin: 0 auto;font-family: 'Times New Roman';">
+      <p style="margin: 0">This page is protected by a</p>
+      <h1 class="title" style="background-color:white;margin: 0">CAT</h1>
+      <img class="image" style="max-width: 160px;border: 1px solid" alt="CAT" src="https://i.ibb.co/Bc2KW7v/cat.jpg">
+      <p class="description">Cats are believed to be the only mammals who don't taste sweetness.</p>
+      <small>
+        <a style="color:black;text-decoration-color:black;" href="https://hekate.neocities.org">Want your own? Visit hekate.neocities.org!</a>
+      </small>
+    </div>

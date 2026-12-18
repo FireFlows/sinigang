@@ -9,19 +9,6 @@ Thanks for viewing
 * Please do not enable hotlink protection; it breaks some of your webrings
 * Please do not add the site last updated thing to the utau footer unless you would like that to show up on every neocities status update whatever grrr growlws
 
-changes
-- removed tag pagination (RIP) because it didn't work the way i wanted it to
-- internal css edits
-- external css edits
-- moved /utau/home to just /utau 
-- gave names to all my posts
-- new post 
-- new bookmarks
-- new COVER
-- new song of the whenever
-- internal editing to /posts/debitbit 
-- etc
-
 ## to add
 * make every link list into a description list
 * squoosh images
@@ -34,9 +21,7 @@ changes
 * post: how to spot ai fanfiction
 * post: about quitting spotify + stress with last.fn
 * post: favorite vocaloid songs of 2026
-* post: in case of death
 * post: idk something positive
-* add avatar to /calogado
 * mirror site to github pages
 * mirror site to... nekoweb!?
 
@@ -104,3 +89,5 @@ https://cassidoo.co/post/things-to-do-on-your-website/
 
 https://tyoma.cool/garden/posts/2024-09-30-The-Cooler-TYOMA.COOL.html
 https://suboptimalism.neocities.org/writings/yesterweb
+https://en.wikipedia.org/wiki/CSS#Summary_of_selector_syntax
+https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Text_styling/Fundamentals#web_safe_fonts

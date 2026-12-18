@@ -53,6 +53,7 @@ I like these but a bit less
 * **Drawing program**: Procreate, rarely Clip Studio Paint (iPad), Krita or MSPaint (laptop)
 * **Drawing tablet**: Wacom Bamboo CTH-670
 * **Earbuds**: Airpods Pro 3
+* **IDE**: VSCode
 * **Laptop**: Lenovo IdeaPad Slim 3
 * **Microphone**: RODE NT-USB Mini
 * **Phone**: iPhone 11
@@ -70,7 +71,9 @@ make a table?
 ## About the Website
 
 ### Colophon
-Built with [Eleventy](https://www.11ty.dev/) (and LOVE) using VSCode on a 1920 x 1200 display. The favicon is [Toss Face's rabbit face emoji](https://emojipedia.org/toss-face/1.6/rabbit-face). The fonts used on this website are IBM Plex Sans JP and Inter.
+Built with [Eleventy](https://www.11ty.dev/) (and LOVE) using VSCode on a 1920 x 1200 display. The favicon is [Toss Face's rabbit face emoji](https://emojipedia.org/toss-face/1.6/rabbit-face). 
+
+The fonts used on this website are IBM Plex Sans JP (body) and Inter (header). Inter might be my favorite font, and I wanted a font that would look good in Japanese and English since there are large amounts of Japanese text on some my pages.
 
 ### License
 

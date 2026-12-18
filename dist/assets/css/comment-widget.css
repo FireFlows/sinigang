@@ -95,12 +95,12 @@
 }
 .c-input {
     padding: 4px;
-    color:black;
+    color:var(--main);
 }
 .c-input:focus {border: 1px solid var(--main);}
 
 .c-textInput {
-    color:black;
+    color:var(--main);
     width: calc(100% - 10px);
     max-width: 900px;
     resize: none;

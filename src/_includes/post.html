@@ -19,7 +19,6 @@
 <article>
 	{{ content | safe }}
 </article>
-<!-- template.njk -->
 {% set previousPost = collections.postsFolder | getNextCollectionItem %}
 {% set nextPost = collections.postsFolder | getPreviousCollectionItem %}
 {% if previousPost or nextPost %}
