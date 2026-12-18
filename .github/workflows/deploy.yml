@@ -1,26 +1,3 @@
-name: Deploy to neocities
-
-# only run on changes to main. Use main or master depending on whatever your default branch is called.
-on:
-  push:
-    branches:
-      - main
-
-concurrency: # prevent concurrent deploys doing strange things
-  group: deploy-to-neocities
-  cancel-in-progress: true
-
-jobs:
-  deploy:
-    runs-on: ubuntu-latest
-
-    steps:
-    - uses: actions/checkout@v4
-    - name: Deploy to neocities
-      uses: bcomnes/deploy-to-neocities@v3
-      with:
-        api_key: ${{ secrets.NEOCITIES_API_TOKEN }}
-        cleanup: true
-        neocities_supporter: true 
-        preview_before_deploy: false
-        dist_dir: dist
+version https://git-lfs.github.com/spec/v1
+oid sha256:2b692434feb4dea005f722836bc0b050436c89f4ac89d0adaf182a3f4028f332
+size 632

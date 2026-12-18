@@ -1,17 +1,3 @@
----
-title: "Elsewhere"
-layout: "main.html"
-date: git Last Modified
----
-* [Art Fight](https://artfight.net/~0430)
-* [Ko-fi](https://ko-fi.com/fire7541)
-* [Neocities site profile](https://neocities.org/site/sinigang)
-* [Tumblr](https://fire7541.tumblr.com)
-* [Twitter](https://twitter.com/fire7541)
-* [VocaDB](https://vocadb.net/profile/sinigang)
-* [YouTube](https://www.youtube.com/@fire_7541)
-* [realfire7541@gmail.com](mailto:realfire7541@gmail.com) 
-
-I prefer communication through email, but Tumblr is your next best option. If you need to contact me but can't do it through any of the above methods, you can use [my guestbook](guestbook).
-
-These are pretty much my only public accounts, so if you see any others they're either 1. not me or 2. not used enough to list.
+version https://git-lfs.github.com/spec/v1
+oid sha256:8e0da6c07a149b41d9d83e66caf096087bb0b660597ef6c4739375733b15d7a0
+size 771

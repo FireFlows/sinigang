@@ -1,21 +1,3 @@
-{
-	"scripts": {
-		"start": "eleventy --serve --port=8080",
-		"reinst": "npm install --save-dev @11ty/eleventy",
-		"build": "eleventy"
-	},
-	"type": "module",
-	"name": "sinigang",
-	"version": "1.0.0",
-	"description": "",
-	"main": "eleventy.config.js",
-	"license": "ISC",
-	"devDependencies": {
-		"@11ty/eleventy": "^3.1.8"
-	},
-	"dependencies": {
-		"markdown-it-attrs": "^5.0.1",
-		"markdown-it-deflist": "^4.0.0",
-		"markdown-it-footnote": "^4.0.0"
-	}
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:c16670c33a9b352b23c670ab17989753ca56c37b403eba1bdf7d82bbb90794b7
+size 451

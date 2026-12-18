@@ -1,19 +1,3 @@
----
-title: "Posts"
-layout: "main.html"
-date: git Last Modified
----
-{% for post in collections.postsFolder %}
-<p><a style="font-weight:700;" href="{{ post.url }}"> {{ post.data.title }}</a> 
-  <br><span style="font-size:.95rem;"> {{ post.data.created.toLocaleString('en-US', {
-    timeZone: "UTC",
-		month:"long",
-		day: "numeric",
-		year:"numeric"
-    }) }} 
-  <span style="font-size:.75rem">(updated {{ post.date.toLocaleString('en-US', {
-		month:"long",
-		day: "numeric",
-		year:"numeric"
-    } )}}) </span></span></p>
-{% endfor %}
+version https://git-lfs.github.com/spec/v1
+oid sha256:23fec1cfb1b68ef9488165e9a10c72c0029efc39292ecbd494121cbccee02a23
+size 533

@@ -1,7 +1,3 @@
-## What's this?
-This is the code for my personal website. I created it using the static site generator (SSG) Eleventy. 
-
-## Why's this?
-I love free and open-source software, so I've publicized and released my code here, on GitHub, for anyone to do whatever they want with. Have at it. You can just take a look, get inspired, copy my code to use as a template for your own website, sell my code (? dunno why but sure), etc., all without giving me credit. I don't care. 
-
-If you're using my site's **content**, please credit me. Otherwise everything else above applies. Thanks
+version https://git-lfs.github.com/spec/v1
+oid sha256:8f0b8545a30bb07db2940fc76f8a1c8ead54df6e68ff9f622b3883721456d78d
+size 575
