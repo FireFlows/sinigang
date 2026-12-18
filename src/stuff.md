@@ -11,7 +11,7 @@ Various web-related things like buttons, stamps, webrings, etc.
 
 ## Art
 
-I love to draw. I don't plan on creating a gallery *but* I've created [a zip file](https://drive.google.com/uc?export=download&id=1bjlrfSyNtxGPTc1rab_k4rwljNeCJU6B) which includes *some* of my art (definitely not all or most but I'll try to keep up with it). **Note that some drawings may be unpleasant to some; please read the "readme" file for more details.**
+I love to draw. I don't plan on creating a gallery *but* I've created [a zip file](https://drive.google.com/uc?export=download&id=1bjlrfSyNtxGPTc1rab_k4rwljNeCJU6B) which has some of my art. **File last updated: 2026-12-18**
 
 I post my art on Tumblr [withs the hashtag #my art](https://www.tumblr.com/fire7541/tagged/my%20art), on [Twitter](https://twitter.com/fire7541), and my website (you're here). If you see my art somewhere else, it's honestly probably also me though I haven't encountered anyone reposting my artwork
 
