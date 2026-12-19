@@ -6,15 +6,20 @@
     --bg: light-dark(#fafafa, #18151b);
     --aside: light-dark(#eee, #26212b);
     --accent: light-dark(#7541b9, #BF8FFF);
-    --bq: light-dark(hsl(269, 14%, 35%),hsl(273, 12%, 71%));
+    --bq: light-dark(#594d66,#b6acbe);
     --green: light-dark(#097B1E, #27E757);
+    --red: light-dark(#A90A0A, #FF7F6B);
+    --orange: light-dark(#7D4D17, #F9A23E);
     --blue: light-dark(#147094, #47B9E6);
+    --indigo: light-dark(#3511C5, #B1A0F8);
+    --pink: light-dark(#8A0F63, #FD77D3);
+
 }
 .npf_color_pheobe {
-    color: #db2408;
+    color: var(--red)
 }
 .npf_color_monica{
-    color: #d48429;
+    color: var(--orange);
 }
 .npf_color_ross {
     color: var(--green);
@@ -23,10 +28,10 @@
     color: var(--blue);
 }
 .npf_color_niles {
-    color: #5e3aee;
+    color: var(--indigo);
 }
 .npf_color_chandler {
-    color: #c2218f;
+    color: var(--pink);
 }
 .skip-to-content-link {
     position: absolute;
