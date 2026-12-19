@@ -22,5 +22,5 @@ Currently (December 12, 2026), I've played in full Chants of Senaar, and played 
 
 [^1]: the Bards' language, which just so happened to be my favorite language, because of how different it is from English. I also love the inspiration from the Devanagari script
 
-[^2]: but Esperanto was created so "anyone" could learn it easily. (It's mainly based off of Indo-European/Romance languages ... and it's quite similar to English ...)
+[^2]: but Esperanto was created so "anyone" could learn it easily. (It's mainly based off of Indo-European/Romance languages… and it's quite similar to English …)
 

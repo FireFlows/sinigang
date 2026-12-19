@@ -109,7 +109,7 @@ I love answering questions. Here are a hundred of my answers. [Source for questi
 <dd>I don't think so
 
 <dt>33. what emoticon do you use most?
-<dd>This question made me realize I haven't been into using emoticons for quite a while...fuck.
+<dd>This question made me realize I haven't been into using emoticons for quite a while… fuck.
 
 <dt>34. can a miracle certainly occur?
 <dd>Ah, if this is a reference to something I don't know it.
@@ -151,7 +151,7 @@ I love answering questions. Here are a hundred of my answers. [Source for questi
 <dd>I do 
 
 <dt>47. whats one thing you cant stand that everyone else loves?
-<dd>I don't know... gacha games, maybe.
+<dd>I don't know… gacha games, maybe.
 
 <dt>48. what books did you like as a kid?
 <dd>I literally read anything. I think my favorites were the funny ones, like Diary of a Wimpy Kid.
@@ -286,7 +286,7 @@ I love answering questions. Here are a hundred of my answers. [Source for questi
 <dd>I liked a bunch of TV shows, mainly the ones on PBS Kids.
 
 <dt>92. whats the silliest hat you own?
-<dd>I have sensory issues involving hats... (sighs forlornly).
+<dd>I have sensory issues involving hats… (sighs forlornly).
 
 <dt>93. what album/song do you're feeling angsty
 <dd>I don't have mood playlists I just shuffle my big ass music playlist

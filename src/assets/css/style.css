@@ -2,13 +2,13 @@
 @import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+JP&display=swap');
 :root {
     color-scheme: light dark;
-    --main: light-dark(#342E38, #f6f2f9);
+    --main: light-dark(#1A171C, #f6f2f9);
     --bg: light-dark(#fafafa, #18151b);
     --aside: light-dark(#eee, #26212b);
     --accent: light-dark(#7541b9, #BF8FFF);
-    --bq: light-dark(#635570,#aea2b6);
-    --green: light-dark(#097B1E, #17CF45);
-    --blue: light-dark(#147094, #2BAFE3);
+    --bq: light-dark(hsl(269, 14%, 35%),hsl(273, 12%, 71%));
+    --green: light-dark(#097B1E, #27E757);
+    --blue: light-dark(#147094, #47B9E6);
 }
 .npf_color_pheobe {
     color: #db2408;
@@ -87,7 +87,7 @@ aside {
 } 
 nav {    
     font-weight: 700;
-    font-family: Inter, sans-serif;
+    font-family: "Inter", sans-serif;
     padding: 0;
     margin: 0;
     a, 
@@ -106,7 +106,7 @@ footer {
     margin-left: 14rem;
 }
 :heading {
-    font-family: Inter, sans-serif;
+    font-family: "Inter", sans-serif;
 }
 h1 {
     line-height: 2.5rem;
@@ -158,11 +158,11 @@ blockquote {
     p:last-child {
         margin-bottom: 0;
     }
-    border-left: 6px solid var(--bq);
-    background-color: var(--aside);
+    border-left: 8px solid var(--bq);
+    background: var(--aside);
     padding: 16px 20px;
     margin-left: 30px;
-    width:fit-content;
+    width: fit-content;
     max-width:70%;
 }
 a {
@@ -193,7 +193,7 @@ b {
 sup {
     line-height: 1;
     & a {
-    font-size:.8rem;
+    font-size: .8rem;
     text-decoration: none;
     color: var(--accent);
     }

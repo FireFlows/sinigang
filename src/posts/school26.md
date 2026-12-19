@@ -7,7 +7,7 @@ tags:
     - personal
 ---
 
-It's the end of July, meaning school's back in session next month. It'll be my first year of college... kind of. 
+It's the end of July, meaning school's back in session next month. It'll be my first year of college… kind of. 
 
 I've always been bad at school. I had bad grades, the teachers had issues with me, and none of the kids wanted to even look at me; I wondered in elementary school if I was invisible, since no one paid attention to me. I would try to get my peers' attention, but they ignored me every single time.
 
@@ -35,7 +35,7 @@ By the time I was diagnosed, my first semester of college had already passed. Ca
 
 I either failed or withdrew from all my classes. My GPA was at a resounding 0. Zero point zero. 
 
-College is strange. In high school, I was able to get up at like 7 AM ~~most of the time~~, but now I can barely drag myself out of bed at 12 PM. Classes are short, and you're not forced to be on campus for 7 hours a day, so most assignments are technically homework. I'm not bad at homework, necessarily, just bad at *doing* homework. This is a common pitfall for many ADHDers. They're very motivated and passionate... about the wrong things.
+College is strange. In high school, I was able to get up at like 7 AM ~~most of the time~~, but now I can barely drag myself out of bed at 12 PM. Classes are short, and you're not forced to be on campus for 7 hours a day, so most assignments are technically homework. I'm not bad at homework, necessarily, just bad at *doing* homework. This is a common pitfall for many ADHDers. They're very motivated and passionate… about the wrong things.
 
 In the middle of February, I was practically forced to withdraw from my second semester classes since I was not gonna make it. I thought I could handle it but I couldn't. But despite that, I was so happy. I was freed from college. I didn't have to go to school. I didn't have to get a job. I didn't have to do anything except sit on my ass all day. 
 
@@ -43,7 +43,7 @@ My birthday is near the end of the school year. I love celebrating my birthday, 
 
 But all good things come to an end, and now I have to go back to college. In my about page, I say I want to become a translator for Japanese. I want to major in linguistics, minor in Japanese, and study abroad in Japan. I can't do any of that if I don't go to college, so to fulfill my dreams, I have to do it.
 
-But, also, I love learning. Linguistics has been an intense interest of mine for a while, and it would be great to get an actual diploma in it. Since I'm a hobbyist, I might relearn a lot of things, but I hope to be taught many things too. Plus, I get to prepend all my posts with "as a person with a degree in linguistics..."
+But, also, I love learning. Linguistics has been an intense interest of mine for a while, and it would be great to get an actual diploma in it. Since I'm a hobbyist, I might relearn a lot of things, but I hope to be taught many things too. Plus, I get to prepend all my posts with "as a person with a degree in linguistics…"
 
 Maybe learning about something I'm actually interested in will give me a leg-up.
 

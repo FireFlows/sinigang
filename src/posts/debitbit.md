@@ -276,8 +276,8 @@ haai yoku kiitee<br>
 tsugo no warui houkoku mo yoku kiitee</i></p>
 
 <p class="npf_color_ross">
-Okay, listen closely.<br>
-Listen closely to my inconvenient reports, too.</p>
+Okay, come and concentrate.<br>
+And concentrate, too, on the bad news that I say</p>
 
 The first line, <span class="npf_color_ross" lang="ja">はーいよく聞いてー</span>, is <a href="https://vocadb.net/Ar/195347">Calogado (Kasuka)</a>'s only line in the song, and it's a good one!
 
@@ -292,7 +292,7 @@ maegari kenkou henkyaku kangaetee</i></p>
 
 <p class="npf_color_ross">
 Okay, go and contemplate<br>
-Contemplate getting an advance on your health</p>
+Contemplate an advance on your health, okay?</p>
 
 The dictionary will tell you 前借 is *zenshaku*, and normally that's true, but it's pronounced like *maegari* here. In other words, it's pronounced as if it was written 前借り. (These basically mean the same thing)
 

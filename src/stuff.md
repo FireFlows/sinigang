@@ -74,7 +74,7 @@ I am an [EDM/drum and bass](https://reef.kingdra.net/) connoisseur
 
 [~~un~~problematic blorbo](https://reef.kingdra.net/) > Eito Aotsuki
 
-[VSynth](https://toonilumi.neocities.org/text_cliques) ♫ Hatsune Miku, vflower, Kasane Teto, Adachi Rei, Nurse Robot Type T, Gekiyaku, Calogado, Mayoi Heki, Defoko, Michishirube Kiro, Denka Shaa ... (goes on indefinitely)
+[VSynth](https://toonilumi.neocities.org/text_cliques) ♫ Hatsune Miku, vflower, Kasane Teto, Adachi Rei, Nurse Robot Type T, Gekiyaku, Calogado, Mayoi Heki, Defoko, Michishirube Kiro, Denka Shaa… (goes on indefinitely)
 
 Fave Calogado variant : Yamai. This is a clique I just made up
 

@@ -6,6 +6,9 @@ I don't use my actual notes app on my phone or anything so this is the next best
 Thanks for viewing 
 ####################################
 
+emdash code: alt + 0151 —
+ellipsis code alt + 0133 …
+
 * Please do not enable hotlink protection; it breaks some of your webrings
 * Please do not add the site last updated thing to the utau footer unless you would like that to show up on every neocities status update whatever grrr growlws
 
