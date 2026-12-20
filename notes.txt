@@ -17,7 +17,7 @@ ellipsis code alt + 0133 …
 * squoosh images
 * buy custom domain sinigang.net ?
 * get custom domain utau.sinigang.net ?
-* organization of webrings (maybe into some sort of grid thing) like jbc.lol < Is this even possible?
+* seriously fix webring formatting
 
 * # header links
 * post: guide to creating an utau

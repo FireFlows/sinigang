@@ -7,7 +7,7 @@ date: git Last Modified
 div h2 {
     border:none;
 }
-div img {
+#otp-1, #otp-2 {
     max-width:100%;
     max-height:100%;
 }
@@ -105,7 +105,9 @@ Fave Vocaloid Producers : d.j. xaneiro, FLAVOR FOLEY, frog96, iyowa, john, Masar
     <a href="https://gummyring.neocities.org"><img src="http://gummyring.neocities.org/gummyring-2color.png"></a><br>
         <a href="https://gummyring.neocities.org/?action=previous"><img src="http://gummyring.neocities.org/back.png"></a>
     <a href="https://gummyring.neocities.org"><img src="http://gummyring.neocities.org/gummyring.png"></a>
-        <a href="https://gummyring.neocities.org/?action=next"><img src="http://gummyring.neocities.org/next.png"></a> </div> <div id='fujoringout'>
+        <a href="https://gummyring.neocities.org/?action=next"><img src="http://gummyring.neocities.org/next.png"></a> </div> 
+    
+<div id='fujoringout'>
     <script type="text/javascript" src="https://pawpyrus.art/fujoringout/onionring/onionring-widget.js"></script>
     <script>document.getElementById('otp-1').src="/assets/img/frleft.jpg";</script> 
     <script>document.getElementById('otp-2').src="/assets/img/frright.jpg";</script></div> 

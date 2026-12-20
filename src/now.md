@@ -49,6 +49,6 @@ I never thought I would be excited to do math before, but I guess I kind of am n
 
 ### November 21, 2026
 
-Today's my aunt's birthday! I revamped the UTAU part of my website so it should look less ugly now. You may argue it is still a little ugly but I like simplicity. Check out the songs I have below in my status.cafe and Vocaloid playlist.
+Today's my aunt's birthday! I revamped the UTAU part of my website so it should look less ugly now. You may argue it is still a little ugly but I like simplicity. Check out the songs I have below in my status.cafe and Vocaloid playlist. 
 
 </details>
