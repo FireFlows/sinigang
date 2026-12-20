@@ -7,6 +7,10 @@ date: git Last Modified
 div h2 {
     border:none;
 }
+div img {
+    max-width:100%;
+    max-height:100%;
+}
 </style>
 
 Various web-related things like buttons, stamps, webrings, etc.
