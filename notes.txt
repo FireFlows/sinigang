@@ -18,9 +18,9 @@ ellipsis code alt + 0133 …
 * buy custom domain sinigang.net ?
 * get custom domain utau.sinigang.net ?
 * organization of webrings (maybe into some sort of grid thing) like jbc.lol < Is this even possible?
-* more posts! always! kyu! love!
+
 * # header links
-* guide to creating an utau
+* post: guide to creating an utau
 * post: how to spot ai fanfiction
 * post: about quitting spotify + stress with last.fn
 * post: favorite vocaloid songs of 2026
@@ -30,7 +30,6 @@ ellipsis code alt + 0133 …
     warnings: 
     outlinks: nnd / vocadb
 * post: idk something positive
-* post: design philosophy behind subpages
 * post: conventions! talk about the conventions you went and the one you're going to
     * side tangent about consumerism lowkey
 * mirror site to github pages

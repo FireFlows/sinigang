@@ -18,5 +18,5 @@ date: git Last Modified
 * [Guestbook](guestbook) — leave a message!
 * [Bookmarks](bookmarks) — outlinks
 * [Now](now) — what I'm up to
-* [The Calzone](calogado) — fanpage for the green UTAU. the green one
+* [The Calzone](calogado) — fanpage for the green one
 * [Sitemap](sitemap) — your current location!

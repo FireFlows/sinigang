@@ -31,13 +31,13 @@ My favorite HTML tag is the anchor tag, so here are a bunch of anchor tags, all 
 [Brennan's Weblog](https://brennan.day)
 : Good articles, has done a lot of stuff for the IndieWeb community. Always has nice responsive layouts for his websites.
 
-<a href="https://bechnokid.com/"> Bechno Kid's Hideout</a>
+[Bechno Kid's Hideout](https://bechnokid.com/)
 : Another inspiration for the layout, design, and design philosophy of my website. I've told my friends her site is one of my favorites on the IndieWeb. 
 
-<a href="https://changemymind.neocities.org/">Change my mind</a>
-: Another talented writer with interesting articles and other varied writings. Love the simplicity of the website.
+[Change my mind](https://changemymind.neocities.org/)
+: "I don't know where to put this stuff" is my favorite section. Entertaining writing with a minimalist presentation, aka an ideal website for me.
 
-<a href="https://howsoonisnow.org/">How soon is now?</a> (moving images)
+[How soon is now?](https://howsoonisnow.org/) (moving images)
 : I'm into the aesthetics of this one a lot. It's almost like an art project (complementary). I remember seeing it for the first time and being completely surprised!
 
 <a href="https://inkwrought.neocities.org/">Inkwrought</a>
@@ -58,20 +58,20 @@ My favorite HTML tag is the anchor tag, so here are a bunch of anchor tags, all 
 [Mevdik dot net](https://mevdik.net)
 : Her [guides](https://mevdik.net/guides/) are extremely comprehensive. Provides lots of help to neocitizens on the neocities subreddit. I'm obsessed with the cleanliness of her layout.
 
-<a href="https://n0thanky0u.neocities.org/">n0thanky0u</a>
-: Good blogposts. Minimalism is always nice to see!
+[n0thanky0u](https://n0thanky0u.neocities.org/)
+: I love reading through here; it's easy to read and has a lot of interesting blogposts. Another example of the Ideal Website.
 
-<a href="https://nonexistentfandomsfandom.neocities.org/index.html">Nonexistent Fandoms Fandom</a>
-: A website dedicated to things that don't (really) have a fandom. Great place to get lost in and learn about things you've never heard about in your life.
+[Nonexistent Fandoms Fandom](https://nonexistentfandomsfandom.neocities.org/index.html)
+: A website dedicated to things that don't (really) have a fandom. Great place to get lost in and learn about things you've never heard about in your life. We also share similar interests, it seems.
 
-<a href="https://nomnomnami.com/">Nami's site</a>
-: Yet another design inspiration! Nami's art is so cute (and I love their games too)! [Treat](https://nomnomnami.com/characters/treat) and I share a birthday, which I've always thought was cool.
+[Nami's site](https://nomnomnami.com/)
+: Nami's art is so cute (and I love their games too)! [Treat](https://nomnomnami.com/characters/treat) and I share a birthday, which I've always thought was cool. I was inspired a lot by Nami's design.
 
 <a href="https://megapoopfart.neocities.org/">Poopfart's Place</a> (not mobile compatible)
-: Love the bold aesthetic on this one! 
+: Good aesthetic sense. I love pink!!!
 
 [The Ratlands](https://ratlands.net/)
-: The webmaster's personality is truly on display here. It's funny and there's a lot of fun things.
+: The webmaster's personality is truly on display here. It's funny and there's a lot of fun things. The website itself has a fantastic design, absolutely no notes.
 
 <a href="https://reigen.moe/">reigen.moe</a> (bright lights and moving images)
 : Really good art. Also, very funny. I've only watched the first season of Mob Psycho but I do remember liking it. This site has the only tasteful use of bright lights that I've seen. (It fits, too. Because of Reigen.)

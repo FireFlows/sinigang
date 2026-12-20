@@ -32,13 +32,15 @@ If you're that paranoid about people stealing your layout, then honestly, you sh
 
 Plus, when you create a website, you're inherently putting your code out to everyone. One reason why I love webdev stuff so much is that other people are much better at it than me, so I learn from examining their code. Coding is for the people; disabling right-click is unnecessary gatekeeping.
 
-…which doesn't even work, BTW! If someone really wanted to steal your code, they could disable Javascript, use an extension to force-enable right-click, or simply press shift and right-click (at least on Firefox). Just accept people are going to be curious.
+…which doesn't even work, BTW! If someone really wanted to steal your code, they could disable Javascript, use an extension to force-enable right-click, or simply press shift and right-click (at least on Firefox). Just accept people are going to be curious. 
+
+Auugh, I saw a Neocities tutorial on YouTube earlier encouraging people to disable right-click, and it made me so mad. I should stop looking at things that make me mad. I don't even need a Neocities tutorial. 
 
 ### Accessibility and me: it's not just me! 
 
-I don't expect everyone on the Indie Web to cater to me specifically, but I know it's not just me: many others have expressed their grievances with certain indieweb "practices." By making your website inaccessible, you're turning away a lot of people who would otherwise love to read what you've written.
+I don't expect everyone on the Indie Web to cater to me specifically, but I know it's not just me: many others have expressed their grievances with certain indieweb practices. By making your website inaccessible, you're turning away a lot of people who would otherwise love to read what you've written.
 
-## Not just for disabled users
+### And it's not just for disabled users, either
 Making your website more accessible [makes it more pleasant for *all* users](https://www.w3.org/WAI/fundamentals/accessibility-intro/#what)!
 
 ## How my website is accessible

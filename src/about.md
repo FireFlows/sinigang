@@ -5,7 +5,7 @@ date: git Last Modified
 ---
 ## About the Webmaster
 * 19 years old (April 30th, 2007)
-* they/them
+* they/them (as in "gender unknown")
 * from USA, North Carolina
 * [autistic ADHDer](/posts/disability)
 * mixed Filipino/white
@@ -51,30 +51,31 @@ I like these but a bit less
 ### Uses
 * **Consoles**: LCD 256GB Steam Deck and Nintendo Switch Lite
 * **Drawing program**: Procreate, rarely Clip Studio Paint (iPad), Krita or MSPaint (laptop)
-* **Drawing tablet**: Wacom Bamboo CTH-670
 * **Earbuds**: Airpods Pro 3
-* **IDE**: VSCode
 * **Laptop**: Lenovo IdeaPad Slim 3
-    * Windows 11
-* **Microphone**: RODE NT-USB Mini
+    * **Drawing tablet**: Wacom Bamboo CTH-670
+    * **IDE**: VSCode
+    * **Microphone**: RODE NT-USB Mini
+    * **OS**: Windows 11
+    * **Web browser**: Firefox
 * **Phone**: iPhone 11
 * **RSS reader**: NetNewsWire
 * **Tablet**: iPad A16 (2025)
     * 1st gen Apple Pencil
 * **UTAU**: OpenUTAU, OREMO, vLabeler, setParam
-* **Web browser**: Firefox
 * **Word processor**: Ellipsus
 
 <!--
 make a table?
 -->
 
+
 ## About the Website
 
 ### Colophon
 Built with [Eleventy](https://www.11ty.dev/) (and LOVE) using VSCode on a 1920 x 1200 display. The favicon is [Toss Face's rabbit face emoji](https://emojipedia.org/toss-face/1.6/rabbit-face). 
 
-The fonts used on this website are IBM Plex Sans JP (body) and Inter (header). Inter might be my favorite font, and I wanted a font that would look good in Japanese and English since there are large amounts of Japanese text on some my pages.
+The fonts used on this website are IBM Plex Sans JP (body) and Inter (header). Inter might be my favorite font, and I wanted a font that would look good in Japanese and English since there are large amounts of Japanese text on some my pages. 
 
 ### License
 

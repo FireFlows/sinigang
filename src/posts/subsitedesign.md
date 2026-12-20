@@ -16,11 +16,11 @@ As I've talked about previously, websites with too much stuff make my eyes ache 
 
 2.  Mobile responsive 
 
-My main website is mobile responsive, so I wanted my Zones to be the same way. A majority of my site's visitors are from a PC[^1], but for the small percentage that's on mobile: I got you.
+My main website is mobile responsive, so I wanted my Zones to be the same way. A majority of my site's visitors are from a PC[^1], but for the small percentage who use mobile: I got you.
 
 3.  As little CSS as possible
     
-Kind of ties into the minimalist thing. This is mostly a little challenge to myself to see how many lines of CSS I truly need. Currently, my [main style](/assets/css/style.css) has less than 330 lines of CSS! And that's with making it all pretty and stuff.
+Kind of ties into the minimalist thing. This is mostly a challenge to myself to see how many lines of CSS I truly need. Currently, my [main style](/assets/css/style.css) has less than 330 lines of CSS! And that's with making it all pretty and stuff.
 
 ## UTAU zone
 
