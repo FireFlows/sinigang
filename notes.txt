@@ -24,7 +24,15 @@ ellipsis code alt + 0133 …
 * post: how to spot ai fanfiction
 * post: about quitting spotify + stress with last.fn
 * post: favorite vocaloid songs of 2026
+    *format lke this ## song title / producer / synth  
+    [iframe]
+    released: 
+    warnings: 
+    outlinks: nnd / vocadb
 * post: idk something positive
+* post: design philosophy behind subpages
+* post: conventions! talk about the conventions you went and the one you're going to
+    * side tangent about consumerism lowkey
 * mirror site to github pages
 * mirror site to... nekoweb!?
 
@@ -94,3 +102,10 @@ https://tyoma.cool/garden/posts/2024-09-30-The-Cooler-TYOMA.COOL.html
 https://suboptimalism.neocities.org/writings/yesterweb
 https://en.wikipedia.org/wiki/CSS#Summary_of_selector_syntax
 https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Text_styling/Fundamentals#web_safe_fonts
+
+https://layercake.moe/writing/articles/originality
+https://lunari.anbimichi.moe/writings/blog/2026/December/more_essays
+https://mouseling.net/posts/2025-09-19-goodsite
+https://layercake.moe/writing/articles/manifes-dont
+https://osteophage.neocities.org/writing/in-praise-of-links
+https://thoughts.melonking.net/thoughts/every-site-needs-a-links-page-why-linking-matters

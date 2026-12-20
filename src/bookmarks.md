@@ -169,8 +169,11 @@ My favorite HTML tag is the anchor tag, so here are a bunch of anchor tags, all 
 
 ### Meta
 * [Finding the Neocities "Algorithm"](https://www.mew151.net/cyber/neocities.html)
+* [Manifesto or Manifes-don't](https://layercake.moe/writing/articles/manifes-dont)
+* [More essays please, everyone?](https://lunari.anbimichi.moe/writings/blog/2026/December/more_essays)
 * [r/neocities frequently asked questions and (my) answers](https://mevdik.net/guides/r-neocities-faq-and-my-answers) (by Mevdik)
 * [Some Undocumented Neocities Mechanics](https://suboptimalism.neocities.org/writings/undocumented) 
+* [What's in a good site?](https://mouseling.net/posts/2025-09-19-goodsite)
 
 ## Language and Linguistics
 
@@ -402,10 +405,7 @@ Games that change their answer every day and end in "-le"
 <a href="https://doodad.dev/dither-me-this/">Dither Me This</a>
 : Another pixel ditherer.
 
-<a href="https://drawabox.com/">Draw a Box</a>
-: Beginner's drawing course
-
-<a href="https://jpeg.wavebeem.com/">JPEG Zone</a>
+[JPEG Zone](https://jpeg.wavebeem.com/)
 : Deep fried JPEG generator
 
 [SponsorBlock](https://sponsor.ajay.app/)
@@ -415,12 +415,15 @@ Games that change their answer every day and end in "-le"
 : Image compressor
 
 [uBlock Origin](https://addons.mozilla.org/en-US/firefox/addon/ublock-origin/)
-: The best ad-blocker. A must-have if you have Firefox! And if you don't use Firefox, switch to it so you can use uBlock!
+: The best ad-blocker. A must-have!
 
 ## Misc
 
 <a href="https://www.sbnation.com/a/17776-football"> 17776 - What football will look like in the future</a>
 : In the year 17776, will football still be played? What will it look like? And who will be watching? A great speculative fiction story. Don't worry, you don't need to understand football to enjoy this!
+
+<a href="https://drawabox.com/">Draw a Box</a>
+: Beginner's drawing course
 
 [NASA Astro Pix](https://science.nasa.gov/apod/)
 : Daily astronomy photos/videos

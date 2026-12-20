@@ -6,19 +6,6 @@ date: git Last Modified
 tags: 
     - translation
 ---
-<style>
-img {
-    max-width:70%;
-    max-height:100%;
-}
-@media screen and (max-width: 600px) {
-    img {
-    max-width:100%;
-    max-height:100%;
-    }
-}
-</style>
-
 ## Introduction
 
 On October 14th, 2026, I published [a post analyzing DebitBit](https://www.tumblr.com/fire7541/830487955029278720/debitbit?source=share) to Tumblr and I decided I would also post it on my website. This is a "sequel" to my [post about Ongentoro](ongentoro.html). 

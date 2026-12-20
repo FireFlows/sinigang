@@ -4,14 +4,16 @@ layout: "main.html"
 date: git Last Modified
 ---
 <style>
-div {border:none;}
+div h2 {
+    border:none;
+}
 </style>
 
 Various web-related things like buttons, stamps, webrings, etc.
 
 ## Art
 
-I love to draw. I don't plan on creating a gallery *but* I've created [a zip file](https://drive.google.com/uc?export=download&id=1bjlrfSyNtxGPTc1rab_k4rwljNeCJU6B) which has some of my art. **File last updated: December 18, 2026**
+I love to draw. I don't plan on creating a gallery *but* I've created [a zip file](/assets/art.7z) which has some of my art. **File last updated: December 18, 2026**
 
 I post my art on Tumblr [with the hashtag #my art](https://www.tumblr.com/fire7541/tagged/my%20art), on [Twitter](https://twitter.com/fire7541), and my website (you're here). If you see my art somewhere else, it's honestly probably also me though I haven't encountered anyone reposting my artwork
 
@@ -101,8 +103,8 @@ Fave Vocaloid Producers : d.j. xaneiro, FLAVOR FOLEY, frog96, iyowa, john, Masar
     <a href="https://gummyring.neocities.org"><img src="http://gummyring.neocities.org/gummyring.png"></a>
         <a href="https://gummyring.neocities.org/?action=next"><img src="http://gummyring.neocities.org/next.png"></a> </div> <div id='fujoringout'>
     <script type="text/javascript" src="https://pawpyrus.art/fujoringout/onionring/onionring-widget.js"></script>
-    <script>document.getElementById('otp-1').src="/assets/img/frleft.png";</script> 
-    <script>document.getElementById('otp-2').src="/assets/img/frright.png";</script></div> 
+    <script>document.getElementById('otp-1').src="/assets/img/frleft.jpg";</script> 
+    <script>document.getElementById('otp-2').src="/assets/img/frright.jpg";</script></div> 
 
 </div>    
     

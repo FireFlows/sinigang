@@ -55,6 +55,7 @@ I like these but a bit less
 * **Earbuds**: Airpods Pro 3
 * **IDE**: VSCode
 * **Laptop**: Lenovo IdeaPad Slim 3
+    * Windows 11
 * **Microphone**: RODE NT-USB Mini
 * **Phone**: iPhone 11
 * **RSS reader**: NetNewsWire
