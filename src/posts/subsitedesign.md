@@ -20,7 +20,7 @@ My main website is mobile responsive, so I wanted my Zones to be the same way. A
 
 3.  As little CSS as possible
     
-Kind of ties into the minimalist thing. This is mostly a little challenge to myself to see how many lines of CSS I truly need. Currently, my [main style](/assets/css/style.css) has less than 320 lines of CSS! And that's with making it all pretty and stuff.
+Kind of ties into the minimalist thing. This is mostly a little challenge to myself to see how many lines of CSS I truly need. Currently, my [main style](/assets/css/style.css) has less than 330 lines of CSS! And that's with making it all pretty and stuff.
 
 ## UTAU zone
 
@@ -84,7 +84,7 @@ img {
 
 ### Thoughts
 
-It's a minimalist website (with minimal CSS). Everything's shifted to the left. This was inspired by other webmasters who shift their website in a certain direction. I always thought that was cool. I wanted to try it out for myself.
+It's a minimalist layout (with minimal CSS). Everything's shifted to the left. This was inspired by other webmasters who shift their website in a certain direction. I always thought that was cool. I wanted to try it out for myself.
 
 My main website and its subsections are all different colors! My main one's purple (my favorite color's purple), my UTAU zone is red (my UTAU, Shiro, is red), and The Calzone is — of course — green.
 
@@ -94,7 +94,7 @@ I chose the font Tahoma because it's a [web-safe font](https://www.w3schools.com
 
 Pages on my main website include the "website last updated" date along with the "page last updated" date, but for a subsection, it doesn't make sense to include the "website last updated" date.
 
-Also, on Neocities, update screenshots are sorted in reverse alphabetical order (Z → A), so every Neocities activity update showed my UTAU zone first (/**u**tau/)[^2]. (The "website last updated" thing is not Javascript and updates whenever I push my website to GitHub.) This was annoying. This was not behavior I wanted, so I removed it.
+Also, on Neocities, update screenshots are sorted in reverse alphabetical order (Z → A), so every Neocities activity update showed my UTAU zone first (/**u**tau/)[^2]. (The "website last updated" thing is generated with Eleventy whenever I push my site to GitHub.) This was annoying. This was not behavior I wanted, so I removed it.
 
 A layout like this is very close to being inherently responsive, which is good because I didn't need that much to make it work on mobile. The only media query is used to stop <code>.side</code> (for side images) from floating at a small screen size.
 
@@ -213,7 +213,7 @@ The side class thing is completely copied and pasted from my UTAU zone, which I 
 Since it's an HTML file and not a markdown one, it's not possible to configure the "page last updated" and "site last updated" time (just Eleventy things), but this isn't a big deal for me. 
 
 ## That's all
-I never know how to end posts. Hope you liked this one. Okay. Thanks. Bye
+I never know how to end posts. Hope you liked this one. If you like either of these layouts (or even my main one) you can steal the CSS and use it for your own website. I don't care. Like I said it's mostly semantic HTML so it'll work great out of the gate. Okay. Thanks. Bye
 
 [^1]: According to my statistics, it's about 20% mobile/80% PC. Most Neocities users in general seem to be from PC (which makes sense), but in general, people mostly access the internet from their phone.
 

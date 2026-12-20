@@ -173,6 +173,7 @@ My favorite HTML tag is the anchor tag, so here are a bunch of anchor tags, all 
 * [More essays please, everyone?](https://lunari.anbimichi.moe/writings/blog/2026/December/more_essays)
 * [r/neocities frequently asked questions and (my) answers](https://mevdik.net/guides/r-neocities-faq-and-my-answers) (by Mevdik)
 * [Some Undocumented Neocities Mechanics](https://suboptimalism.neocities.org/writings/undocumented) 
+* [Web design crime](https://mauhs.neocities.org/blog/posts/web-design-crime)
 * [What's in a good site?](https://mouseling.net/posts/2025-09-19-goodsite)
 
 ## Language and Linguistics

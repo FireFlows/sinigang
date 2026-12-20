@@ -53,7 +53,7 @@
 <ol start="3">
 <li>As little CSS as possible</li>
 </ol>
-<p>Kind of ties into the minimalist thing. This is mostly a little challenge to myself to see how many lines of CSS I truly need. Currently, my <a href="/assets/css/style.css">main style</a> has less than 320 lines of CSS! And that's with making it all pretty and stuff.</p>
+<p>Kind of ties into the minimalist thing. This is mostly a little challenge to myself to see how many lines of CSS I truly need. Currently, my <a href="/assets/css/style.css">main style</a> has less than 330 lines of CSS! And that's with making it all pretty and stuff.</p>
 <h2>UTAU zone</h2>
 <h3>Home page</h3>
 <p><img src="/assets/img/utauzone.png" alt="UTAU zone home page"></p>
@@ -110,12 +110,12 @@ img {
 </code>
 </pre>
 <h3>Thoughts</h3>
-<p>It's a minimalist website (with minimal CSS). Everything's shifted to the left. This was inspired by other webmasters who shift their website in a certain direction. I always thought that was cool. I wanted to try it out for myself.</p>
+<p>It's a minimalist layout (with minimal CSS). Everything's shifted to the left. This was inspired by other webmasters who shift their website in a certain direction. I always thought that was cool. I wanted to try it out for myself.</p>
 <p>My main website and its subsections are all different colors! My main one's purple (my favorite color's purple), my UTAU zone is red (my UTAU, Shiro, is red), and The Calzone is — of course — green.</p>
 <p>Recently, I discovered the <a href="https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Selectors/::first-letter">psuedo-element <code>::first-letter</code></a>, which lets you change the look of the first letter in a header, paragraph, etc. I decided to try this out by making the <code>::first-letter</code> of a <code>&lt;h1&gt;</code> red. I think it looks pretty good. (Initally, I tried this on my main website, but combined with the underline, it was ugly.)</p>
 <p>I chose the font Tahoma because it's a <a href="https://www.w3schools.com/cssref/css_websafe_fonts.php">web-safe font</a> that looks nice at big sizes and is legible on all sizes. I tried Verdana, a similar-looking font, but it had too much space between the letters, so it looked strange.</p>
 <p>Pages on my main website include the &quot;website last updated&quot; date along with the &quot;page last updated&quot; date, but for a subsection, it doesn't make sense to include the &quot;website last updated&quot; date.</p>
-<p>Also, on Neocities, update screenshots are sorted in reverse alphabetical order (Z → A), so every Neocities activity update showed my UTAU zone first (/<strong>u</strong>tau/)<sup class="footnote-ref"><a href="#fn2" id="fnref2">[2]</a></sup>. (The &quot;website last updated&quot; thing is not Javascript and updates whenever I push my website to GitHub.) This was annoying. This was not behavior I wanted, so I removed it.</p>
+<p>Also, on Neocities, update screenshots are sorted in reverse alphabetical order (Z → A), so every Neocities activity update showed my UTAU zone first (/<strong>u</strong>tau/)<sup class="footnote-ref"><a href="#fn2" id="fnref2">[2]</a></sup>. (The &quot;website last updated&quot; thing is generated with Eleventy whenever I push my site to GitHub.) This was annoying. This was not behavior I wanted, so I removed it.</p>
 <p>A layout like this is very close to being inherently responsive, which is good because I didn't need that much to make it work on mobile. The only media query is used to stop <code>.side</code> (for side images) from floating at a small screen size.</p>
 <p>If you can't tell from my code, I absolutely love <a href="https://developer.mozilla.org/en-US/docs/Glossary/Semantics">semantic HTML</a> and I think it's the best ever. I rarely use classes because I love semantic HTML too much. Creating a new CSS class makes me feel bad. I'd marry semantic HTML if I could.</p>
 <h2>The Calzone</h2>
@@ -219,7 +219,7 @@ input:checked + small {
 <p>The side class thing is completely copied and pasted from my UTAU zone, which I know is bad practice. I'll probably fix it eventually by putting the class in its own little .css file and then referencing it in both zones… but, ah, wouldn't that mean the CSS of The Calzone is no longer contained in one file…!? Maybe it's fine to violate <a href="https://en.wikipedia.org/wiki/Don%27t_repeat_yourself">DRY</a> one time.</p>
 <p>Since it's an HTML file and not a markdown one, it's not possible to configure the &quot;page last updated&quot; and &quot;site last updated&quot; time (just Eleventy things), but this isn't a big deal for me.</p>
 <h2>That's all</h2>
-<p>I never know how to end posts. Hope you liked this one. Okay. Thanks. Bye</p>
+<p>I never know how to end posts. Hope you liked this one. If you like either of these layouts (or even my main one) you can steal the CSS and use it for your own website. I don't care. Like I said it's mostly semantic HTML so it'll work great out of the gate. Okay. Thanks. Bye</p>
 <hr class="footnotes-sep">
 <section class="footnotes">
 <ol class="footnotes-list">
@@ -249,7 +249,7 @@ input:checked + small {
 	<footer>
 		<p>by <strong>Fire</strong> 2020 - ∞ | <a href="#">Top</a> | <a href="https://github.com/FireFlows/sinigang">GitHub repo</a> | <a href="/feed.xml">RSS</a> | <a href="/sitemap">Sitemap</a>
 		<br>Page last updated: Dec 20, 2026, 1:36 AM EST<br>
-		Site last updated: Dec 20, 2026, 1:36 AM EST </p>
+		Site last updated: Dec 20, 2026, 3:10 AM EST </p>
 	</footer>
 </body>
 </html>

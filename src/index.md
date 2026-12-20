@@ -46,7 +46,7 @@ Plays a (randomized) song from my [playlist](https://www.youtube.com/playlist?li
 
 <iframe loading="lazy" width="560" height="315" src="https://www.youtube-nocookie.com/embed/ACEBZ-KmuQo?si=gKeL0uWtGVXVt2H8" title="YouTube video player" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
-I also wanted to just pick out a song I like.
+I also wanted to pick out a song I like.
 
 <script src="https://status.cafe/current-status.js?name=fire" defer></script>
 <script src="/assets/js/index.js"></script>

@@ -60,6 +60,5 @@ Making your website more accessible [makes it more pleasant for *all* users](htt
 * [Responsiveness resources](https://kalechips.net/responsive/resources)
 * [Skip to content button](https://kalechips.net/projects/snippets/skip)
 * [Ultimate Motherfucking Website — A Field Guide on Web Accessibility](https://theultimatemotherfuckingwebsite.com/)
-* [Web design crime](https://mauhs.neocities.org/blog/posts/web-design-crime)
 * [WAVE Web Accessibility Evaluation Tool](https://wave.webaim.org/)
 * [Your website needs to work on phones](https://blog.kalechips.net/post/2022-09-09-Responsiveness)

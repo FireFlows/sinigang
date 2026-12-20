@@ -13,7 +13,7 @@ Various web-related things like buttons, stamps, webrings, etc.
 
 ## Art
 
-I love to draw. I don't plan on creating a gallery *but* I've created [a zip file](/assets/art.7z) which has some of my art. **File last updated: December 18, 2026**
+I love to draw. I don't plan on creating a gallery *but* I've created [a 7z file](/assets/art.7z) which has some of my art. **File last updated: December 18, 2026**
 
 I post my art on Tumblr [with the hashtag #my art](https://www.tumblr.com/fire7541/tagged/my%20art), on [Twitter](https://twitter.com/fire7541), and my website (you're here). If you see my art somewhere else, it's honestly probably also me though I haven't encountered anyone reposting my artwork
 

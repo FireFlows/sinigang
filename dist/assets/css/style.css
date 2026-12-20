@@ -46,7 +46,6 @@
     top: 0;
 }
 * {
-    scrollbar-color: var(--accent) var(--bg);
     box-sizing: border-box;
 }
 header {
@@ -219,6 +218,10 @@ code {
     max-width: 100%;
     a & {
         color: var(--main);
+    }
+    a:hover & {
+        color: var(--bg);
+        background-color: transparent;
     }
 }
 s {
