@@ -24,7 +24,19 @@ Flashing images, moving things, popups (!? Please do not put popups on your webs
 
 My eyesight is also not that great; I have a hard time reading a lot of website text on Neocities because the contrast is poor or the font is too small or the font is not meant for body text.
 
-I don't expect everyone on the Indie Web to cater to me specifically, but I know it's not just me who has these problems: many others have expressed their grievances with certain indieweb "practices." By making your website inaccessible, you're turning away a lot of people who would otherwise love to read what you've written.
+### Disabling right-click
+
+I'm making a whole subsection for this one because it pisses me off so bad. I like highlighting text while I read a page, because it helps me keep track of things (and helps me read low-contrast text *which you shouldn't have but I digress*). I cannot do this if people **disable right-click** (!!!). Please do not disable right click. Ever. Please do not bring up a different menu if you right click. Ever. 
+
+If you're that paranoid about people stealing your layout, then honestly, you shouldn't be making websites. Most people who are looking into your code are simply curious about how you did something, and not trying to steal your website! 
+
+Plus, when you create a website, you're inherently putting your code out to everyone. One reason why I love webdev stuff so much is that other people are much better at it than me, so I learn from examining their code. Coding is for the people; disabling right-click is unnecessary gatekeeping.
+
+…which doesn't even work, BTW! If someone really wanted to steal your code, they could disable Javascript, use an extension to force-enable right-click, or simply press shift and right-click (at least on Firefox). Just accept people are going to be curious.
+
+### Accessibility and me: it's not just me! 
+
+I don't expect everyone on the Indie Web to cater to me specifically, but I know it's not just me: many others have expressed their grievances with certain indieweb "practices." By making your website inaccessible, you're turning away a lot of people who would otherwise love to read what you've written.
 
 ## Not just for disabled users
 Making your website more accessible [makes it more pleasant for *all* users](https://www.w3.org/WAI/fundamentals/accessibility-intro/#what)!

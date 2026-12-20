@@ -1,7 +1,7 @@
 {% extends "base.html" %}
 {% block content %}
-	<h1>{{ title }}</h1>
-    <p>Tagged: 
+<h1>{{ title }}</h1>
+<p>Tagged: 
 {% set comma = joiner() %}
 {% for tag in tags -%}
 {{ comma() }} {{ tag }}
@@ -14,8 +14,7 @@
 		month:"long",
 		day: "numeric",
 		year:"numeric"
-    }) }} <hr>
-</p>
+    }) }}</p> <hr>
 <article>
 	{{ content | safe }}
 </article>
