@@ -204,9 +204,7 @@ I've tried to make The Calzone look like a newspaper. I'm not sure what inspired
 
 The Calzone is a single page, not just because of the [Single File Philosophy](https://single-file.netlify.app/), but also because I don't want to have so many pages on my website that it becomes annoying (for me)[^3]. The CSS is also in said page, embedded in the <code>\<head></code> of the HTML.
 
-I couldn't figure out how to get the navigation to work on mobile, so I decided to remove it after a certain width. It's one page, anyway, so it's not like it's unnavigable if I do that.
-
-Like with my UTAU zone, it basically needs no media queries to make it mobile-compatible.
+I couldn't figure out how to get the navigation to work on mobile, so I decided to remove it after a certain width. It's one page, anyway, so it's not like it's unnavigable if I do that. 
 
 The side class thing is completely copied and pasted from my UTAU zone, which I know is bad practice. I'll probably fix it eventually by putting the class in its own little .css file and then referencing it in both zones… but, ah, wouldn't that mean the CSS of The Calzone is no longer contained in one file…!? Maybe it's fine to violate [DRY](https://en.wikipedia.org/wiki/Don%27t_repeat_yourself) one time.
 

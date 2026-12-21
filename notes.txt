@@ -22,12 +22,14 @@ ellipsis code alt + 0133 …
 * # header links
 * post: guide to creating an utau
 * post: how to spot ai fanfiction
+* post: social media
 * post: about quitting spotify + stress with last.fn
 * post: favorite vocaloid songs of 2026
     *format lke this ## song title / producer / synth  
     [iframe]
     released: 
     warnings: 
+    mv: 
     outlinks: nnd / vocadb
 * post: idk something positive
 * post: conventions! talk about the conventions you went and the one you're going to

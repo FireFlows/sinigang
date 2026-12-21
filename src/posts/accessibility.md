@@ -30,9 +30,9 @@ I'm making a whole subsection for this one because it pisses me off so bad. I li
 
 If you're that paranoid about people stealing your layout, then honestly, you shouldn't be making websites. Most people who are looking into your code are simply curious about how you did something, and not trying to steal your website! 
 
-Plus, when you create a website, you're inherently putting your code out to everyone. One reason why I love webdev stuff so much is that other people are much better at it than me, so I learn from examining their code. Coding is for the people; disabling right-click is unnecessary gatekeeping.
+Plus, when you create a website, you're inherently putting your code out to everyone. One reason why I love webdev stuff so much is because I can learn from examining others' code. Coding is for the people; disabling right-click is unnecessary gatekeeping.
 
-…which doesn't even work, BTW! If someone really wanted to steal your code, they could disable Javascript, use an extension to force-enable right-click, or simply press shift and right-click (at least on Firefox). Just accept people are going to be curious. 
+…which doesn't even work, BTW! If someone really wanted to steal your code, they could disable Javascript, use an extension to force-enable right-click, or simply press shift and right-click (at least on Firefox). 
 
 Auugh, I saw a Neocities tutorial on YouTube earlier encouraging people to disable right-click, and it made me so mad. I should stop looking at things that make me mad. I don't even need a Neocities tutorial. 
 

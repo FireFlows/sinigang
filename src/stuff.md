@@ -90,40 +90,32 @@ Fave Vocaloid Producers : d.j. xaneiro, FLAVOR FOLEY, frog96, iyowa, john, Masar
 [![Miku fanlisting](/assets/img/mikuv250x50.png)](https://mikufan3939.neocities.org/fanlist/home) [![UTAU fanlisting](/assets/img/utau50x50.PNG)](https://toonilumi.neocities.org/fanlistings/everyonesvoice) [![Flavor Foley](/assets/img/ff50x50.png)](https://lazer-bunny.neocities.org/fanlisting/ff/)
 
 ## Webrings
-<a href="https://baccyflap.com/noai/?prv&s=ksn" target="_top" title="previous"><</a>
+<div class="ring"><a href="https://baccyflap.com/noai/?prv&s=ksn" target="_top" title="previous"><</a>
 <a href="https://baccyflap.com/noai">No AI Webring</a>
 <a class="small" href="https://baccyflap.com/noai/?rnd" target="_top" title="random">(🔀)</a>
-<a href="https://baccyflap.com/noai/?nxt&s=ksn" target="_top" title="next">></a>
+<a href="https://baccyflap.com/noai/?nxt&s=ksn" target="_top" title="next">></a></div>
 
-<a href="https://webmasterwebring.netlify.app?sinigang-previous" title="previous"><</a> <a href="https://webmasterwebring.netlify.app">Webmaster Webring</a> <a href="https://webmasterwebring.netlify.app?sinigang-random" title="random">(🔀)</a> <a href="https://webmasterwebring.netlify.app?sinigang-next" title="next">></a> 
+<div class="ring"><a href="https://webmasterwebring.netlify.app?sinigang-previous" title="previous"><</a> <a href="https://webmasterwebring.netlify.app">Webmaster Webring</a> <a href="https://webmasterwebring.netlify.app?sinigang-random" title="random">(🔀)</a> <a href="https://webmasterwebring.netlify.app?sinigang-next" title="next">></a> </div>
 
-<a href="https://hotlinewebring.club/sinigang/previous"><</a> <a href="https://hotlinewebring.club/">Hotline Webring</a> <a href="https://hotlinewebring.club/sinigang/next">></a>
+<div class="ring"><a href="https://hotlinewebring.club/sinigang/previous"><</a> <a href="https://hotlinewebring.club/">Hotline Webring</a> <a href="https://hotlinewebring.club/sinigang/next">></a></div>
 
-[<](https://catboo.leprd.space/webring/redirect.php?prv&s=ksn) [Websites for a Free Palestine 🍉](https://websitesforpalestine.neocities.org/) [>](https://catboo.leprd.space/webring/redirect.php?nxt&s=ksn)
-<div class="container">
-<iframe src="https://evehibi.nekoweb.org/doodlering/widget.html?theme=default" frameborder=0 margin=0 width=180 height=110></iframe> <div id="gummy" style="text-align:center;">
-    <a href="https://gummyring.neocities.org"><img src="http://gummyring.neocities.org/gummyring-2color.png"></a><br>
-        <a href="https://gummyring.neocities.org/?action=previous"><img src="http://gummyring.neocities.org/back.png"></a>
-    <a href="https://gummyring.neocities.org"><img src="http://gummyring.neocities.org/gummyring.png"></a>
-        <a href="https://gummyring.neocities.org/?action=next"><img src="http://gummyring.neocities.org/next.png"></a> </div> 
+<div class="ring"><a href="https://catboo.leprd.space/webring/redirect.php?prv&s=ksn"><</a> <a href="https://websitesforpalestine.neocities.org/">Websites for a Free Palestine 🍉</a> <a href="https://catboo.leprd.space/webring/redirect.php?nxt&s=ksn">></a></div>
+
+<div class="ring" id="gummy" style="text-align:center;">
+    <img src="http://gummyring.neocities.org/gummyring-2color.png"><br>
+        <a href="https://gummyring.neocities.org/?action=previous" title="previous"><</a>
+        <a href="https://gummyring.neocities.org"> Gummy Ring</a>  
+        <a href="https://gummyring.neocities.org/?action=next" title="next">></a> 
+</div> 
+
+<div class="ring"><iframe style="text-align:center;" src="https://evehibi.nekoweb.org/doodlering/widget.html?theme=default" frameborder=0 margin=0 width=180 height=110></iframe> </div>
+
+
     
-<div id='fujoringout'>
+<div class="ring" id='fujoringout'>
     <script type="text/javascript" src="https://pawpyrus.art/fujoringout/onionring/onionring-widget.js"></script>
     <script>document.getElementById('otp-1').src="/assets/img/frleft.jpg";</script> 
     <script>document.getElementById('otp-2').src="/assets/img/frright.jpg";</script></div> 
-
 </div>    
     
-<div id="vocaring"></div><link rel="stylesheet" href="https://electric-tenshi.nekoweb.org/vocaring/vocaring.css"><script src="https://electric-tenshi.nekoweb.org/vocaring/vocaring-variables.js"></script><script src="https://electric-tenshi.nekoweb.org/vocaring/vocaring-widget.js"></script></div>
-
-### Quiz result
-
-<div class="results" style="width: 200px;background-color: #fff;color: #000;padding: 10px;border: 1px solid;margin: 0 auto;font-family: 'Times New Roman';">
-      <p style="margin: 0">This page is protected by a</p>
-      <h1 class="title" style="background-color:white;margin: 0">CAT</h1>
-      <img class="image" style="max-width: 160px;border: 1px solid" alt="CAT" src="https://i.ibb.co/Bc2KW7v/cat.jpg">
-      <p class="description">Cats are believed to be the only mammals who don't taste sweetness.</p>
-      <small>
-        <a style="color:black;text-decoration-color:black;" href="https://hekate.neocities.org">Want your own? Visit hekate.neocities.org!</a>
-      </small>
-    </div>
+<div class="ring"><div  id="vocaring"></div><link rel="stylesheet" href="https://electric-tenshi.nekoweb.org/vocaring/vocaring.css"><script src="https://electric-tenshi.nekoweb.org/vocaring/vocaring-variables.js"></script><script src="https://electric-tenshi.nekoweb.org/vocaring/vocaring-widget.js"></script></div></div>

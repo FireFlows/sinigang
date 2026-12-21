@@ -168,6 +168,7 @@ My favorite HTML tag is the anchor tag, so here are a bunch of anchor tags, all 
 * [Responsive YouTube Shuffled Playlist Player](https://codepen.io/jcb01/pen/ZEKpYgV)
 
 ### Meta
+* [Every site needs a links page / Why linking matters](https://thoughts.melonking.net/thoughts/every-site-needs-a-links-page-why-linking-matters)
 * [Finding the Neocities "Algorithm"](https://www.mew151.net/cyber/neocities.html)
 * [Manifesto or Manifes-don't](https://layercake.moe/writing/articles/manifes-dont)
 * [More essays please, everyone?](https://lunari.anbimichi.moe/writings/blog/2026/December/more_essays)
