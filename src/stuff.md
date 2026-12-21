@@ -73,7 +73,7 @@ Fave Vocaloid Producers : d.j. xaneiro, FLAVOR FOLEY, frog96, iyowa, john, Masar
 ## Fanlistings
 [![Miku fanlisting](/assets/img/mikuv250x50.png)](https://mikufan3939.neocities.org/fanlist/home) [![UTAU fanlisting](/assets/img/utau50x50.PNG)](https://toonilumi.neocities.org/fanlistings/everyonesvoice) [![Flavor Foley](/assets/img/ff50x50.png)](https://lazer-bunny.neocities.org/fanlisting/ff/)
 
-## Webrings
+## Webrings 
 <div class="ring">
     <a href="https://baccyflap.com/noai/?prv&s=ksn" target="_top" title="previous"><</a>
     <a href="https://baccyflap.com/noai">No AI Webring</a>
