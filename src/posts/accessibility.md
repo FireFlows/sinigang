@@ -26,7 +26,7 @@ My eyesight is also not that great; I have a hard time reading a lot of website 
 
 ### Disabling right-click
 
-I'm making a whole subsection for this one because it pisses me off so bad. I like highlighting text while I read a page, because it helps me keep track of things (and helps me read low-contrast text *which you shouldn't have but I digress*). I cannot do this if people **disable right-click** (!!!). Please do not disable right click. Ever. Please do not bring up a different menu if you right click. Ever. 
+I hate this. I guess it's not an accessibility issue moreso a usability issue but don't do this. LOL. I hate this so much I needed to give this its own section. Also it [could break assistive technologies](https://stackoverflow.com/a/32452929).
 
 If you're that paranoid about people stealing your layout, then honestly, you shouldn't be making websites. Most people who are looking into your code are simply curious about how you did something, and not trying to steal your website! 
 
