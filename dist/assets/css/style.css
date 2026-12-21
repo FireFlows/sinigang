@@ -230,8 +230,9 @@ s {
 .showmobile {
     display: none;
 }
-div h2 {
+#fujoringout {
     border: none;
+    text-decoration: none;
 }
 #otp-1, #otp-2 {
     max-width: 100%;

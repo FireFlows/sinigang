@@ -3,23 +3,31 @@ title: "Web Stuff"
 layout: "main.html"
 date: git Last Modified
 ---
-## Art
+<style>
+@font-face {
+    font-family: "Firefont";
+    src: url(/assets/fonts/Firefont-Regular.ttf);
+}
+</style>
+## For you 
+### Art
 I love to draw. I don't plan on creating a gallery *but* I've created [a 7z file](/assets/art.7z) which has some of my art. **File last updated: December 18, 2026**
 
-I post my art on Tumblr [with the hashtag #my art](https://www.tumblr.com/fire7541/tagged/my%20art), on [Twitter](https://twitter.com/fire7541), and my website (you're here). If you see my art somewhere else, it's honestly probably also me though I haven't encountered anyone reposting my artwork
+I post my art on Tumblr [with the hashtag #my art](https://www.tumblr.com/fire7541/tagged/my%20art), on [Twitter](https://twitter.com/fire7541), and my website (you're here). If you see my art somewhere else, it's honestly probably also me though I haven't encountered anyone reposting my artwork. Personal use/repost OK with credit! 
 
-### Guidelines
-* Personal use OK 
-    * Please credit me if using for PFP, banner, etc. ("by fire7541 on Twitter/Tumblr; by sinigang.neocities.org")
-* Reposting outside of Tumblr/Twitter OK (with credit)
-    * Honestly as long as you're chill it's OK to repost even on Tumblr/Twitter
-
-## Button
+### Button
 After popular demand ~~like one person asked me a few months ago~~, I finally created not just one, but *two* buttons! You can slap them wherever, permission not required!! Hotlinking is fine, but the design may change in the future, and I think it's just better practice to host things on your own site.
 
 <img src="/assets/img/button.jpg" alt="A small button of a black-haired character with red glasses. Their mouth is opem 'Sinigang' is written to the left." style="image-rendering: pixelated;">
 <img src="/assets/img/buttonALT.jpg" alt="Ditto, with no mouth." style="image-rendering: pixelated;">
 
+### Font
+A while ago, I created a font out of my handwriting. It's called Firefont. It has a limited number of characters, because they wouldn't let me do a lot of them without a subscription. Like okay. What if I just want to make a font one time? Huh? Huh?
+
+* [Download OTF](/assets/fonts/Firefont-Regular.otf)
+* [Download TTF](/assets/fonts/Firefont-Regular.ttf)
+
+<p style="font-family:Firefont;font-size:24px;">Sphinx of black quartz, judge my vow. The quick brown fox jumps over the lazy dog. SPHINX OF BLACK QUARTZ, JUDGE MY VOW. THE QUICK BROWN FOX JUMPS OVER THE LAZY DOG. 1234567890 @!? I don't know any other pangrams off the top of my head, sorry. How quickly daft jumping zebras vex! The five boxing wizards jump quickly. Okay I think that's enough text</p>
 
 ## Collections 
 ### Buttons
@@ -102,23 +110,26 @@ Fave Vocaloid Producers : d.j. xaneiro, FLAVOR FOLEY, frog96, iyowa, john, Masar
     <a href="https://gummyring.neocities.org">Gummy Ring</a>  
     <a href="https://gummyring.neocities.org/?action=next" title="next">></a> 
 </div> 
-<div class="ring">
-    <iframe src="https://evehibi.nekoweb.org/doodlering/widget.html?theme=default" frameborder=0 margin=0 width=180 height=110></iframe>
+<div class="d-js-required">
+    <div class="ring">
+        <iframe src="https://evehibi.nekoweb.org/doodlering/widget.html?theme=default" frameborder=0 margin=0 width=180 height=110></iframe>
+    </div>
+    <div class="ring">
+        <div id='fujoringout'>
+            <script type="text/javascript" src="https://pawpyrus.art/fujoringout/onionring/onionring-widget.js"></script>
+            <script>
+                document.getElementById('otp-1').src="/assets/img/frleft.jpg";
+            </script> 
+            <script>
+                document.getElementById('otp-2').src="/assets/img/frright.jpg";
+            </script>
+        </div> 
+    </div>   
+    <div class="ring">
+        <div id="vocaring"></div>
+        <link rel="stylesheet" href="https://electric-tenshi.nekoweb.org/vocaring/vocaring.css">
+        <script src="https://electric-tenshi.nekoweb.org/vocaring/vocaring-variables.js"></script>
+        <script src="https://electric-tenshi.nekoweb.org/vocaring/vocaring-widget.js"></script>
+    </div>
 </div>
-<div class="ring">
-    <div id='fujoringout'>
-        <script type="text/javascript" src="https://pawpyrus.art/fujoringout/onionring/onionring-widget.js"></script>
-        <script>
-            document.getElementById('otp-1').src="/assets/img/frleft.jpg";
-        </script> 
-        <script>
-            document.getElementById('otp-2').src="/assets/img/frright.jpg";
-        </script>
-    </div> 
-</div>   
-<div class="ring">
-    <div id="vocaring"></div>
-    <link rel="stylesheet" href="https://electric-tenshi.nekoweb.org/vocaring/vocaring.css">
-    <script src="https://electric-tenshi.nekoweb.org/vocaring/vocaring-variables.js"></script>
-    <script src="https://electric-tenshi.nekoweb.org/vocaring/vocaring-widget.js"></script>
-</div>
+<noscript>Some webrings are only avaible with Javascript enabled.</noscript>
