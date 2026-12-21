@@ -57,12 +57,12 @@ I like these but a bit less
     * **IDE**: VSCode
     * **Microphone**: RODE NT-USB Mini
     * **OS**: Windows 11
+    * **UTAU**: OpenUTAU, OREMO, vLabeler, setParam
     * **Web browser**: Firefox
 * **Phone**: iPhone 11
 * **RSS reader**: NetNewsWire
 * **Tablet**: iPad A16 (2025)
     * 1st gen Apple Pencil
-* **UTAU**: OpenUTAU, OREMO, vLabeler, setParam
 * **Word processor**: Ellipsus
 
 <!--
@@ -75,7 +75,7 @@ make a table?
 ### Colophon
 Built with [Eleventy](https://www.11ty.dev/) (and LOVE) using VSCode on a 1920 x 1200 display. The favicon is [Toss Face's rabbit face emoji](https://emojipedia.org/toss-face/1.6/rabbit-face). 
 
-The fonts used on this website are IBM Plex Sans JP (body) and Inter (header). Inter might be my favorite font, and I wanted a font that would look good in Japanese and English since there are large amounts of Japanese text on some my pages. 
+The fonts used on this website are IBM Plex Sans JP (body) and Inter (header). Inter might be my favorite font, and I wanted a font that would look good in Japanese and English since there are large amounts of Japanese text on some my pages. Since I'm using a Japanese font, ellipses show up in the middle: …
 
 ### License
 

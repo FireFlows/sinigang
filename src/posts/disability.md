@@ -6,7 +6,7 @@ date: git Last Modified
 tags: 
     - personal
 ---
-I was diagnosed with ADHD and autism in January 2026. I have listed out the DSM-5 symptoms for both ADHD and Autism and have attempted to describe how each symptom manifests for me.
+I was diagnosed with ADHD and autism in January 2026. I have listed out the DSM-5 symptoms for both ADHD and autism and have attempted to describe how each symptom manifests for me.
 
 ## ADHD
 
@@ -40,7 +40,7 @@ Unless I'm really fixated on it, I don't like doing things that take too much ef
 
 > * Frequently loses items required for tasks and activities
 
-I'm always losing things. Always.
+I'm always losing things. Always. I've lost my earbuds like 50 times. I've lost my Apple Pencil like 50 times.
 
 > * Is frequently easily distracted by extraneous stimuli, including thoughts in adults and older teenagers
     
@@ -99,11 +99,11 @@ I cannot socialize or talk to people at all. I had a job for three months but it
 I don't have an ID — I'm specifically diagnosed without an intellectual impairment, and I never had a global developmental delay.
 
 ## Et cetera
-Besides ADHD and autism,  I was also diagnosed with an adjustment disorder, but I don't count that, because adjustment disorder is a meaningless diagnosis. If you don't know what an adjustment disorder is, look it up. And you'll see how meaningless it is.
+Besides ADHD and autism, I was also diagnosed with an adjustment disorder, but I don't count that, because adjustment disorder is a meaningless diagnosis. If you don't know what an adjustment disorder is, look it up. And you'll see how meaningless it is.
 
 ## Accomodations
 
-As I've mentioned, I have **extreme difficulty** talking to people and making friends. Yes, even online. I know, it's hilarious. I would appreciate if you were nice and patient with me, and if you assumed [good faith](https://en.wikipedia.org/wiki/Good_faith). I'm a very nice person; I don't like being rude or hurting others' feelings. 
+As I've mentioned, I have **extreme difficulty** talking to people and making friends. Yes, even online. I know, it's hilarious. I would appreciate if you were nice and patient with me. I'm a very nice person; I don't like being rude or hurting others' feelings, so please assume I'm just strange instead of actively mean. 
 
 ## Opinions
 * **self diagnosis?**: I don't really care, but I think there is some nuance.

@@ -12,6 +12,8 @@ date: git Last Modified
 * [YouTube](https://www.youtube.com/@fire_7541)
 * [realfire7541@gmail.com](mailto:realfire7541@gmail.com) 
 
-I prefer communication through email, but Tumblr is your next best option. If you need to contact me but can't do it through any of the above methods, you can use [my guestbook](guestbook). If you can't use my guestbook or any of the above methods, then please write a message for me in a bottle and throw it into the closest ocean. I'm sure it'll find its way to me.
+I prefer communication through email (since I get notifications for it). Tumblr is also fine, but I do not get notifications for it. If you need to contact me but can't do it through any of the above methods, you can use [my guestbook](guestbook). 
 
-These are pretty much my only public accounts, so if you see any others they're either 1. not me or 2. not used enough to list.
+If you can't use my guestbook or any of the above methods, then please write a message for me in a bottle and throw it into the closest ocean. I'm sure it'll find its way to me.
+
+You can contact me for any reason: issues with my website, discussions about my posts, or if you just want to say hi. I check my email every day and I have push notifications on.

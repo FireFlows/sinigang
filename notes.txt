@@ -1,28 +1,25 @@
-###################################
-WELCOME TO MY NOTES.txt
-This is a very extensive collection of links to websites that interest me. I love collecting links.
-Additionally it is the house of a to do list for this website
-I don't use my actual notes app on my phone or anything so this is the next best thing
-Thanks for viewing 
-####################################
+# NOTES
 
+## Codes
 emdash code: alt + 0151 —
 ellipsis code alt + 0133 …
 
+## Warnings
 * Please do not enable hotlink protection; it breaks some of your webrings
 * Please do not add the site last updated thing to the utau footer unless you would like that to show up on every neocities status update whatever grrr growlws
 
-## to add
+## To add
 * make every link list into a description list
 * squoosh images
+* favorite things you own
+    * yomitan akane cd
+    * adachi rei plushie 
+    * calogado standee IF I HAD ONE
 * buy custom domain sinigang.net ?
 * get custom domain utau.sinigang.net ?
-* seriously fix webring formatting
-
 * # header links
 * post: guide to creating an utau
 * post: how to spot ai fanfiction
-* post: social media
 * post: about quitting spotify + stress with last.fn
 * post: favorite vocaloid songs of 2026
     *format lke this ## song title / producer / synth  
@@ -37,17 +34,8 @@ ellipsis code alt + 0133 …
 * mirror site to github pages
 * mirror site to... nekoweb!?
 
-https://aishagpt.love/ I want to add something like This
-https://nomnomnami.com/ask/ or this
-^ i cahnged my mind abt this but still interesting 
-
-#################
-WALL OF LINKS
-Hand-curated list of links related to different topics.
-#################
-
-Sites I'm stalking
-
+## Da Linky
+### Sites I'm stalking
 https://eitaku.neocities.org/
 https://azure-valley.neocities.org/ 
 https://hndrline.gg8473.com/fanlisting/
@@ -55,58 +43,56 @@ https://digishellvtuber.neocities.org/
 https://moogleboogles.neocities.org
 https://komaeda.neocities.org/
 
-paracosm
+### paracosm
 https://tofutush.neocities.org/about/
 https://numbersstory.com/
 
 https://colorworld.world  
 https://www.kingdomofloathing.com/
 
-<?xml-stylesheet href="/assets/styles.xslt" type="text/xml"?>
-
-https://cloudcover.neocities.org/digital/badges
-misc
-https://skaetlett.gay/resources/link-bouquet
-https://smoothsailing.asclaria.org/
-https://ranmpy.neocities.org/misc/urls
-
-https://www.boia.org/blog/no-you-dont-need-a-separate-accessible-version-of-your-website
-https://www.utctime.net/est-time-now
-
-## Reading
-
+### Interesting articles
 https://heart143.love-dissection.cc/pages/2026/12/02/reading-things-that-make-me-angry 
 https://drewdevault.com/weird-guys/
 https://btxx.org/posts/planning-ahead/
 https://changemymind.neocities.org/expires
 https://heart143.love-dissection.cc/pages/2026/12/04/linkshake-1
 
-to join:
-purple webring
-https://purple-ring.neocities.org/
-
+### Just whatever
 https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements
-
 https://en.wikipedia.org/wiki/Wow!_signal
-
 https://petrapixel.neocities.org/contest
-O__O
-
 https://www.tumblr.com/minothtime/785249906716803072/linguistic-games-a-non-comprehensive-list
-
 https://cassidoo.co/post/prettify-rss/
-
 https://bjhess.com/posts/you-re-a-blogger-not-an-essayist
 https://cassidoo.co/post/things-to-do-on-your-website/
-
 https://tyoma.cool/garden/posts/2024-09-30-The-Cooler-TYOMA.COOL.html
 https://suboptimalism.neocities.org/writings/yesterweb
 https://en.wikipedia.org/wiki/CSS#Summary_of_selector_syntax
-https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Text_styling/Fundamentals#web_safe_fonts
-
 https://layercake.moe/writing/articles/originality
-https://lunari.anbimichi.moe/writings/blog/2026/December/more_essays
-https://mouseling.net/posts/2025-09-19-goodsite
-https://layercake.moe/writing/articles/manifes-dont
 https://osteophage.neocities.org/writing/in-praise-of-links
-https://thoughts.melonking.net/thoughts/every-site-needs-a-links-page-why-linking-matters
+https://cloudcover.neocities.org/digital/badges
+https://skaetlett.gay/resources/link-bouquet
+https://smoothsailing.asclaria.org/
+https://ranmpy.neocities.org/misc/urls
+https://www.boia.org/blog/no-you-dont-need-a-separate-accessible-version-of-your-website
+https://www.utctime.net/est-time-now
+
+## to join:
+purple webring
+https://purple-ring.neocities.org/
+
+qtpoc
+https://qtpoc-ring.netlify.app/
+
+tropical rice bowl
+https://astracelestine.nekoweb.org/webring/tropical-rice-bowl/
+
+artists online
+https://qtbeans.neocities.org/artistsonline
+
+## whatever
+
+"It was also through npckc where I also discovered nomnomnami and through nami where I also just decided to make everything gay. That's how I got here."
+https://rylieeric.neocities.org/about
+
+Love

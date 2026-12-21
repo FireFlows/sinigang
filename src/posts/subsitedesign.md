@@ -98,7 +98,7 @@ Also, on Neocities, update screenshots are sorted in reverse alphabetical order 
 
 A layout like this is very close to being inherently responsive, which is good because I didn't need that much to make it work on mobile. The only media query is used to stop <code>.side</code> (for side images) from floating at a small screen size.
 
-If you can't tell from my code, I absolutely love [semantic HTML](https://developer.mozilla.org/en-US/docs/Glossary/Semantics) and I think it's the best ever. I rarely use classes because I love semantic HTML too much. Creating a new CSS class makes me feel bad. I'd marry semantic HTML if I could.
+If you can't tell from my code, I absolutely love [semantic HTML](https://developer.mozilla.org/en-US/docs/Glossary/Semantics) and it's the best ever. I rarely use classes because I love semantic HTML too much. Creating a new CSS class makes me feel bad. I'd marry semantic HTML if I could.
 
 ## The Calzone
 

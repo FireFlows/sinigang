@@ -228,15 +228,21 @@ s {
     color: var(--bq);
 }
 .showmobile {
-    display:none;
+    display: none;
+}
+div h2 {
+    border: none;
+}
+#otp-1, #otp-2 {
+    max-width: 100%;
+    max-height: 100%;
 }
 .ring {
- display:block;
- font-size:20px;
+ display: block;
  padding: 16px;
- margin-bottom:10px;
+ margin-bottom: 10px;
  background-color: var(--aside);
- text-align:center;
+ text-align: center;
 }
 [aria-label="pagination"] {
     padding-top:1.5rem;
