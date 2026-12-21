@@ -111,11 +111,12 @@ Fave Vocaloid Producers : d.j. xaneiro, FLAVOR FOLEY, frog96, iyowa, john, Masar
 <div class="ring"><iframe style="text-align:center;" src="https://evehibi.nekoweb.org/doodlering/widget.html?theme=default" frameborder=0 margin=0 width=180 height=110></iframe> </div>
 
 
-    
-<div class="ring" id='fujoringout'>
+<div class="ring">
+<div id='fujoringout'>
     <script type="text/javascript" src="https://pawpyrus.art/fujoringout/onionring/onionring-widget.js"></script>
     <script>document.getElementById('otp-1').src="/assets/img/frleft.jpg";</script> 
     <script>document.getElementById('otp-2').src="/assets/img/frright.jpg";</script></div> 
-</div>    
+</div> 
+</div>   
     
 <div class="ring"><div  id="vocaring"></div><link rel="stylesheet" href="https://electric-tenshi.nekoweb.org/vocaring/vocaring.css"><script src="https://electric-tenshi.nekoweb.org/vocaring/vocaring-variables.js"></script><script src="https://electric-tenshi.nekoweb.org/vocaring/vocaring-widget.js"></script></div></div>
