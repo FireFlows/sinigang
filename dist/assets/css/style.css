@@ -1,5 +1,9 @@
 @import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900');
 @import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+JP&display=swap');
+@font-face {
+    font-family: 'Firefont';
+    src: url(/assets/fonts/Firefont-Regular.ttf);
+}
 :root {
     color-scheme: light dark;
     --main: light-dark(#1A171C, #f6f2f9);
@@ -252,6 +256,7 @@ iframe {
     max-width: 100%;
     max-height: 100%;
     border: none;
+    background-color: var(--bg);
 }
 #statuscafe {
     padding: .5em;

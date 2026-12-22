@@ -3,12 +3,6 @@ title: "Web Stuff"
 layout: "main.html"
 date: git Last Modified
 ---
-<style>
-@font-face {
-    font-family: "Firefont";
-    src: url(/assets/fonts/Firefont-Regular.ttf);
-}
-</style>
 ## For you 
 ### Art
 I love to draw. I don't plan on creating a gallery *but* I've created [a 7z file](/assets/art.7z) which has some of my art. **File last updated: December 18, 2026**
@@ -18,8 +12,8 @@ I post my art on Tumblr [with the hashtag #my art](https://www.tumblr.com/fire75
 ### Button
 After popular demand ~~like one person asked me a few months ago~~, I finally created not just one, but *two* buttons! You can slap them wherever, permission not required!! Hotlinking is fine, but the design may change in the future, and I think it's just better practice to host things on your own site.
 
-<img src="/assets/img/button.jpg" alt="A small button of a black-haired character with red glasses. Their mouth is opem 'Sinigang' is written to the left." style="image-rendering: pixelated;">
-<img src="/assets/img/buttonALT.jpg" alt="Ditto, with no mouth." style="image-rendering: pixelated;">
+<img src="/assets/img/button.jpg" alt="website button" style="image-rendering: pixelated;">
+<img src="/assets/img/buttonALT.jpg" alt="alternative website button" style="image-rendering: pixelated;">
 
 ### Font
 A while ago, I created a font out of my handwriting. It's called Firefont. It has a limited number of characters, because they wouldn't let me do a lot of them without a subscription. Like okay. What if I just want to make a font one time? Huh? Huh?
@@ -27,7 +21,7 @@ A while ago, I created a font out of my handwriting. It's called Firefont. It ha
 * [Download OTF](/assets/fonts/Firefont-Regular.otf)
 * [Download TTF](/assets/fonts/Firefont-Regular.ttf)
 
-<p style="font-family:Firefont;font-size:24px;">Sphinx of black quartz, judge my vow. The quick brown fox jumps over the lazy dog. SPHINX OF BLACK QUARTZ, JUDGE MY VOW. THE QUICK BROWN FOX JUMPS OVER THE LAZY DOG. 1234567890 @!? I don't know any other pangrams off the top of my head, sorry. How quickly daft jumping zebras vex! The five boxing wizards jump quickly. Okay I think that's enough text</p>
+<p style="font-family:Firefont;font-size:24px;">Sphinx of black quartz, judge my vow. The quick brown fox jumps over the lazy dog. SPHINX OF BLACK QUARTZ, JUDGE MY VOW. THE QUICK BROWN FOX JUMPS OVER THE LAZY DOG. 1234567890 @!?:;" I don't know any other pangrams off the top of my head, sorry. How quickly daft jumping zebras vex! The five boxing wizards jump quickly. Okay I think that's enough text</p>
 
 ## Collections 
 ### Buttons
@@ -78,10 +72,11 @@ Fave Calogado variant : Yamai. This is a clique I just made up
 
 Fave Vocaloid Producers : d.j. xaneiro, FLAVOR FOLEY, frog96, iyowa, john, Masarada, NILFRUITS, Onuma Parsley, r-906, Sasuke Haraguchi, Satou no Kanzume, Sheeno Mirin, Yomitan Akane, ~~I made this one up too sorry~~
 
-## Fanlistings
+## Stuff I joined
+### Fanlistings
 [![Miku fanlisting](/assets/img/mikuv250x50.png)](https://mikufan3939.neocities.org/fanlist/home) [![UTAU fanlisting](/assets/img/utau50x50.PNG)](https://toonilumi.neocities.org/fanlistings/everyonesvoice) [![Flavor Foley](/assets/img/ff50x50.png)](https://lazer-bunny.neocities.org/fanlisting/ff/)
 
-## Webrings 
+### Webrings 
 <div class="ring">
     <a href="https://baccyflap.com/noai/?prv&s=ksn" target="_top" title="previous"><</a>
     <a href="https://baccyflap.com/noai">No AI Webring</a>
