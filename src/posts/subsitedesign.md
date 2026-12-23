@@ -20,7 +20,7 @@ My main website is mobile responsive, so I wanted my Zones to be the same way. A
 
 3.  As little CSS as possible
     
-Kind of ties into the minimalist thing. This is mostly a challenge to myself to see how many lines of CSS I truly need. Currently, my [main style](/assets/css/style.css) has less than 330 lines of CSS! And that's with making it all pretty and stuff.
+Kind of ties into the minimalist thing. This is mostly a challenge to myself to see how many lines of CSS I truly need. I have also tried to condense my [main style](/assets/css/style.css).
 
 ## UTAU zone
 

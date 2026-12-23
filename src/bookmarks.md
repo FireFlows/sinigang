@@ -3,8 +3,8 @@ title: "Bookmarks"
 layout: "main.html"
 date: git Last Modified
 ---
-*Also see: [UTAU resources](/utau/resources.html)*  
-*Also see: [Accessibility links](/posts/accessibility.html#links)*
+<p class="seealso">See also: <a href="/utau/resources">UTAU resources</a></p>
+<p class="seealso">See also: <a href="/posts/accessibility.html">Accessibility links</a></p>
 
 My favorite HTML tag is the anchor tag, so here are a bunch of anchor tags, all lovingly hand-curated by yours truly. These links are all accessible, responsive, etc. unless otherwise stated. And they're also all free.
 
@@ -158,15 +158,6 @@ My favorite HTML tag is the anchor tag, so here are a bunch of anchor tags, all 
 * [sadgrl's layout builder](https://codepen.io/sadness97/full/XJbLxNj)
 * [sadgrl's layouts](https://codepen.io/sadness97/full/XJbLxZM)
 
-
-### What I use 
-* [Ayano's Neocities Comment Widget](https://virtualobserver.moe/ayano/comment-widget)
-* [Deploying Your Site to Neocities](https://nenrikido.neocities.org/blog/post/deploy-site/)
-* [Eleventy](https://www.11ty.dev/)
-    * [Collections in Eleventy](https://openlab.bmcc.cuny.edu/mmp-350-sp24/collections-in-eleventy/)
-    * [Learn Eleventy](https://learneleventy.dev)
-* [Responsive YouTube Shuffled Playlist Player](https://codepen.io/jcb01/pen/ZEKpYgV)
-
 ### Meta
 * [Every site needs a links page / Why linking matters](https://thoughts.melonking.net/thoughts/every-site-needs-a-links-page-why-linking-matters)
 * [Finding the Neocities "Algorithm"](https://www.mew151.net/cyber/neocities.html)
@@ -234,6 +225,7 @@ My favorite HTML tag is the anchor tag, so here are a bunch of anchor tags, all 
 ### Classic games
 
 <a href="https://classic-mahjong.com/">Classic Mahjong</a>
+: As it says.
 
 <a href="https://lichess.org">Lichess</a>
 : Free and open-source online chess. Better than the other website!
@@ -269,13 +261,14 @@ My favorite HTML tag is the anchor tag, so here are a bunch of anchor tags, all 
 <a href="https://rentry.co/tumblr-webgames">Browser Games, Interactive Fiction, Tools & More </a>
 : Originally a series of Tumblr posts, now a Rentry list of fun browser stuff.
 
-<a href="https://flashpointarchive.org">Flashpoint Archive</a>
-: Not browser based, but I felt like I couldn't not include this. It's an archive of hundreds of thousands of Flash games.
+<a href="https://flashpointarchive.org">Flashpoint Archive</a> (not browser based but I like it enough to include anyway)
+: It's an archive of hundreds of thousands of Flash games.
 
-<a href="https://jamesland.org/">Jamesland</a> (limited mobile compatibility; only a few games available)
-: Old flash games, preserved.
+[r74n](https://r74n.com/)
+: My favorite game on here is [wordslop](https://r74n.com/mini/wordslop) but it also includes many gamegems and other fun stuff!
 
 <a href="https://itch.io/games/free/platform-web">Sorting itch.io by free browser games</a>
+: As it says.
 
 <a href="https://neal.fun">neal.fun</a>
 : Various things created by Neal Agarwal of Absurd Trolley Problems, The Password Game, etc. fame

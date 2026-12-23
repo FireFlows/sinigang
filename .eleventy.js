@@ -13,7 +13,7 @@ export default function(eleventyConfig) {
 	.use(markdownItAttrs)
   	eleventyConfig.setLibrary("md", markdownLibrary);
   	eleventyConfig.addPassthroughCopy("src/assets");
-  	eleventyConfig.addPassthroughCopy("src/robots.txt");
+  	eleventyConfig.addPassthroughCopy("src/*.txt");
 	eleventyConfig.addPassthroughCopy("src/feed.xml");
 	eleventyConfig.setInputDirectory('src');
 	eleventyConfig.setOutputDirectory('dist');

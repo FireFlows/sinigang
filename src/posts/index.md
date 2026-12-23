@@ -2,6 +2,7 @@
 title: "Posts"
 layout: "main.html"
 date: git Last Modified
+eleventyExcludeFromCollections: true
 ---
 {% for post in collections.postsFolder %}
 <p><a style="font-weight:700;" href="{{ post.url }}"> {{ post.data.title }}</a> 

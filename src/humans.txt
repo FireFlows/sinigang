@@ -1,0 +1,20 @@
+/* TEAM */
+
+Webmaster: Fire
+Contact: realfire7541@gmail.com
+Location: North Carolina, United States
+GitHub repository: https://github.com/FireFlows/sinigang
+OK well there's no team. I'm the only person who writes, codes, and designs this website, since it's a personal site. Most drawings are mine, the only exceptions being on /stuff. 
+
+/* RESPECT */
+
+MDN Web Docs and w3schools
+all the lovely webmasters before me
+neocities.org
+https://humanstxt.org/ for the concept of this file
+https://www.reddit.com/r/neocities/s/SgpRr7dNDH for inspiring me to make this file
+and viewers like you. Thank you!
+
+/* SITE */
+
+Everything's (with the exeception of one file) written in Markdown and converted into HTML with Eleventy. See the GitHub for more deets. Also see /posts/design, /posts/subsitedesign, and /about (and scroll down a little)

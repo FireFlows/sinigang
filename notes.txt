@@ -4,6 +4,14 @@
 emdash code: alt + 0151 —
 ellipsis code alt + 0133 …
 
+## Stuff I added
+* new post
+* changed about
+* changed /accessibility
+* changed code licesnse but its still like the same thing anyway L.O.L.
+* minor changes
+
+
 ## Warnings
 * Please do not enable hotlink protection; it breaks some of your webrings
 * Please do not add the site last updated thing to the utau footer unless you would like that to show up on every neocities status update whatever grrr growlws
@@ -11,6 +19,7 @@ ellipsis code alt + 0133 …
 ## To add
 * make every link list into a description list
 * squoosh images
+* finish calogado zone
 * favorite things you own
     * yomitan akane cd
     * adachi rei plushie 
@@ -21,6 +30,7 @@ ellipsis code alt + 0133 …
 * post: guide to creating an utau
 * post: how to spot ai fanfiction
 * post: website design philosophy!
+* post: a different kind of accessibility (making webdev accessible for everyone)
 * post: about quitting spotify + stress with last.fn
 * post: favorite vocaloid songs of 2026
     *format lke this ## song title / producer / synth  
@@ -57,6 +67,7 @@ https://drewdevault.com/weird-guys/
 https://btxx.org/posts/planning-ahead/
 https://changemymind.neocities.org/expires
 https://heart143.love-dissection.cc/pages/2026/12/04/linkshake-1
+https://crotovane.itch.io/steal-and-be-stolen-from
 
 ### Just whatever
 https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements

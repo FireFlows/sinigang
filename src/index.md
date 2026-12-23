@@ -39,7 +39,7 @@ id='player'></div>
 <br>
 <button onclick="shuff_list()">Shuffle again</button>
 
-Plays a (randomized) song from my [playlist](https://www.youtube.com/playlist?list=PLFCCsWwB4Mxk).
+Plays a (randomized) song from my [playlist](https://www.youtube.com/playlist?list=PLFCCsWwB4Mxk). Created using the [Responsive YouTube shuffled playlist player](https://codepen.io/jcb01/pen/ZEKpYgV). 
 
 <script src="https://status.cafe/current-status.js?name=fire" defer></script>
 <script src="/assets/js/index.js"></script>

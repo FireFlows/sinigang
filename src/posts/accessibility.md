@@ -6,7 +6,7 @@ date: git Last Modified
 tags: 
     - webmastery
 ---
-I like to browse personal websites on Neocities. But sometimes, when I click on a website, I'm shown a warning like:
+Hi. I like to browse personal websites on Neocities. But sometimes, when I click on a website, I'm shown a warning like:
 
 > This website is not mobile-friendly and never will be. 
 
@@ -15,6 +15,8 @@ And it's great the warning is there, and I acknowledge that some websites can ne
 It really isn't as impossible as you might think. It's the same with accessibility in general: a global language attribute, alt text, and semantic HTML, are incredibly easy to add to your website. Websites are accessible by default!
 
 Despite that fact, [most websites are not accessible to disabled users](https://webaim.org/projects/million/). I might be just a drop in the bucket, but I want to try my best to make the web a better place.
+
+I don't think every website has to look exactly like mine or anything (that would be very boring), but it makes me sad people don't even want to try a little bit in the accessiblity department.
 
 ## Accessibility and me
 
@@ -28,17 +30,19 @@ My eyesight is also not that great; I have a hard time reading a lot of website 
 
 I hate this. I guess it's not an accessibility issue moreso a usability issue but don't do this. LOL. I hate this so much I needed to give this its own section. Also it [could break assistive technologies](https://stackoverflow.com/a/32452929).
 
-If you're that paranoid about people stealing your layout, then honestly, you shouldn't be making websites. Most people who are looking into your code are simply curious about how you did something, and not trying to steal your website! 
+If you're that paranoid about people stealing your[^1] code, then you shouldn't be making websites. Most people who are looking into your code are simply curious about how you did something, and not trying to steal your layout in its entirety! 
 
 Plus, when you create a website, you're inherently putting your code out to everyone. One reason why I love webdev stuff so much is because I can learn from examining others' code. Coding is for the people; disabling right-click is unnecessary gatekeeping.
 
 …which doesn't even work, BTW! If someone really wanted to steal your code, they could disable Javascript, use an extension to force-enable right-click, or simply press shift and right-click (at least on Firefox). 
 
-Auugh, I saw a Neocities tutorial on YouTube earlier encouraging people to disable right-click, and it made me so mad. I should stop looking at things that make me mad. I don't even need a Neocities tutorial. 
+Auugh, I saw a Neocities tutorial on YouTube encouraging people to disable right-click, and it made me so mad. I should stop looking at things that make me mad. I don't even need a Neocities tutorial. 
 
 ### Accessibility and me: it's not just me! 
 
-I don't expect everyone on the Indie Web to cater to me specifically, but I know it's not just me: many others have expressed their grievances with certain indieweb practices. By making your website inaccessible, you're turning away a lot of people who would otherwise love to read what you've written.
+I don't expect everyone on the indie web to cater to me specifically, but I know it's not just me: many others have expressed their grievances with certain indie web practices. 
+
+By making your website inaccessible, you're turning away a lot of people who would otherwise love to read what you've written.
 
 ### And it's not just for disabled users, either
 Making your website more accessible [makes it more pleasant for *all* users](https://www.w3.org/WAI/fundamentals/accessibility-intro/#what)!
@@ -60,6 +64,9 @@ Making your website more accessible [makes it more pleasant for *all* users](htt
 * semantic HTML whenever possible
 * skip to main content link
 
+## Website performance
+is a part of accessibility, too, right? Many people don't have great Internet connections, for example. I've tried to make my website run smoothly by reducing the size of many images and not using (too much) Javascript.  
+
 <h2 id="links">Links</h2>
 
 * [Accessible Webmastery](https://accessible-webmastery.neocities.org/)
@@ -76,3 +83,5 @@ Making your website more accessible [makes it more pleasant for *all* users](htt
 * [Ultimate Motherfucking Website — A Field Guide on Web Accessibility](https://theultimatemotherfuckingwebsite.com/)
 * [WAVE Web Accessibility Evaluation Tool](https://wave.webaim.org/)
 * [Your website needs to work on phones](https://blog.kalechips.net/post/2022-09-09-Responsiveness)
+
+[^1]: Is the code even yours? Most people learn to code by stealing. I learned by stealing. Why are you trying to claim ownership over something you don't even own? I might make a post about my thoughts on "stealing" code later but perhaps that would be too negative. Hm. I think websites should be accessible, and making a website should also be accessible.

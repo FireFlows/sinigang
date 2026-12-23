@@ -7,7 +7,7 @@
 :root {
     color-scheme: light dark;
     --main: light-dark(#1A171C, #f6f2f9);
-    --bg: light-dark(#fafafa, #18151b);
+    --bg: light-dark(#fafafa, #1A171C);
     --aside: light-dark(#eee, #26212b);
     --accent: light-dark(#7541b9, #BF8FFF);
     --bq: light-dark(#594d66,#b6acbe);
@@ -84,7 +84,7 @@ aside {
         max-width: 200px;
         border: 5px solid var(--aside);
     }
-    margin-left: 1.75rem;
+    margin-left: 2.25rem;
     height: fit-content;
     grid-area: aside;
     max-width: 200px;
@@ -113,7 +113,7 @@ footer {
     font-size: 16px;
     margin-left: 14rem;
 }
-:heading {
+h1, h2, h3, h4, h5, h6 {
     font-family: "Inter", sans-serif;
 }
 h1 {
@@ -144,7 +144,7 @@ details[open] summary {
 dt {
     margin-top: 16px;
     font-weight: bold;
-    color:var(--accent)
+    color:var(--accent);
 }
 dd {
     margin-top: 10px; 
@@ -175,12 +175,12 @@ blockquote {
     padding: 16px 20px;
     margin-left: 30px;
     width: fit-content;
-    max-width:70%;
+    max-width:75%;
 }
 a {
     color: var(--accent);
     text-decoration: var(--accent) underline 2px;
-    text-underline-offset: 2px;
+    text-underline-offset: 3px;
     &:visited {
         color: var(--bq);
         text-decoration-color: var(--bq);
@@ -258,6 +258,11 @@ iframe {
     border: none;
     background-color: var(--bg);
 }
+.seealso {
+    text-indent: 1rem;
+    font-style: italic;
+    margin: 0;
+}
 #statuscafe {
     padding: .5em;
 }
@@ -275,7 +280,7 @@ iframe {
         margin-left: 10rem;
     }
     main {
-        margin-left: 1rem;
+        margin-left: 1.25rem;
     }
     aside {
         margin-left: .8rem;

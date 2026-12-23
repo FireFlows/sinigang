@@ -54,7 +54,6 @@ I like these but a bit less
 * **Earbuds**: Airpods Pro 3
 * **Laptop**: Lenovo IdeaPad Slim 3
     * **Drawing tablet**: Wacom Bamboo CTH-670
-    * **IDE**: VSCode
     * **Microphone**: RODE NT-USB Mini
     * **OS**: Windows 11
     * **UTAU**: OpenUTAU, OREMO, vLabeler, setParam
@@ -65,23 +64,17 @@ I like these but a bit less
     * 1st gen Apple Pencil
 * **Word processor**: Ellipsus
 
-<!--
-make a table?
--->
-
-
 ## About the Website
+<p class="seealso">See also: <a href="/posts/design">Website Design Explanation</a></p>
 
 ### Colophon
-Built with [Eleventy](https://www.11ty.dev/) (and LOVE) using VSCode on a 1920 x 1200 display. The favicon is [Toss Face's rabbit face emoji](https://emojipedia.org/toss-face/1.6/rabbit-face). 
+Created using the static site generator [Eleventy](https://www.11ty.dev/), coded with VSCode on a 1920 x 1200 display. Hosted on Neocities. Deployed using the [Deploy to Neocities script](https://nenrikido.neocities.org/blog/post/deploy-site/).
 
-The fonts used on this website are IBM Plex Sans JP (body) and Inter (header). Inter might be my favorite font, and I wanted a font that would look good in Japanese and English since there are large amounts of Japanese text on some my pages. Since I'm using a Japanese font, ellipses show up in the middle: …
 
 ### License
+Stealing my website's code is not only acceptable, but encouraged. Pleaase do it. Get inspired by me. Steal from me. I don't care. Consider it under a [GNU General Public License](https://www.gnu.org/licenses/gpl-3.0.en.html).
 
-My code is "licensed" under [CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.en); it's completely public domain. Take a few ideas for inspiration, steal it completely, commercialize it, I don't care. While it is appreciated to give credit, it's absolutely not required.
-
-The content of this site is under [CC-BY-SA](https://creativecommons.org/licenses/by-sa/4.0/); you may do basically whatever as long as I'm given credit.
+The content of this site is under [CC-BY-SA](https://creativecommons.org/licenses/by-sa/4.0/); as long as I'm credited, you can do whatever basically.
 
 <details><summary>Examples of proper credit</summary>
 
