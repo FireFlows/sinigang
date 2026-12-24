@@ -17,7 +17,7 @@ After popular demand ~~like one person asked me a few months ago~~, I finally cr
 
 ### Font
 
-A while ago, I created a font out of my handwriting. It's called Firefont. It has a limited number of characters, because they wouldn't let me do a lot of them without a subscription. Like okay. What if I just want to make a font one time? Huh? Huh?
+A while ago, I created a font out of my handwriting. It's called Firefont. It has a limited number of characters, because [they](https://www.calligraphr.com/en/) wouldn't let me do a lot of them without a subscription. Like okay. What if I just want to make a font one time? Huh? Huh?
 
 #### Sample text
 
