@@ -8,7 +8,7 @@ tags:
 ---
 ## Introduction
 
-On May 17th, 2026, I published [a Tumblr post](https://www.tumblr.com/fire7541/816918342990544896/ongentoro?source=share) translating and analyzing the song [Ongentoro](https://vocadb.net/S/932592) by [avogado6](https://vocadb.net/Ar/2436). I've made tons of edits to the post since then, and it's garnered some positive reception. 
+Hi. On May 17th, 2026, I published [a Tumblr post](https://www.tumblr.com/fire7541/816918342990544896/ongentoro?source=share) translating and analyzing the song [Ongentoro](https://vocadb.net/S/932592) by [avogado6](https://vocadb.net/Ar/2436). I've made tons of edits to the post since then, and it's garnered some positive reception. 
 
 My "posts" page has been a bit empty looking so I decided to add it here. I also wanted to spread this post outside of Tumblr so all of you guys can become UTAU too. 
 
@@ -22,7 +22,7 @@ I've made some edits to account for me posting this on a website instead of Tumb
 
 音源吐露 (*ongentoro*) is a title pun, which makes it difficult to translate. [vgperson calls it "Synth Expression" on her website](https://vgperson.com/vocalhighlights.php?m=2026-03). "Sound Source Revealed" is what the YouTube video claims it's called in English, but I don't know about that one…
 
-Avogado6 loves title puns (hey, I do, too; I'm a very punny guy *cue laugh track*). Their demo song for [Calogado](https://vocadb.net/Ar/144786)'s first voicebank, [OREMO UTAU](https://www.youtube.com/watch?v=tFcd1Fv7jLM), has a title pun. (OREMO is a program used to record UTAU voicebanks, but "OREMO UTAU" in Japanese — as 俺も歌う — means "I'll sing, too.")
+Avogado6 loves title puns (hey, I do, too; I'm a very punny guy *cue laugh track*). Their demo song for [Calogado](https://vocadb.net/Ar/144786)'s first voicebank, [OREMO UTAU](https://www.youtube.com/watch?v=tFcd1Fv7jLM), has a title pun. (OREMO is a program used to record UTAU voicebanks, but "OREMO UTAU" in Japanese—as 俺も歌う— means "I'll sing, too.")
 
 A song they made with flower, [へる (*heru*)](https://www.youtube.com/watch?v=3qjpOmdZ5uE), is also a title pun (*heru* means to diminish but could also be "hell." Both meanings are used in the song).
 
@@ -55,9 +55,9 @@ Anyway, besides the point. I still like the MV, regardless of its interactivity 
 
 More on the topic of video games: the music video starts with a "powering up" SFX as Calogado and Heki fly onto the screen. When Heki's calling the police, an action command shows up above him. The end of the video has a game over SFX! 
 
-I love the video game motif. The song 100% sounds like it could be from a video game, even LOL. This was most certainly intentional — Calogado finds stalking Heki just like a fun video game. 
+I love the video game motif. The song 100% sounds like it could be from a video game, even LOL. This was most certainly intentional: Calogado finds stalking Heki just like a fun video game. 
 
-During Calogado's part of the [hook](https://en.wiktionary.org/wiki/%E3%82%B5%E3%83%93), the background shows spinning folders. Folders are kinda Calogado's character item — their glasses are even in the shape of a folder!
+During Calogado's part of the [hook](https://en.wiktionary.org/wiki/%E3%82%B5%E3%83%93), the background shows spinning folders. Folders are kinda Calogado's character item: their glasses are even in the shape of a folder!
 
 In Heki's, the background shows spinning compasses. These are kinda Heki's character item. I find this ironic, since he's canonically bad at directions.
 
@@ -104,7 +104,7 @@ I like how every verse ends with *te* or *de* (which is just [voiced](https://en
 I'm ripping out your vocal cords!
 </blockquote>
 
-[ぶち](https://en.wiktionary.org/wiki/%E6%89%93%E3%81%A1#Prefix_2) (*buchi*) is a prefix that adds emphasis to a verb, making it more strong, violent, or sudden. 盗る (*toru*) just means to steal — and that's what I originally went with. I decided to change it to "ripping out," though, since the imagery there is much more forceful and violent.
+[ぶち](https://en.wiktionary.org/wiki/%E6%89%93%E3%81%A1#Prefix_2) (*buchi*) is a prefix that adds emphasis to a verb, making it more strong, violent, or sudden. 盗る (*toru*) just means to steal—and that's what I originally went with. I decided to change it to "ripping out," though, since the imagery there is much more forceful and violent.
 
 "To steal" and "to record" are pronounced the same way in Japanese, making for a great pun. Unfortunately, I'm not sure how to make this work in English. You can "rip audio" from a video… but it's not the same.
 
@@ -197,7 +197,7 @@ The course of events refers to, probably, how Heki always rejects Calogado's ~~a
 no matter how many times you come knocking.
 </blockquote>
 
-"Come knocking" is — as you probably know — an idiom meaning to arrive unannounced. Additionally, Calogado is *literally* knocking on Heki's door, so that's another reason why I went with that.
+"Come knocking" is—as you probably know—an idiom meaning to arrive unannounced. Additionally, Calogado is *literally* knocking on Heki's door, so that's another reason why I went with that.
 
 [幾星霜](https://en.wiktionary.org/wiki/%E5%B9%BE%E6%98%9F%E9%9C%9C#Noun) is a poetic way of saying "over many years." 星霜 (seisou) means "year" but it's a combination of the kanji star + frost. The idea is that "[lots of stars have risen" and "lots of snow has fallen](https://www.weblio.jp/content/%E5%B9%BE%E6%98%9F%E9%9C%9C)."
 
@@ -239,7 +239,7 @@ How's this design?<br>
 The Ongentoro youkai is always after you!<br>
 Let yourself be tricked by it (but not too much)!</p>
 
-This whole segment is a reference to [a tweet on avogado6's vocalsynth account](https://x.com/avogado6_vocalo/status/1908040463057289303) — and more specifically, the second picture. In fact, the words (almost) are the exact same! (無料, *muryou*, is used there, but off to the side it's shown to be pronounced like タダ, *tada*. Both of these words mean "free.")
+This whole segment is a reference to [a tweet on avogado6's vocalsynth account](https://x.com/avogado6_vocalo/status/1908040463057289303)—and more specifically, the second picture. In fact, the words (almost) are the exact same! (無料, *muryou*, is used there, but off to the side it's shown to be pronounced like タダ, *tada*. Both of these words mean "free.")
 
 Calogado's saying the "Won't you become an UTAU, too? / … / How's this design?" part; the text below them is "<span class="npf_color_pheobe">The Ongentoro youkai is always after you!</span>" and the text below that is "<span class="npf_color_pheobe">let </span><span class="npf_color_monica">yourself </span><span class="npf_color_ross">be </span><span class="npf_color_rachel">tricked </span><span class="npf_color_niles">by </span><span class="npf_color_chandler">it </span><span class="npf_color_pheobe">(</span><span class="npf_color_monica">but </span><span class="npf_color_ross">not </span><span class="npf_color_rachel">too </span><span class="npf_color_niles">much</span><span class="npf_color_chandler">)</span><span class="npf_color_pheobe">!</span>" So, once again, Calogado's being portrayed as an Ongentoro youkai.
 
@@ -289,7 +289,7 @@ Leave. Leave! Leave me alone!</blockquote>
 <i>temoto nyuuryoku hyakutooban</i><br>
 I'm dialing 110.</blockquote>
 
-[手入力](https://en.wiktionary.org/wiki/%E6%89%8B%E5%85%A5%E5%8A%9B#Noun) (*tenyuuryoku*) means "manual input" — 手 (te) means "hand," so it is as literal as you can get. However, [手元](https://en.wiktionary.org/wiki/%E3%81%A6%E3%82%82%E3%81%A8#Noun) (*temoto*, area around the hands) is used here instead because Heki's sleeves are too long. Initially, I was going to translate this as "I'm calling 110," but I feel "dialing" is more akin to the meaning of "manual input;" it evokes the idea of pressing numbers on a keypad.
+[手入力](https://en.wiktionary.org/wiki/%E6%89%8B%E5%85%A5%E5%8A%9B#Noun) (*tenyuuryoku*) means "manual input"—手 (te) means "hand," so it is as literal as you can get. However, [手元](https://en.wiktionary.org/wiki/%E3%81%A6%E3%82%82%E3%81%A8#Noun) (*temoto*, area around the hands) is used here instead because Heki's sleeves are too long. Initially, I was going to translate this as "I'm calling 110," but I feel "dialing" is more akin to the meaning of "manual input;" it evokes the idea of pressing numbers on a keypad.
 
 110 (*hyakutoo*) is the police number in Japan, so, like, 911. I didn't want to Americanize it, so I left it alone. I was thinking about changing it to "calling the police," but I think explaining that 110 is the police number is enough.
 
@@ -312,7 +312,7 @@ And let me record it in a .wav file</p>
 <i>dase dase koe o dase</i><br>
 Give up. Give up! Give up your voice!</blockquote>
 
-出せ is really more like "open up" or "come out" than "give up." The reason I translated it to "give up" here is so it flows nicely into 声を出せ (*koe o dase*) — something like "Open up. Open up! Give up your voice" doesn't work as well.
+出せ is really more like "open up" or "come out" than "give up." The reason I translated it to "give up" here is so it flows nicely into 声を出せ (*koe o dase*)—something like "Open up. Open up! Give up your voice" doesn't work as well.
 
 The implication (I'm trying to make) is that Heki should "give up" trying to stop Calogado and let them in! Also: in The Little Mermaid, the mermaid literally gives up her voice to the sea witch.
 
@@ -350,7 +350,7 @@ nara iika</i></p>
 
 <p class="npf_color_rachel">
 Really?<br>
-Hmm…really?<br>
+Hmm… really?<br>
 Well, I guess it's fine, then…</p>
 
 <p class="npf_color_ross">
@@ -629,7 +629,7 @@ Rest in peace, Ongentoro!</p>
 
 ![Heki throws salt from a bag.](/assets/img/ongentoro/hekisalt.jpg)
 
-After telling Calogado to rest in peace, Heki throws salt at them. The bag is labeled 食用塩ミネラル (*shokuyou shio mineraru*) — "edible salt mineral." Salt famously wards off evil spirits.
+After telling Calogado to rest in peace, Heki throws salt at them. The bag is labeled 食用塩ミネラル (*shokuyou shio mineraru*)—"edible salt mineral." Salt famously wards off evil spirits.
 
 <p class="npf_color_ross">
 もう墓まで同じよ運命共同体</p>

@@ -8,7 +8,7 @@ tags:
 ---
 ## Introduction
 
-On October 14th, 2026, I published [a post analyzing DebitBit](https://www.tumblr.com/fire7541/830487955029278720/debitbit?source=share) to Tumblr and I decided I would also post it on my website. This is a "sequel" to my [post about Ongentoro](ongentoro.html). 
+Hi. On October 14th, 2026, I published [a post analyzing DebitBit](https://www.tumblr.com/fire7541/830487955029278720/debitbit?source=share) to Tumblr and I decided I would also post it on my website. This is a "sequel" to my [post about Ongentoro](ongentoro.html). 
 
 <iframe width="560" height="315" id="youtube_iframe" src="https://www.youtube.com/embed/7O9PFfabVkk?feature=oembed&amp;enablejsapi=1&amp;origin=https://safe.txmblr.com&amp;wmode=opaque" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen title="&#12487;&#12499;&#12483;&#12488;&#12499;&#12483;&#12488; / &#12459;&#12525;&#12460;&#12489;"></iframe>
 
@@ -34,7 +34,7 @@ One word that I'd use to describe both the song and music video is grotesque. On
 
 And that's the reason why everyone has been freaking out about Calogado (Yamai) online. They're super sexy and [dosukebe](https://en.wiktionary.org/wiki/%E5%8A%A9%E3%81%91%E5%B9%B3#Japanese)[^1]. A *dosukebe nurse*, if you will. 
 
-See, I've been saying Yamai was my favorite Calogado design for a while, but it took everyone else a couple months to catch up to me. That's no problem for me — I'm an early innovator.
+See, I've been saying Yamai was my favorite Calogado design for a while, but it took everyone else a couple months to catch up to me. That's no problem for me—I'm an early innovator.
 
 The song and music video kind of put you in this sickness mindset. Like, the colors, the medical beeps, etc., they all make me feel brainwashed. Of that Calogado (Yamai).
 
@@ -492,7 +492,7 @@ I've thought about it for a while and came up with a couple of reasons.
 
 Despite no one knowing who Calogado is, their sexiness and *dosukebe*-ness have propelled DebitBit to immense popularity. (As I've already mentioned.) Nurses are very sexy, so it makes sense. The, um, [most attractive character in fiction](https://youtu.be/mfqa8LlAvco), if you will.
 
-I see them often referred to as "the nurse," which is not their name — their name's Calogado. But Calogado's been getting a lot more popular because of DebitBit!
+I see them often referred to as "the nurse," which is not their name—their name's Calogado. But Calogado's been getting a lot more popular because of DebitBit!
 
 There's even a small anglophone fandom for them on Twitter. Before, I could count the number of English-speaking Calogado fans on my hands, but now I'd need a few extra hands.
 

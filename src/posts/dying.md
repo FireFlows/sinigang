@@ -7,9 +7,9 @@ tags:
     - personal
 ---
 
-I didn't ask to be born and I didn't ask to die either. I do not want to die. I think about dying and I get fucking terrified out of my mind. I don't know when it's going to happen. I don't know how it's going to happen. I don't know how it's going to happen until I'm already almost dead.
+Hi. I didn't ask to be born and I didn't ask to die either. I do not want to die. I think about dying and I get fucking terrified out of my mind. I don't know when it's going to happen. I don't know how it's going to happen. I don't know how it's going to happen until I'm already almost dead.
 
-And after I die? Nothing. No samsara, no Heaven, no Hell, no purgatory, no Good Place. I used to attend church, but I was never Christian — I stopped going when I was around nine years old, and never paid too much attention anyway.
+And after I die? Nothing. No samsara, no Heaven, no Hell, no purgatory, no Good Place. I used to attend church, but I was never Christian—I stopped going when I was around nine years old, and never paid too much attention anyway.
 
 Despite my atheism, I still wish I believed in an afterlife. I want to live past my death, but it's impossible.
 

@@ -23,11 +23,11 @@
 {% if previousPost or nextPost %}
   <div aria-label="pagination" style="text-align:center;">
     {% if previousPost %}
-      <a href="{{ previousPost.url }}"><span aria-hidden="true">←</span> previous</a>
+      <a href="{{ previousPost.url }}"><span aria-hidden="true">←</span> previous post </a>
     {% endif %}
-	<span> &nbsp;<a href="/posts">index</a>&nbsp;</span>
+	<span> &nbsp;<a href="/posts/">index</a>&nbsp;</span>
 	{% if nextPost %}
-      <a href="{{ nextPost.url }}">next <span aria-hidden="true">→</span></a>
+      <a href="{{ nextPost.url }}">next post<span aria-hidden="true">→</span></a>
     {% endif %}
   </div>
 {% endif %}

@@ -4,14 +4,6 @@
 emdash code: alt + 0151 —
 ellipsis code alt + 0133 …
 
-## Stuff I added
-* new post
-* changed about
-* changed /accessibility
-* changed code licesnse but its still like the same thing anyway L.O.L.
-* minor changes
-
-
 ## Warnings
 * Please do not enable hotlink protection; it breaks some of your webrings
 * Please do not add the site last updated thing to the utau footer unless you would like that to show up on every neocities status update whatever grrr growlws
@@ -27,9 +19,11 @@ ellipsis code alt + 0133 …
 * buy custom domain sinigang.net ?
 * get custom domain utau.sinigang.net ?
 * # header links
+* post: pleccative numbers, pord, and other funny things like that
+* post: about how to make a website!
+* post: about really big numbers like TREE(3) and Graham's number etc.
 * post: guide to creating an utau
 * post: how to spot ai fanfiction
-* post: website design philosophy!
 * post: a different kind of accessibility (making webdev accessible for everyone)
 * post: about quitting spotify + stress with last.fn
 * post: favorite vocaloid songs of 2026
@@ -53,6 +47,7 @@ https://hndrline.gg8473.com/fanlisting/
 https://digishellvtuber.neocities.org/
 https://moogleboogles.neocities.org
 https://komaeda.neocities.org/
+https://shellsharks.com/
 
 ### paracosm
 https://tofutush.neocities.org/about/
@@ -68,6 +63,7 @@ https://btxx.org/posts/planning-ahead/
 https://changemymind.neocities.org/expires
 https://heart143.love-dissection.cc/pages/2026/12/04/linkshake-1
 https://crotovane.itch.io/steal-and-be-stolen-from
+https://samwho.dev/big-o
 
 ### Just whatever
 https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements
@@ -88,6 +84,7 @@ https://smoothsailing.asclaria.org/
 https://ranmpy.neocities.org/misc/urls
 https://www.boia.org/blog/no-you-dont-need-a-separate-accessible-version-of-your-website
 https://www.utctime.net/est-time-now
+https://en.wikipedia.org/wiki/Fork_bomb
 
 ## to join:
 purple webring

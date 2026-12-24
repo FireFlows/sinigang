@@ -6,7 +6,7 @@ date: git Last Modified
 tags: 
     - personal
 ---
-I was diagnosed with ADHD and autism in January 2026. I have listed out the DSM-5 symptoms for both ADHD and autism and have attempted to describe how each symptom manifests for me.
+Hi. I was diagnosed with ADHD and autism in January 2026. I have listed out the DSM-5 symptoms for both ADHD and autism and have attempted to describe how each symptom manifests for me.
 
 ## ADHD
 
@@ -80,7 +80,7 @@ This is the symptom that affects me the least, really, but I love routine and I 
 
 > 3. Highly restricted, fixated interests that are abnormal in intensity or focus (e.g, strong attachment to or preoccupation with unusual objects, excessively circumscribed or perseverative interest).
 
-I have a few "special interests" — namely, Vocaloid and linguistics. These are very intense.
+I have a few "special interests"—namely, Vocaloid and linguistics. These are very intense.
 
 > 4. Hyper- or hyporeactivity to sensory input or unusual interests in sensory aspects of the environment (e.g., apparent indifference to pain/temperature, adverse response to specific sounds or textures, excessive smelling or touching of objects, visual fascination with lights or movement).
 
@@ -96,7 +96,7 @@ I cannot socialize or talk to people at all. I had a job for three months but it
 
 > **E. These disturbances are not better explained by intellectual disability (intellectual developmental disorder) or global developmental delay. Intellectual disability and autism spectrum disorder frequently co-occur; to make comorbid diagnoses of autism spectrum disorder and intellectual disability, social communication should be below that expected for general developmental level.**
 
-I don't have an ID — I'm specifically diagnosed without an intellectual impairment, and I never had a global developmental delay.
+I don't have an intellectual disability—I'm specifically diagnosed without an intellectual impairment, and I never had a global developmental delay.
 
 ## Et cetera
 Besides ADHD and autism, I was also diagnosed with an adjustment disorder, but I don't count that, because adjustment disorder is a meaningless diagnosis. If you don't know what an adjustment disorder is, look it up. And you'll see how meaningless it is.

@@ -9,8 +9,20 @@
     <lastBuildDate>Fri, 11 Dec 2026 10:00:00 -0500</lastBuildDate>
     <docs>https://www.rssboard.org/rss-specification</docs>
 	<item>
-	<pubDate> Wed, 23 Dec 2026 05:00:00 -0500 </pubDate>
-	<title> December 23, 2026</title>
+	<pubDate>Thu, 24 Dec 2026 01:00:00 -0500</pubDate>
+	<title>December 24, 2026</title>
+	<description>
+	&lt;p> Hello and happy Almost Christmas to every Ace Attorney fan that celebrates. I'm going to have my Christmas party today, and it's going to go on until midnight! How exciting. 
+	
+	&lt;p>This is a bit of a smaller update, just some style changes. I also added a section in /about called "style" where I discuss the manual of style for this site. Check it out.
+
+	&lt;p> I have a bunch of ideas for the next post I'm gonna make, so we'll see what comes first. 
+	</description>
+	</item>
+
+	<item>
+	<pubDate>Wed, 23 Dec 2026 05:00:00 -0500 </pubDate>
+	<title>December 23, 2026</title>
 	<description>
 	&lt;li> New post! About my main website design.
 	&lt;li> Changed /about
@@ -24,8 +36,8 @@
 
 
 	<item>
-	<pubDate> Mon, 21 Dec 2026 01:30:00 -0500 </pubDate>
-	<title> December 21, 2026</title>
+	<pubDate>Mon, 21 Dec 2026 01:30:00 -0500 </pubDate>
+	<title>December 21, 2026</title>
 	<description>
 	New post, slight wording changes, and webring formatting! That's all. :D Yaaay 
 	&lt;li> but wait! do you like fonts? do you want my handwriting as a font? because you can now have my handwriting in a font. if you want. it's in /stuff.
@@ -34,8 +46,8 @@
 	</item>
 
 	<item>
-	<pubDate> Sun, 20 Dec 2026 09:00:00 -0500</pubDate>
-	<title> December 20, 2026</title>
+	<pubDate>Sun, 20 Dec 2026 09:00:00 -0500</pubDate>
+	<title>December 20, 2026</title>
 	<description>
 	&lt;li> new post: explaining the design of my two subsites (aka zones)
 	&lt;li> added a new section to /accessibility
@@ -55,6 +67,7 @@
 	/debitbit translation fixed
 	</description>
 	</item>
+
 	<item>
 	<pubDate>Fri, 18 Dec 2026 08:00:00 -0500</pubDate>
 	<title>December 18, 2026</title>
@@ -74,8 +87,8 @@
 	</item>
 
 	<item>
-	<pubDate> Wed, 16 Dec 2026 07:00:00 -0500</pubDate>
-	<title> December 16, 2026 </title>
+	<pubDate>Wed, 16 Dec 2026 07:00:00 -0500</pubDate>
+	<title>December 16, 2026 </title>
 	<link>https://sinigang.neocities.org</link>
 	<description>
 	&lt;li> removed tag pagination because it did not work as intended and i got frustrated (rip) maybe you'll come back someday but for now please use ctrl+f

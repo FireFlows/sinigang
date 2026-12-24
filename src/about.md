@@ -17,12 +17,12 @@ date: git Last Modified
     * and South Korea, but only for a layover to the Philippines (Incheon).
 * I've been to Florida, Nevada, South Carolina, Virginia, Tennessee, Arizona, New York (not New York City), and probably a couple other states that I am forgetting. I was very young for most of these.
 * My typing speed is over 100 WPM.
-* I learned to read at around two (and a half) years old, and also started to speak around that time. I was a late talker.
 * I have 20/100 vision in my left eye and 20/20 vision in my right eye.
 * I'm right-handed.
 * My personality type is INTP, [which means nothing](https://en.wikipedia.org/wiki/Myers%E2%80%93Briggs_Type_Indicator#Accuracy_and_validity).
 * My favorite animals are bunnies.
-* I've been writing ever since I could pick up a pencil, and I've been drawing since I was nine years old. I started publishing my writing online when I was nine years old, but my old stuff is now lost to the ether.
+* I've been writing ever since I could pick up a pencil, and I've been drawing since I was nine years old. 
+    * I started publishing my writing online when I was nine years old, but my old stuff is now lost to the ether.
     * This is also when I started to use the name Fire, so it's been over ten years of Fire!
 * In the future, I want to get a degree in linguistics.
 * I've never broken a bone.
@@ -31,8 +31,7 @@ date: git Last Modified
 
 </details>
 
-### Interests
-My favorite things of all time
+### Main interests
 * Drawing
 * Linguistics
     * particularly translation and Asian languages
@@ -40,9 +39,8 @@ My favorite things of all time
 * Vocal synths
 * Writing
 
-### Sub-interests
-I like these but a bit less
-* Coding
+### Other interests
+* Coding/webdev
 * Collecting things (digital and physical)
 * Cute things
 * Free and open source software
@@ -66,13 +64,14 @@ I like these but a bit less
 
 ## About the Website
 <p class="seealso">See also: <a href="/posts/design">Website Design Explanation</a></p>
+<p class="seealso">See also: <a href="/posts/subsitedesign">Subsite Design Explanation</a></p>
 
 ### Colophon
 Created using the static site generator [Eleventy](https://www.11ty.dev/), coded with VSCode on a 1920 x 1200 display. Hosted on Neocities. Deployed using the [Deploy to Neocities script](https://nenrikido.neocities.org/blog/post/deploy-site/).
 
 
 ### License
-Stealing my website's code is not only acceptable, but encouraged. Pleaase do it. Get inspired by me. Steal from me. I don't care. Consider it under a [GNU General Public License](https://www.gnu.org/licenses/gpl-3.0.en.html).
+Stealing my website's code is not only acceptable, but encouraged. It's even in a public GitHub repository, listed at the bottom of (most) pages, for easy access. Consider it under a [GNU General Public License](https://www.gnu.org/licenses/gpl-3.0.en.html). 
 
 The content of this site is under [CC-BY-SA](https://creativecommons.org/licenses/by-sa/4.0/); as long as I'm credited, you can do whatever basically.
 
@@ -128,3 +127,18 @@ It's a popular Filipino soup. It's pretty sour. A lot of people tend to name the
 
 #### How do you pronounce that?
 <span style="font-family:sans-serif;"> <a href="https://en.wiktionary.org/wiki/sinigang#Pronunciation">/siniˈɡaŋ/</a></span>
+
+### Style
+* American English, but I may spell "canceling" as "cancelling" or traveling as "travelling." (I like those more)
+* Common abbreviations (like OMG, TBH, LOL, or BTW) are OK, but less common abbreviations should be spelled out. 
+    * But it's OK to use uncommon abbreviations if the spelled out version comes before the abbreviation, like saying "Free and open source software is really good. I use FOSS like Firefox daily."
+    * Abbreviations are always capitalized.
+* Friendly, comedic (where appropriate), semi-formal writing.
+* Ellipses have no space before, but a space after.
+    * Ellipses should be written as the special ellipses character and not three periods
+* Emdashes have no space before or after.
+* Japanese words/phrases are: "Japanese text, (*italicized romanization*, English translation) or "English translation, (Japanese text, *italicized romanization*)"
+    * This depends on whether the Japanese text or English translation is more relevant.
+* Things are usually listed in alphabetical order, unless a different order would make more sense
+* Unfamiliar Japanese words should be *italicized* e.g. *dopagaki* instead of dopagaki
+* UTAU is always capitalized, and the plural form of UTAU is also UTAU. 

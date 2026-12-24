@@ -161,7 +161,6 @@ My favorite HTML tag is the anchor tag, so here are a bunch of anchor tags, all 
 ### Meta
 * [Every site needs a links page / Why linking matters](https://thoughts.melonking.net/thoughts/every-site-needs-a-links-page-why-linking-matters)
 * [Finding the Neocities "Algorithm"](https://www.mew151.net/cyber/neocities.html)
-* [Manifesto or Manifes-don't](https://layercake.moe/writing/articles/manifes-dont)
 * [More essays please, everyone?](https://lunari.anbimichi.moe/writings/blog/2026/December/more_essays)
 * [r/neocities frequently asked questions and (my) answers](https://mevdik.net/guides/r-neocities-faq-and-my-answers) (by Mevdik)
 * [Some Undocumented Neocities Mechanics](https://suboptimalism.neocities.org/writings/undocumented) 
@@ -231,7 +230,7 @@ My favorite HTML tag is the anchor tag, so here are a bunch of anchor tags, all 
 : Free and open-source online chess. Better than the other website!
 
 <a href="https://solitaireowl.com">Solitaire Owl</a>
-
+: As it says.
 
 ### Horror
 

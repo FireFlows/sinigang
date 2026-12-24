@@ -50,12 +50,12 @@ Well, it's my personal website, so I wanted to add a bit of personalization. Thi
 I want my writing to be distinct, fun, positive, and engaging. Since the content of my website is the only thing on here, it needs to be good. And I hope I've done a good job of that.
 
 ## Avatar
-Perhaps the first thing you notice on this website is my avatar. It's been there from the very beginning, when I was still using a free layout. I drew it myself, and it's of my UTAU, who you can learn more about in the UTAU section of my website. (Wink wink)
+Perhaps the first thing you'll notice on this website is my avatar. It's been there from the very beginning, when I was still using a free layout. I drew it myself, and it's of my original character/UTAU, who you can learn more about in the UTAU section of my website. (Wink wink)
 
 ## Fonts
 The fonts used on this website are IBM Plex Sans JP (body) and Inter (top header, navigation, headings). Inter might be my favorite font ever, and I wanted a font that would look good in Japanese and English since there are large amounts of Japanese text on some my pages. 
 
-Since I'm using a Japanese font, ellipses show up in the middle: … I don't think it's too obtrusive but if it is please LMK.
+Since I'm using a Japanese font, ellipses show up in the middle: … I don't think it's too obtrusive but if it is please let me know.
 
 ## Favicon
 The favicon is [Toss Face's rabbit face emoji](https://emojipedia.org/toss-face/1.6/rabbit-face). I chose it because I like rabbits and it's super cute. I might change it in the future to something I drew myself, though.
