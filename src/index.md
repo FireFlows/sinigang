@@ -26,6 +26,22 @@ Hello! <span aria-hidden="true">(づ ◕‿◕ )づ **♡**</span> My name is **
 
 read more about me in [/about](/about) or find out what I'm doing [/now](/now)!
 
+## Latest posts
+
+{% set mostRecent = collections.postsFolder | first %}
+{% set top = 5 %}
+{% for post in collections.postsFolder %}
+  {# ensure that top does not exceed the length of the collection #}
+  {% if (loop.index <= top) and (top <= loop.length) %}
+    <p><span style="font-family:monospace;font-size:1rem;color:var(--bq);margin-right:1rem;">{{ post.data.created.toLocaleString('en-US', {
+	timeZone: "UTC",
+	month:"short",
+	day: "2-digit",
+	year:"numeric"})}}</span><a style="font-weight:700;" href="{{ post.url }}">{{ post.data.title }}</a></span> <span style="font-size:.75rem;color:var(--bq);"></p>
+  {% endif %}
+{% endfor %}
+
+
 <div class="d-js-required">
 
 ## status.cafe widget

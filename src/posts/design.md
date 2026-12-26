@@ -65,5 +65,7 @@ There are five main colors on my website, and six special _rainbow_ colors used 
 
 Originally, I went through a lot of different colors, but I like purple too much… I _really_ wanted my design to be purple. I was also inspired a lot by the notes-taking app Obsidian, that I barely use. Most monochromatic colors are really dark/really light purples, to make the colors more cohesive.
 
+Unvisited links on my site are purple, and visited ones are gray. I know that having purple unvisited links is kind of the opposite of the standard, but I hope it makes enough sense anyway…
+
 My website switches from light and dark mode based on your system preference. Try it out! I think dark mode is my favorite.
 

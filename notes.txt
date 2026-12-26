@@ -85,6 +85,7 @@ https://ranmpy.neocities.org/misc/urls
 https://www.boia.org/blog/no-you-dont-need-a-separate-accessible-version-of-your-website
 https://www.utctime.net/est-time-now
 https://en.wikipedia.org/wiki/Fork_bomb
+https://www.alexmolas.com/2023/07/13/ugly-blog.html
 
 ## to join:
 purple webring

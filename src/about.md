@@ -130,6 +130,7 @@ It's a popular Filipino soup. It's pretty sour. A lot of people tend to name the
 
 ### Style
 * American English, but I may spell "canceling" as "cancelling" or traveling as "travelling." (I like those more)
+* **Bold** is for important text, *italics* are for emphasized text.
 * Common abbreviations (like OMG, TBH, LOL, or BTW) are OK, but less common abbreviations should be spelled out. 
     * But it's OK to use uncommon abbreviations if the spelled out version comes before the abbreviation, like saying "Free and open source software is really good. I use FOSS like Firefox daily."
     * Abbreviations are always capitalized.
@@ -142,3 +143,6 @@ It's a popular Filipino soup. It's pretty sour. A lot of people tend to name the
 * Things are usually listed in alphabetical order, unless a different order would make more sense
 * Unfamiliar Japanese words should be *italicized* e.g. *dopagaki* instead of dopagaki
 * UTAU is always capitalized, and the plural form of UTAU is also UTAU. 
+* Vocaloid's first letter is capitalized; plural form is Vocaloids.
+
+If I violated any of these rules it was a MISTAKE so please tell me so I can correct it

@@ -5,16 +5,13 @@ date: git Last Modified
 eleventyExcludeFromCollections: true
 ---
 {% for post in collections.postsFolder %}
-<p><a style="font-weight:700;" href="{{ post.url }}">{{ post.data.title }}</a> 
-  <br><span style="font-size:.95rem;"> {{ post.data.created.toLocaleString('en-US', {
-    timeZone: "UTC",
-		month:"long",
-		day: "numeric",
+<p><span style="font-family:monospace;font-size:1rem;color:var(--bq);margin-right:1rem;">{{ post.data.created.toLocaleString('en-US', {
+	timeZone: "UTC",
+	month:"short",
+	day: "2-digit",
+	year:"numeric"})}}</span><a style="font-weight:700;" href="{{ post.url }}">{{ post.data.title }}</a></span> <span style="font-size:.75rem;color:var(--bq);">(updated {{ post.date.toLocaleString('en-US', {
+		month:"short",
+		day: "2-digit",
 		year:"numeric"
-    }) }} 
-  <span style="font-size:.75rem">(updated {{ post.date.toLocaleString('en-US', {
-		month:"long",
-		day: "numeric",
-		year:"numeric"
-    } )}}) </span></span></p>
+    } )}})</span></p>
 {% endfor %}
