@@ -1,16 +1,16 @@
 {% extends "base.html" %}
 {% block content %}
 <h1>{{ title }}</h1>
-<p>Tagged: 
+<p><strong>Tagged</strong>: 
 {% set comma = joiner() %}
 {% for tag in tags -%}
 {{ comma() }} {{ tag }}
-{%- endfor %} <br> Posted: {{ created.toLocaleString('en-US', {
+{%- endfor %} <br> <strong>Posted</strong>: {{ created.toLocaleString('en-US', {
     	timeZone: "UTC",
 		month:"long",
 		day: "numeric",
 		year:"numeric"
-    })  }} <br> Updated: {{ page.date.toLocaleString('en-US', {
+    })  }} <br> <strong>Updated</strong>: {{ page.date.toLocaleString('en-US', {
 		month:"long",
 		day: "numeric",
 		year:"numeric"
