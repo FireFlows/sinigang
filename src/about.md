@@ -16,7 +16,7 @@ date: git Last Modified
 * I've gone outside the country to the Philippines and Canada
     * and South Korea, but only for a layover to the Philippines (Incheon).
 * I've been to Florida, Nevada, South Carolina, Virginia, Tennessee, Arizona, New York (not New York City), and probably a couple other states that I am forgetting. I was very young for most of these.
-* My typing speed is over 100 WPM.
+* My typing speed is [over 100 WPM](https://monkeytype.com/profile/fire7541).
 * I have 20/100 vision in my left eye and 20/20 vision in my right eye.
 * I'm right-handed.
 * My personality type is INTP, [which means nothing](https://en.wikipedia.org/wiki/Myers%E2%80%93Briggs_Type_Indicator#Accuracy_and_validity).
