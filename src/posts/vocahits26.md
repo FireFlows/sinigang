@@ -47,7 +47,7 @@ Music video: also by Hasegawa Maigo
 
 This one is not on YouTube but it's too important for me not to include it. Niconico Douga also doesn't let anyone outside Japan embed stuff. Sad.
 
-It recieved a remaster in Novemeber 2026:
+It recieved a remaster in November 2026:
 
 <iframe width="560" height="315" src="https://www.youtube.com/embed/L1xAQTIHSpE?si=2q-rmbTZ8z3ITmwo" title="YouTube video player" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
@@ -67,7 +67,7 @@ The music video and song are so addicting. I only wish this was longer.
 
 ## March of the Weak by Eipu
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/IxSvgPhdc8c?si=f7OI6myFvUxOHQZ3" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<iframe width="560" height="315" src="https://www.youtube.com/embed/IxSvgPhdc8c?si=f7OI6myFvUxOHQZ3" title="YouTube video player" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 Released: January 23  
 Featured vocalist: Kasane Teto (SV)  
@@ -78,7 +78,7 @@ Yomitan Akane music video = instant peak and absolute cinema.
 
 ## Playing Immortal by PinocchioP feat. Hatsune Miku
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/hCc0iI8jdQU?si=1qFbJ2C3lGezxGbG" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<iframe width="560" height="315" src="https://www.youtube.com/embed/hCc0iI8jdQU?si=1qFbJ2C3lGezxGbG" title="YouTube video player" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 Released: January 23  
 Featured vocalist: Hatsune Miku  
@@ -88,7 +88,7 @@ I don't know why so many bangers were released on January 23rd. Huh. PinocchioP 
 
 ## Spot Late by Inabakumori
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/STBoCK69vVQ?si=JBEisq_mZZ_Gmt6P" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<iframe width="560" height="315" src="https://www.youtube.com/embed/STBoCK69vVQ?si=JBEisq_mZZ_Gmt6P" title="YouTube video player" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 Released: January 26  
 Featured vocalist: Kaai Yuki  
@@ -98,7 +98,7 @@ Inabakumori's style and Nugurunugirimeshi's artwork have captivated many people 
 
 ## Anti-Meme \[\_\_\_\] by InuDrink
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/JLe8P5pP4Kk?si=o55Cte4Teztoz-s1" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<iframe width="560" height="315" src="https://www.youtube.com/embed/JLe8P5pP4Kk?si=o55Cte4Teztoz-s1" title="YouTube video player" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 Released: February 5  
 Featured vocalist: Tsukumo Shion  
@@ -107,7 +107,7 @@ Music video: None, album art also by InuDrink
 Made popular by avogado6's fan video.
 
 ## Bluffman by NILFRUITS
-<iframe width="560" height="315" src="https://www.youtube.com/embed/Iz5_kFY0pi8?si=caoeN_CrjcXe48UW" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<iframe width="560" height="315" src="https://www.youtube.com/embed/Iz5_kFY0pi8?si=caoeN_CrjcXe48UW" title="YouTube video player" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 Released: February 11  
 Featured vocalist: Soyogi Soyogi  
@@ -117,7 +117,7 @@ The sequel to Hi-Phi Club, but I think I like this one more. I really like BAKUI
 
 ## Split Dance by Eipu
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/R401j1QAvEg?si=ipjrYYpwlE68ZrLy" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<iframe width="560" height="315" src="https://www.youtube.com/embed/R401j1QAvEg?si=ipjrYYpwlE68ZrLy" title="YouTube video player" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 Released: February 13  
 Featured vocalists: Hatsune Miku, Kasane Teto (SV)  
@@ -127,7 +127,7 @@ A mikuteto GEM. Eipu does it again! Every time I listen to this song I think abo
 
 ## Broadcast by Sasuke Haraguchi
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/Tp4pTeTTQz4?si=bFX4UH_vaKcaXxjy" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<iframe width="560" height="315" src="https://www.youtube.com/embed/Tp4pTeTTQz4?si=bFX4UH_vaKcaXxjy" title="YouTube video player" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 Released: February 19  
 Featured vocalist: Kasane Teto (UTAU)  
@@ -137,7 +137,7 @@ EISEI EISEI EISEI HOUSOUCHAN!
 
 ## nice dog by nuyuri feat. Hatsune Miku
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/i_ugFYaSrCQ?si=68U3Cik8YwoJ_FaP" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<iframe width="560" height="315" src="https://www.youtube.com/embed/i_ugFYaSrCQ?si=68U3Cik8YwoJ_FaP" title="YouTube video player" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 Released: February 19  
 Featured vocalist: Hatsune Miku  
@@ -147,7 +147,7 @@ This one is actually a remix/extended of a song they made in November.
 
 ## INDIVIDIVIDIVIDIVIDUAL by Sohbana
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/MJL9LuyX-Bk?si=VB6pmJ9Bu6I9f52H" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<iframe width="560" height="315" src="https://www.youtube.com/embed/MJL9LuyX-Bk?si=VB6pmJ9Bu6I9f52H" title="YouTube video player" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 Released: February 21    
 Featured vocalist: Hatsune Miku  
@@ -155,8 +155,18 @@ Music video: not credited; also by Sohbana(?)
 
 kokokokokokojin
 
+
+## De los Santos by Yamamoto
+<iframe width="560" height="315" src="https://www.youtube.com/embed/U4bJY_uJvAI?si=aRPbdb1GZRXTamM2" title="YouTube video player" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+Released: February 21  
+Featured vocalist: Kasane Teto (SV)  
+Music video: also by Yamamoto 
+
+Just doing whatever the fuck (and making it work!)
+
 ## Heaven for a Day by Imanishi
-<iframe width="560" height="315" src="https://www.youtube.com/embed/RURn-SR_7n4?si=2akC3x7yZ2jCiyXE" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<iframe width="560" height="315" src="https://www.youtube.com/embed/RURn-SR_7n4?si=2akC3x7yZ2jCiyXE" title="YouTube video player" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 Released: February 25  
 Featured vocalist: Kagamine Rin  
@@ -164,18 +174,13 @@ Music video: [Saitokyufu](https://x.com/saitokyufu)
 
 Interesting way to use Rin. Love the music video. Why doesn't this have more views.
 
-## De los Santos by Yamamoto
 
-Released:  
-Featured vocalist: 
-Music video: 
+## Shameless Reward System by Yomitan Akane
+<iframe width="560" height="315" src="https://www.youtube.com/embed/yNqhf9yi52g?si=T0nrqv9B2qmskWwj" title="YouTube video player" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
-Just doing whatever the fuck (and making it work!)
-
-## Shameless Reward System by Yomitan Akane feat. Kasane Teto SV
-Released:  
-Featured vocalist: 
-Music video: 
+Released: February 20  
+Featured vocalist: Kasane Teto (SV)  
+Music video: also by Yomitan Akane  
 
 You are going to be seeing a lot of Yomitan Akane in this post
 
@@ -227,25 +232,11 @@ I used to not like this one that much but it grew on me. Super cool. Shimon make
 
 ## Dadadadadaru by Amala 
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/CgxOQjYBmss?si=xPvGf9kW2OcIIEkN" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<iframe width="560" height="315" src="https://www.youtube.com/embed/CgxOQjYBmss?si=xPvGf9kW2OcIIEkN" title="YouTube video player" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 Released: March 14  
 Featured vocalists: Hatsune Miku VS Kasane Teto (SV)
-Music video: Kurayami Mayoi, Rudolly, kumika, 
-
-
-＜ARTWORK＞
-Animation MV : 暗闇まよい  
-https://x.com/kurayami_mayoi
-
-Assistant : Rudolly 
-https://x.com/kusakabe_saku07?s=21
-
-Title Logo : kumika  
-https://x.com/kumika_kmk
-
-Choreography : 蛇の怪異 
-https://x.com/hebinokai1
+Music video: [Kurayami Mayoi](https://x.com/kurayami_mayoi) (main animation), Rudolly (animation assistant), [kumika](https://x.com/kumika_kmk) (logo), [Hebi no Kai](https://x.com/hebinokai1) (choreography)
 
 The sequel to daidaidaidaidaikirai
 
@@ -268,7 +259,7 @@ Music video: also by avogado6
 [Was released on Niconico Douga](https://www.nicovideo.jp/watch/sm46062437) a week prior to the YouTube upload. I've already [covered this song extensively in another post](ongentoro) but for the record. I love this song so much.
 
 ## Build to Scrap by Yomitan Akane 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/rXBqYHwNu0Y?si=ur1wHqsaKV9jsgmw" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<iframe width="560" height="315" src="https://www.youtube.com/embed/rXBqYHwNu0Y?si=ur1wHqsaKV9jsgmw" title="YouTube video player" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 Released: March 28  
 Featured vocalist: Kasane Teto (SV)  
@@ -288,7 +279,7 @@ The music video was released a few months after the actual song. So that's why t
 
 ## fibber by Zangi   
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/mO1O38tmeG4?si=urz514u61hfkYWSs" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<iframe width="560" height="315" src="https://www.youtube.com/embed/mO1O38tmeG4?si=urz514u61hfkYWSs" title="YouTube video player" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 Released: March 31  
 Featured vocalist: Kasane Teto (UTAU)  
@@ -330,7 +321,7 @@ watashi zutto otonaphobia
 
 ## dying breath by dopam!ne
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/K4yyNkZ5kY0?si=gMdaoeDawIxhGgNs" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<iframe width="560" height="315" src="https://www.youtube.com/embed/K4yyNkZ5kY0?si=gMdaoeDawIxhGgNs" title="YouTube video player" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 Released: April 23  
 Featured vocalist: KAITO  
@@ -351,6 +342,15 @@ Music video: [Watapi](https://x.com/watapy_jiman), Yomitan Akane (illustration o
 Usually, Yomitan Akane makes her own MVs, so I was surprised to see a different person credited for this one. Then I watched the video and understood.
 
 The music video was released on November 13, but this song came out on an album that released on April 25.
+
+## We have got to get out of here! by Sato Chinamini 
+<iframe width="560" height="315" src="https://www.youtube.com/embed/Xl9ygHR9MxM?si=tofCdiKbQVwm5DVR" title="YouTube video player" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+Released: April 25  
+Featured vocalists: Hatsune Miku, Ui  
+Music video: [upa=宇羽](https://x.com/inoupa1215)
+
+dope
 
 ## Doshichigo Samba by namigroove feat. Kasane Teto SV
 
@@ -373,11 +373,12 @@ Music video: None
 
 aieuou
 
-## Rejected Diva by PiniocchioP feat. Hatsune Miku (+Kasane Teto SV)
+## Rejected Diva by PinocchioP
+<iframe width="560" height="315" src="https://www.youtube.com/embed/adE8jVLoLPo?si=GyMR1mXQz90XtGDi" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
-Released:  
-Featured vocalist: 
-Music video: 
+Released: May 15  
+Featured vocalists: Hatsune Miku, Kasane Teto (SV)  
+Music video: PinocchioP, [yumasaito](https://x.com/yumasaito) (background CG)
 
 lots of drama with this one lel
 
@@ -403,13 +404,7 @@ Music video: also by Olivia Meower
 
 lol
 
-## We have got to get out of here! By sato chinamini feat hatsune miku and ui
 
-Released:  
-Featured vocalist: 
-Music video: 
-
-dope
 
 ## Bee's Knees by Karishire
 
@@ -442,7 +437,7 @@ I've been calling it "how I overslept again today" but officially it's called "h
 
 ## Poi by Amala 
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/bNPzF89addE?si=4_Q78-RoWJons4Xm" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<iframe width="560" height="315" src="https://www.youtube.com/embed/bNPzF89addE?si=4_Q78-RoWJons4Xm" title="YouTube video player" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 Released: June 26  
 Featured vocalists: Hatsune Miku, Nurse Robot Type T
@@ -452,7 +447,7 @@ yomitan
 
 ## Q by rotten D
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/OJ0f4-DO5Z8?si=9OLwHcQAjA3Mn-AE" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<iframe width="560" height="315" src="https://www.youtube.com/embed/OJ0f4-DO5Z8?si=9OLwHcQAjA3Mn-AE" title="YouTube video player" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 Released: June 28  
 Featured vocalist: Nurse Robot Type T (UTAU, VOICEVOX, Voisona Talk)  
@@ -461,7 +456,7 @@ Music video: also by rotten D
 i love furries
 
 ## Metagata Nonsense by Sagiza 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/In0odwrqYL0?si=8_VPQxQclOJpdFCR" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<iframe width="560" height="315" src="https://www.youtube.com/embed/In0odwrqYL0?si=8_VPQxQclOJpdFCR" title="YouTube video player" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 Released: June 30  
 Featured vocalist: Tohoku Kiritan (UTAU, VOICEVOX)  
@@ -479,7 +474,7 @@ Music video: [eggtan](https://x.com/eggt4n ), [999lile](https://999lile.carrd.co
 downtown one more roudn
 
 ## Wonder by r-906
-<iframe width="560" height="315" src="https://www.youtube.com/embed/6ObvFPLk8eI?si=fHL266dBO3hmgv_o" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<iframe width="560" height="315" src="https://www.youtube.com/embed/6ObvFPLk8eI?si=fHL266dBO3hmgv_o" title="YouTube video player" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 Released: July 30  
 Featured vocalists: Hatsune Miku (V4X), SEKAI, COKO  
@@ -498,7 +493,7 @@ love love loev
 
 ## The Great Vocal Synth Showdown by Satou no Kanzume
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/23P9G-up2CQ?si=vbkNNEuRuG3z4CdH" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<iframe width="560" height="315" src="https://www.youtube.com/embed/23P9G-up2CQ?si=vbkNNEuRuG3z4CdH" title="YouTube video player" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 Released: August 21  
 Featured vocalists: Utane Uta, Kasane Teto, Momone Mono, Adachi Rei, Yokune Ruko, Namine Ritsu, Sukone Tei, etc.  
@@ -508,7 +503,7 @@ oh my god i lost my damn mind when i saw calogado and mayoi heki
 
 ## Butterfly to the nth power by d.j. xaneiro 
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/69CLnj16lz8?si=cDLh4aBlwCR0REXL" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<iframe width="560" height="315" src="https://www.youtube.com/embed/69CLnj16lz8?si=cDLh4aBlwCR0REXL" title="YouTube video player" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 Released: August 22  
 Featured vocalist: Kasane Teto (SV)   
@@ -517,7 +512,7 @@ Music video: [hiro___016016](https://twitter.com/hiro___016016) (illustration), 
 released earlier but mv now
 
 ## Gununu by Yomitan Akane
-<iframe width="560" height="315" src="https://www.youtube.com/embed/dVLnkroSFAY?si=cW5JDCCt-w3Dvrsl" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<iframe width="560" height="315" src="https://www.youtube.com/embed/dVLnkroSFAY?si=cW5JDCCt-w3Dvrsl" title="YouTube video player" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 Released: August 24  
 Featured vocalist: Kasane Teto (SV)  
@@ -546,11 +541,13 @@ Music video: also by Karishire
 cute
 
 ## WATCHNEW by Yomitan Akane
-Released:  
-Featured vocalist: 
-Music video: 
+<iframe width="560" height="315" src="https://www.youtube.com/embed/JoWEhQTC5jw?si=S05ss6aH-ai55yk7" title="YouTube video player" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
-apparently the character in the mv is not teto
+Released:  
+Featured vocalist: Kasane Teto (SV)  
+Music video: also by Yomitan Akane
+
+apparently the character in the mv is [not teto](https://www.youtube.com/watch?v=JoWEhQTC5jw&lc=Ugx7Nmi8Htk7EdjSKIN4AaABAg)
 
 ## Taker (Taker) by Sasuke Haraguchi
 
@@ -590,6 +587,8 @@ Sorazima Bansi's the same person who did the legendary MV for [one of my favorit
 Released: November 24  
 Featured vocalists: Utane Uta, Aone Taya, Momone Momo, Tsukuyomi-chan (UTAU voicebank)  
 Music video: also by Satou no Kanzume
+
+The translation is really good
 
 ## Songs that weren't released in 2026 but I was obsessed with in 2026
 
