@@ -47,7 +47,7 @@ date: git Last Modified
 * Public transportation
 
 ### Uses
-* **Consoles**: LCD 256GB Steam Deck and Nintendo Switch Lite
+* **Consoles**: LCD 256GB Steam Deck, Nintendo Switch Lite (Black)
 * **Drawing program**: Procreate, rarely Clip Studio Paint (iPad), Krita or MSPaint (laptop)
 * **Earbuds**: Airpods Pro 3
 * **Laptop**: Lenovo IdeaPad Slim 3
@@ -56,7 +56,7 @@ date: git Last Modified
     * **OS**: Windows 11
     * **UTAU**: OpenUTAU, OREMO, vLabeler, setParam
     * **Web browser**: Firefox
-* **Phone**: iPhone 11
+* **Phone**: iPhone 18 Pro
 * **RSS reader**: NetNewsWire
 * **Tablet**: iPad A16 (2025)
     * 1st gen Apple Pencil
