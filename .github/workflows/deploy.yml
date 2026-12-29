@@ -16,13 +16,6 @@ jobs:
 
 
     steps:
-    - name: deploy2nekoweb
-      uses: indiefellas/deploy2nekoweb@main
-      with:
-          nekoweb-api-key: ${{ secrets.NEKOWEB_API_KEY }}
-          nekoweb-domain: 'sinigang.nekoweb.org'
-          nekoweb-username: 'sinigang'
-          directory: 'dist'
     - uses: actions/checkout@v4
     - name: Deploy to neocities
       uses: bcomnes/deploy-to-neocities@v3
