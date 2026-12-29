@@ -141,7 +141,7 @@ Music video: [Torianco](https://twitter.com/torianco3) (illustration), Sasuke Ha
 
 Sasuke Haraguchi has never made a bad song. Ever.
 
-## nice dog by nuyuri feat. Hatsune Miku
+## nice dog by nuyuri
 <iframe width="560" height="315" src="https://www.youtube.com/embed/i_ugFYaSrCQ?si=68U3Cik8YwoJ_FaP" title="YouTube video player" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 Released: February 19  
@@ -238,7 +238,7 @@ Music video: also by avogado6
 
 [Was released on Niconico Douga](https://www.nicovideo.jp/watch/sm46062437) a week prior to the YouTube upload. I've already [covered this song extensively in another post](ongentoro) but for the record. I love this song so much.
 
-## I'm talking to you! by Pinata feat. Kasane Teto
+## I'm talking to you! by Pinata
 <iframe width="560" height="315" src="https://www.youtube.com/embed/V4elF7---KQ?si=mStzvFJzUI0M1xNZ" title="YouTube video player" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 Released: March 20   
@@ -292,7 +292,7 @@ Music video: [blueberry998](https://x.com/blueberry998)
 
 I've never played Rhythm Heaven.
 
-## Aren't you quiet? by Vuvuzela feat. Kasane Teto SV
+## Aren't you quiet? by Vuvuzela
 <iframe width="560" height="315" src="https://www.youtube.com/embed/3y4utPspEj8?si=EPo74rJnPfVy1jvF" title="YouTube video player" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 Released: April 18  
