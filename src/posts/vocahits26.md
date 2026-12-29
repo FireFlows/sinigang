@@ -396,7 +396,7 @@ It's funny! Adachi Rei's mouth being a camera…
 <iframe width="560" height="315" src="https://www.youtube.com/embed/sTjtevBm-7g?si=wipPKe49NIN0lHxk" title="YouTube video player" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 Released: May 31  
-Featured vocalist: Utane Uta
+Featured vocalist: Utane Uta  
 Music video: also by Karishire
 
 I believe I first heard this song when I let it autoplay on the VocaColle app. (I think it was autoplaying new songs; I listened to this close to when it came out.) I was like, "wow, what is this beautiful song blessing my eardrums?"
@@ -518,7 +518,7 @@ When you're exploring the weird tales. I was surprised to see Karishire create a
 ## WATCHNEW by Yomitan Akane
 <iframe width="560" height="315" src="https://www.youtube.com/embed/JoWEhQTC5jw?si=S05ss6aH-ai55yk7" title="YouTube video player" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
-Released:  
+Released: October 9  
 Featured vocalist: Kasane Teto (SV)  
 Music video: also by Yomitan Akane
 
@@ -578,12 +578,14 @@ Music video: also by Yomitan Akane
 
 Yomitan Akane's first song! 
 
-### Gunpey by Satou no Kanzume
+### GUNPEY by Satou no Kanzume
 <iframe width="560" height="315" src="https://www.youtube.com/embed/5QohKvHlZMY?si=LTrISfcnY9NzUZNT" title="YouTube video player" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 Released: December 4, 2024  
 Featured vocalists: Utane Uta, Momone Momo  
 Music video: also by Satou no Kanzume
+
+The first Satou no Kanzume song I listened to. Also, my personal favorite.
 
 ### Con-c-real by Yomitan Akane
 <iframe width="560" height="315" src="https://www.youtube.com/embed/F1KTpY09Ls0?si=WPkPsCP77d4aEmJs" title="YouTube video player" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
@@ -601,12 +603,16 @@ Released: February 25, 2025
 Featured vocalist: flower  
 Music video: also by Tagak
 
+Kangaesugi.
+
 ### Q&A by Pinata
 <iframe width="560" height="315" src="https://www.youtube.com/embed/M40MIxGK3is?si=ZUKDnaSGrnoeodWg" title="YouTube video player" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 Released: December 5, 2025  
 Featured vocalist: Kasane Teto (UTAU)  
 Music video: [Agentanasu](https://twitter.com/agetanasu55)
+
+The rap section is my favorite. I remember using it to test out my own UTAU.
 
 ## End notes
 Thank you for reading. I might do something like this next year as well. Let me know your favorite Vocaloid song of 2026! Or don't. There's no comment section so you can't really do that… you can email me if you'd like! Email! Let's all start emailing each other.
