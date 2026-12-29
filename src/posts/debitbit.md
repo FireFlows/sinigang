@@ -223,7 +223,7 @@ you like those, right? Debit bit</p>
 
 I thought this was interesting, and fit the song well, so I used a bit of a non-standard translation.
 
-[サボる](https://en.wiktionary.org/wiki/%E3%82%B5%E3%83%9C%E3%82%8B') (*saboru*) also can mean to skip work/school entirely.
+[サボる](https://en.wiktionary.org/wiki/%E3%82%B5%E3%83%9C%E3%82%8B) (*saboru*) also can mean to skip work/school entirely.
 
 <p class="npf_color_ross" lang="ja">
 はーい声出してー<br>

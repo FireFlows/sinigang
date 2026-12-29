@@ -228,15 +228,6 @@ The sequel to Daidaidaidaidaikirai, released in 2025:
 
 Both songs are so exciting and fun. The animation is extremely impressive as well. 
 
-## Ongentoro by avogado6
-
-<iframe loading="lazy" width="560" height="315" src="https://www.youtube.com/embed/NQgNP67WSck?si=W-QStCqcquPnAG_8" title="YouTube video player" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-
-Released: March 15  
-Featured vocalists: Calogado (VCV), Mayoi Heki  
-Music video: also by avogado6
-
-[Was released on Niconico Douga](https://www.nicovideo.jp/watch/sm46062437) a week prior to the YouTube upload. I've already [covered this song extensively in another post](ongentoro) but for the record. I love this song so much.
 
 ## I'm talking to you! by Pinata
 <iframe width="560" height="315" src="https://www.youtube.com/embed/V4elF7---KQ?si=mStzvFJzUI0M1xNZ" title="YouTube video player" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
@@ -246,6 +237,15 @@ Featured vocalist: Kasane Teto (UTAU)
 Music video: [tamego](https://x.com/tamego7642)
 
 Adorable music video. Catchy.
+
+## Ongentoro by avogado6
+<iframe loading="lazy" width="560" height="315" src="https://www.youtube.com/embed/NQgNP67WSck?si=W-QStCqcquPnAG_8" title="YouTube video player" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+Released: March 15  
+Featured vocalists: Calogado (VCV), Mayoi Heki  
+Music video: also by avogado6
+
+[Was released on Niconico Douga](https://www.nicovideo.jp/watch/sm46062437) a week prior to the YouTube upload. I've already [covered this song extensively in another post](ongentoro) but for the record. I love this song so much.
 
 ## Build to Scrap by Yomitan Akane 
 <iframe width="560" height="315" src="https://www.youtube.com/embed/rXBqYHwNu0Y?si=ur1wHqsaKV9jsgmw" title="YouTube video player" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
@@ -522,7 +522,7 @@ Released: October 9
 Featured vocalist: Kasane Teto (SV)  
 Music video: also by Yomitan Akane
 
-apparently the character in the music video is [not teto](https://www.youtube.com/watch?v=JoWEhQTC5jw&lc=Ugx7Nmi8Htk7EdjSKIN4AaABAg)
+Apparently, the character in the music video is [not Teto](https://www.youtube.com/watch?v=JoWEhQTC5jw&lc=Ugx7Nmi8Htk7EdjSKIN4AaABAg)!?
 
 ## Old Maid by Satou no Kanzume
 <iframe width="560" height="315" src="https://www.youtube.com/embed/qb2PKXHELoM?si=F0l3LHb_eMKFIBrB" title="YouTube video player" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
@@ -565,7 +565,7 @@ Released: November 24
 Featured vocalists: Utane Uta, Aone Taya, Momone Momo, Tsukuyomi-chan (UTAU voicebank)  
 Music video: also by Satou no Kanzume
 
-The translation is really good
+Basically the only song I listened to during the anonymous song event. The music video and even translation are impeccable. Such awesome.
 
 ## Songs that weren't released in 2026 but I was obsessed with in 2026
 

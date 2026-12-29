@@ -19,6 +19,7 @@ My favorite HTML tag is the anchor tag, so here are a bunch of anchor tags, all 
 * [Styling external links, yea or nay?](https://mina86.com/2026/styling-external-links/)
 * [This is a web page](https://justinjackson.ca/words.html)
 * [Website Carbon](https://www.websitecarbon.com/)
+* [Why did I make by blog uglier?](https://www.alexmolas.com/2023/07/13/ugly-blog.html) (by Alex Molas)
 
 ### Sites I like
 

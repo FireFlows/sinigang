@@ -57,7 +57,7 @@ date: git Last Modified
     * **UTAU**: OpenUTAU, OREMO, vLabeler, setParam
     * **Web browser**: Firefox
 * **Phone**: iPhone 18 Pro
-* **RSS reader**: NetNewsWire
+* **RSS reader**: NetNewsWire, Fluent Reader
 * **Tablet**: iPad A16 (2025)
     * 1st gen Apple Pencil
 * **Word processor**: Ellipsus
