@@ -111,7 +111,6 @@
 	<item>
 	<pubDate>Wed, 16 Dec 2026 07:00:00 -0500</pubDate>
 	<title>December 16, 2026 </title>
-	<link>https://sinigang.neocities.org</link>
 	<description>
 	&lt;li> removed tag pagination because it did not work as intended and i got frustrated (rip) maybe you'll come back someday but for now please use ctrl+f
 	&lt;li> internal css edits
@@ -130,7 +129,6 @@
 	<item>
 	<pubDate>Sun, 13 Dec 2026 08:00:00 -0500</pubDate>
 	<title>December 13, 2026</title>
-	<link>https://sinigang.neocities.org</link>
 	<description>
 	fanlisting; css corrections; fixed error in /debitbit; made it so /index displays the month, day, and year in full. miscellaneous. tried to deploy to github pages but it failed. i would really like a mirror of my site at some point tho. neocities can be weird
 	</description>
@@ -138,7 +136,6 @@
 	<item>
 	<pubDate>Sat, 12 Dec 2026 04:00:00 -0500</pubDate>
 	<title>December 12, 2026</title>
-	<link>https://sinigang.neocities.org</link>
 	<description>
 	&lt;li> removed local time from sidebar and added it to /index instead
 	&lt;li> removed light/dark mode toggle; now switches automatically based on your preference. this is because I somehow broke the toggle (oops!) but it's OK cuz it was kinda uggo anyway. Lol
@@ -153,7 +150,6 @@
 	<item>
 	<pubDate>Fri, 11 Dec 2026 10:00:00 -0500</pubDate>
 	<title>December 11, 2026</title>
-	<link>https://sinigang.neocities.org</link>
 	<description>
 	&lt;p> I've updated a ton of stuff. This isn't all of it because I forget things pretty easily, but:
 	&lt;li> slight revamp of /index
@@ -173,7 +169,6 @@
 	<item>
 	<pubDate>Thu, 10 Dec 2026 12:00:00 -0500</pubDate>
 	<title>December 10, 2026</title>
-	<link>https://sinigang.neocities.org</link>
 	<description>
 	&lt;li> added webring &lt;/li>
 	&lt;li>boosted contrast on green and blue test &lt;/li>
@@ -183,7 +178,7 @@
 
 	<item>
 	<pubDate>Wed, 09 Dec 2026 12:00:00 -0500</pubDate>
-	<title> December 9, 2026</title>
+	<title>December 9, 2026</title>
 	<description>
 	&lt;li> new section in /posts/debitbit&lt;/li>
 	&lt;li>bolded posts in /posts &lt;/li>
@@ -196,7 +191,6 @@
 	<item>
 	<pubDate>Tue, 08 Dec 2026 12:00:00 -0500</pubDate>
 	<title>December 8, 2026</title>
-	<link>https://sinigang.neocities.org</link>
 	<description>
 	&lt;li>New post: /posts/disability, about my autism and ADHD &lt;/li>
 	&lt;li>Changed the dates of /posts/ongentoro and /posts/debitbit to match when they were posted to Tumblr and ! new section added to both ! &lt;/li>
@@ -211,7 +205,6 @@
 	<item>
 	<pubDate>Mon, 07 Dec 2026 12:00:00 -0500</pubDate>
 	<title> December 7, 2026</title>
-	<link>https://sinigang.neocities.org</link>
 	<description>
 	&lt;p> A while ago, I had links to a bunch of UTAU websites I liked, but I removed them for some reason. I added them back though. This is the power of having your whole website code on GitHub. 
 	
@@ -231,9 +224,8 @@
 	</item>
 
 	<item> 
-	<pubDate> Sun, 06 Dec 26 12:00:00 -0500</pubDate>
-	<title> December 6, 2026 </title>
-	<link>https://sinigang.neocities.org</link>
+	<pubDate>Sun, 06 Dec 26 12:00:00 -0500</pubDate>
+	<title>December 6, 2026 </title>
 	<description>
 	Improved posts page and added bookmarks. CSS adjustments. RSS feed now at bottom of footer. Wording. Deleted my webring (of which I was the only member) in an attempt to reduce the Javascript on my website.
 	</description>
@@ -241,9 +233,8 @@
 
 
 	<item>
-		<pubDate> Sat, 05 Dec 26 12:00:00 -0500</pubDate>
+		<pubDate>Sat, 05 Dec 26 12:00:00 -0500</pubDate>
 		<title>December 5, 2026</title>
-		<link>https://sinigang.neocities.org</link>
 		<description>
 		&lt;p> Happy Saturday. I fixed some things with posts/debitbit and posts/ongentoro. Stylized block quotes (among other things). Added a few new links. /calogado now has a gallery instead of just me haphazardly putting images on there. DebitBit page had a lot of internal adjustments so I should be able to edit it easier now. Changed font
 
@@ -259,7 +250,6 @@
 	<item> 
 		<pubDate>Fri, 04 Dec 26 12:00:00 -0500</pubDate>
 		<title>December 4, 2026</title>
-		<link>https://sinigang.neocities.org</link>
 		<description>
 		&lt;p> The links stand out more! Not sure if this is ugly or not though LOL. In bookmarks#misc, I put the numbered links at the beginning instead of at the bottom. I added some words and removed some to my &lt;a href="100q.html">100 webmaster questions&lt;/a> page. Various misc layout adjustments. Described more in depth what my website uses Javascript for. Updated Art Fight retrospective post. Updated Accessibility post.
 		</description>
@@ -267,7 +257,6 @@
 	<item>
 		<pubDate>Thu, 03 Dec 2026 12:00:00 -0500</pubDate>
 		<title>December 3, 2026</title>
-		<link>https://sinigang.neocities.org/</link>
 	    <guid isPermaLink="false">985b8ae4-d6ae-4f33-bab9-8a17e4318820</guid>
 		<description>
 		&lt;p>Merry Christmas! Well, no. Merry Early Christmas. The Holiday Spirit has already infected me!! In the Philippines, apparently, Christmas season starts during September. How exciting. I'm Filipino-AMERICAN and have lived in AMERICA my whole life but I guess you could say I've been spiritually celebrating since September. Say that three times fast.
