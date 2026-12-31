@@ -6,7 +6,8 @@ date: git Last Modified
 ## About the Webmaster
 * 19 years old (April 30th, 2007)
 * they/them (as in "gender unknown")
-* from USA, North Carolina
+* from USA, North Carolina (current time: **<span id="local-time-main"></span>**)
+  * <span id="local-time-extra"></span> 
 * [autistic ADHDer](/posts/disability)
 * mixed Filipino/white
 * speaks English, <span lang="ja">少し日本語</span>, <span lang="zh">和一点中文</span> 
@@ -146,3 +147,59 @@ It's a popular Filipino soup. It's pretty sour. A lot of people tend to name the
 * Vocaloid's first letter is capitalized; plural form is Vocaloids.
 
 If I violated any of these rules it was a MISTAKE so please tell me so I can correct it
+
+<script>
+// Thank you to https://squirrelz.xyz/ for letting me steal.
+// Basically, all I did was change the timezones.
+function getTime() {
+    const now = new Date();
+
+    const laFormatter = new Intl.DateTimeFormat('en-US', {
+        timeZone: 'America/New_York',
+        month: "long",
+        day: "numeric",
+        year: "numeric",
+        hour: 'numeric',
+        minute: '2-digit',
+        hour12: true,
+        timeZoneName: 'short'
+    });
+
+    const parts = laFormatter.formatToParts(now);
+
+    let timeStr = "";
+    let tzName = "";
+
+    for (const p of parts) {
+        if (p.type !== "timeZoneName") {
+            timeStr += p.value;
+        } else {
+            tzName = p.value;
+        }
+    }
+
+    const laTime = new Date(now.toLocaleString("en-US", { timeZone: "America/New_York" }));
+    const localTime = new Date();
+
+    const diffMs = laTime - localTime;
+    const diffHours = diffMs / (1000 * 60 * 60);
+
+    let diffText = " ";
+
+    if (Math.abs(diffHours) < 0.1) {
+        diffText = "…we share a timezone!";
+    } else {
+        const rounded = Math.round(diffHours);
+        if (rounded > 0) {
+            diffText = `…${rounded}h ahead of you`;
+        } else {
+            diffText = `…${Math.abs(rounded)}h behind you`;
+        }
+    }
+
+    document.getElementById("local-time-main").textContent = `${timeStr} ${tzName}`;
+    document.getElementById("local-time-extra").innerHTML = diffText;
+}
+getTime();
+setInterval(getTime, 20000);
+</script>

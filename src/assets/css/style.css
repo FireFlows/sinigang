@@ -124,7 +124,7 @@ h1 {
 h2 {
     width: fit-content;
     border-bottom: 4px solid var(--accent);
-    padding-bottom: 4px;
+    padding-bottom: 2px;
 }
 details {
     border: 2px solid var(--main);

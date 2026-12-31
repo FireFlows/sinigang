@@ -17,10 +17,6 @@ ellipsis code alt + 0133 …
 * make every link list into a description list
 * squoosh images
 * finish calogado zone
-* favorite things you own
-    * yomitan akane cd
-    * adachi rei plushie 
-    * calogado standee IF I HAD ONE
 * buy custom domain sinigang.net ?
 * get custom domain utau.sinigang.net ?
 * # header links
@@ -31,7 +27,8 @@ ellipsis code alt + 0133 …
 * post: how to spot ai fanfiction
 * post: a different kind of accessibility (making webdev accessible for everyone)
 * post: about quitting spotify + stress with last.fn
-* post: new phone!
+* post: new phone, who dis?
+* post: how you did your footer!
 * post: idk something positive
 * post: conventions! talk about the conventions you went and the one you're going to
     * side tangent about consumerism lowkey

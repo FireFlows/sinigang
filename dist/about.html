@@ -40,7 +40,11 @@
 <ul>
 <li>19 years old (April 30th, 2007)</li>
 <li>they/them (as in &quot;gender unknown&quot;)</li>
-<li>from USA, North Carolina</li>
+<li>from USA, North Carolina (current time: <strong><span id="local-time-main"></span></strong>)
+<ul>
+<li><span id="local-time-extra"></span></li>
+</ul>
+</li>
 <li><a href="/posts/disability">autistic ADHDer</a></li>
 <li>mixed Filipino/white</li>
 <li>speaks English, <span lang="ja">少し日本語</span>, <span lang="zh">和一点中文</span></li>
@@ -191,13 +195,67 @@
 <li>Vocaloid's first letter is capitalized; plural form is Vocaloids.</li>
 </ul>
 <p>If I violated any of these rules it was a MISTAKE so please tell me so I can correct it</p>
+<script>
+// Thank you to https://squirrelz.xyz/ for letting me steal.
+// Basically, all I did was change the timezones.
+function getTime() {
+    const now = new Date();
 
+    const laFormatter = new Intl.DateTimeFormat('en-US', {
+        timeZone: 'America/New_York',
+        month: "long",
+        day: "numeric",
+        year: "numeric",
+        hour: 'numeric',
+        minute: '2-digit',
+        hour12: true,
+        timeZoneName: 'short'
+    });
+
+    const parts = laFormatter.formatToParts(now);
+
+    let timeStr = "";
+    let tzName = "";
+
+    for (const p of parts) {
+        if (p.type !== "timeZoneName") {
+            timeStr += p.value;
+        } else {
+            tzName = p.value;
+        }
+    }
+
+    const laTime = new Date(now.toLocaleString("en-US", { timeZone: "America/New_York" }));
+    const localTime = new Date();
+
+    const diffMs = laTime - localTime;
+    const diffHours = diffMs / (1000 * 60 * 60);
+
+    let diffText = " ";
+
+    if (Math.abs(diffHours) < 0.1) {
+        diffText = "…we share a timezone!";
+    } else {
+        const rounded = Math.round(diffHours);
+        if (rounded > 0) {
+            diffText = `…${rounded}h ahead of you`;
+        } else {
+            diffText = `…${Math.abs(rounded)}h behind you`;
+        }
+    }
+
+    document.getElementById("local-time-main").textContent = `${timeStr} ${tzName}`;
+    document.getElementById("local-time-extra").innerHTML = diffText;
+}
+getTime();
+setInterval(getTime, 20000);
+</script>
 
 	</main>
 	<footer>
 		<p>by <strong>Fire</strong> 2020 - ∞ | <a href="#">Top</a> | <a href="https://github.com/FireFlows/sinigang">GitHub repo</a> | <a href="/feed.xml">RSS</a> | <a href="/sitemap">Sitemap</a>
-		<br>Page last updated: Dec 28, 2026, 6:37 PM EST<br>
-		Site last updated: Dec 29, 2026, 2:05 AM EST </p>
+		<br>Page last updated: Dec 29, 2026, 2:17 AM EST<br>
+		Site last updated: Dec 30, 2026, 9:05 PM EST </p>
 	</footer>
 </body>
 </html>

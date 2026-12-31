@@ -6,25 +6,18 @@ date: git Last Modified
 
 ## Welcome
 
-Hello! <span aria-hidden="true">(づ ◕‿◕ )づ **♡**</span> My name is **Fire** and I like websites so much that I decided to create my own!
+Hello! <span aria-hidden="true">(づ ◕‿◕ )づ **♡**</span> My name is **Fire** and I like websites so much that I decided to create my own! Read more about me in [/about](/about) or find out what I'm doing [/now](/now)!
 
 ### Website features
 * responsive and [accessible](posts/accessibility)
 * [completely AI-free](posts/ai)
 * has *some* swearing and suggestive themes, but nothing beyond a teen ESRB rating
 * uses Javascript for:
-  * local time display (below)
+  * local time display (in about)
   * some [webrings](stuff)
   * guestbook 
   * status.cafe (below)
   * choosing a random song from my Vocaloid playlist (below)
-
-### Quick about me
-* 19 / they / USA
-* my current time: **<span id="local-time-main"></span>**
-  * <span id="local-time-extra"></span> <noscript> [see on time.is](https://time.is/ET); enable Javascript for automatic updates </noscript>
-
-read more about me in [/about](/about) or find out what I'm doing [/now](/now)!
 
 ## Latest posts
 
