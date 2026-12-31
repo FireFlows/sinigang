@@ -24,7 +24,7 @@ The one on the left reminds me a lot of Nurse Robot Type T. It's one of those, l
 
 <img style="max-width:40%"  src="/assets/img/desk.jpg" alt="Desk">
 
-I use this every day. I love sitting on the floor. I used to sleep on the floor a lot but I don't do that anymore and I sleep on my actual bed now.
+I use this every day. I love sitting on the floor. I used to sleep on the floor a lot but I don't do that anymore and I sleep on my actual bed now. This is the least expensive item here. I think it was less than $20 including shipping. Life changing though.
 
 ## Yomitan Akane's second album "Where am I?"
 
