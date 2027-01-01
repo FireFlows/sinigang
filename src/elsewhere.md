@@ -15,5 +15,3 @@ date: git Last Modified
 I prefer communication through email (since I get notifications for it). Tumblr is also fine, but I do not get notifications for messages. If you need to contact me, but can't do it through any of the above methods, you can use [my guestbook](guestbook). 
 
 If you can't use my guestbook or any of the above methods, then please write a message for me in a bottle and throw it into the closest ocean. I'm sure it'll find its way to me.
-
-You can contact me for any reason: if you have an issue with my website, if you want to discuss my posts, or if you just want to say hi.

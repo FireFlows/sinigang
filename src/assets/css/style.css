@@ -177,6 +177,10 @@ blockquote {
     width: fit-content;
     max-width:75%;
 }
+strong,
+b {
+    color: var(--accent);
+}
 a {
     color: var(--accent);
     text-decoration: var(--accent) underline 2px;
@@ -197,10 +201,6 @@ a {
 }
 ::marker {
     color: var(--accent);
-}
-strong,
-b {
-    color: var(--accent)
 }
 sup {
     line-height: 1;

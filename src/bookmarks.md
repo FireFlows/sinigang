@@ -98,35 +98,10 @@ My favorite HTML tag is the anchor tag, so here are a bunch of anchor tags, all 
 <a href="https://yatagarasu.nekoweb.org/">Yataragasu</a>
 : Lovely little website. I feel calm and at peace when looking through here.
 
-#### UTAU sites I like
-
-[avogado6's Temporary Warehouse](https://avogado6.wixsite.com/calogado) (in Japanese)
-: Calogado, Mayoi Heki ~~and Caloon but that one's private~~.
-
-<a href="https://piku.page/@eiri7hamono/home">Hakomonnoji</a> (in Japanese)
-: Imibe Kodzuka, Motu, Tiyo, Kappa
-
-<a href="https://kasaneteto.jp/utau">Kasane Teto</a> (in Japanese)
-: All Kasane Teto voicebanks
-
-<a href="https://krnr.top/">Kuranari Private Hospital</a> (in Japanese)
-: Nurse Robot Type T, Dr. Dareka, Inchou-san, etc.
-
-<a href="https://kurukuru2suuzi.wixsite.com/kuzutokaze">KUZUTOKAZE</a> (has an English version but it's machine translated)
-: Gekiyaku, Kazehiki, Kuzuda Yone, Kuzuda Rou, Namae Shirezu, Nedjem, Choubi Chii
-
-[Mechanical Girl](https://mechanicalgirl.jp) (in Japanese)
-: Adachi Rei, Tsukumo Shion
-
-<a href="https://satoishiyuka.wixsite.com/satoishi">Satoishi Yuka</a> (in Japanese)
-: All Satoishi Yuka voicebanks
-
-<a href="https://utaneuta.utau-synth.com/index.html">Utane Uta's website</a> (in Japanese)
-: Note that this is only for the character Utane Uta; you need to install UTAU (2008) for her voicebank.
-
 ### Resources
 * [32-bit cafe](https://32bit.cafe/)
 * [HTML for people](https://htmlforpeople.com)
+* [How to make a website (for dummies)](https://petrapixel.neocities.org/coding/how-to-make-a-website)
 * [Josh W. Comeau's website](https://www.joshwcomeau.com/)
 * [Loveberry](https://loveberry.nekoweb.org/)
 * [MDN Web Docs](https://developer.mozilla.org/)

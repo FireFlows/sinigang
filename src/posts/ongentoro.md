@@ -69,8 +69,8 @@ I have nowhere else good to mention this. I think it's funny that Calogado's in 
 
 YouTube and probably NND set like, automatic thumbnails but I wouldn't be surprised if this was intentional.
 
-![Calogado in the NicoNico Douga thumbnail](/assets/img/ongentoro/nndsamune.jpg)
-![Heki in the YouTube thumbnail](/assets/img/ongentoro/ytsamune.jpg)
+![Calogado in the NicoNico Douga thumbnail](/assets/img/posts/ongentoro/nndsamune.jpg)
+![Heki in the YouTube thumbnail](/assets/img/posts/ongentoro/ytsamune.jpg)
 
 ## Video and Lyrics
 
@@ -138,7 +138,7 @@ Since there are a lot of sounds to record, reclists are broken up into lines. Ku
 I'll make it by following the recipe
 </blockquote>
 
-![Calogado dressed as a chef, holding a pot with the word wav on it](/assets/img/ongentoro/calochef.jpg)
+![Calogado dressed as a chef, holding a pot with the word wav on it](/assets/img/posts/ongentoro/calochef.jpg)
 
 Calogado dresses like a chef when they say this, whipping up a serving of .wav files. WAV files are one of the "ingredients" to create an UTAU; you can't have an UTAU without audio. 
 
@@ -209,7 +209,7 @@ Come and perform an exorcism, Onmyouji!
 
 An onmyouji exorcises youkai (and also does other stuff), and Calogado is of course an Ongentoro youkai. (The sea witch and an Ongentoro youkai?! Can Heki catch a break?) This reading will be elaborated on in a second.
 
-![Heki dressed like an onmyouji.](/assets/img/ongentoro/hekionmyouji.jpg)
+![Heki dressed like an onmyouji.](/assets/img/posts/ongentoro/hekionmyouji.jpg)
 
 Heki even dresses like an onmyouji when he says this. Aww, how cute.
 
@@ -395,7 +395,7 @@ It's probably just in English, but the word "plundered" sort of connects with Th
 
 Below, I put a screenshot of Heki's verse (official files from [the Ongentoro folder](https://avogado6.wixsite.com/calogado/music)) where you can see the note is ど (*do*) and not と (*to*). I am not crazy.
 
-![OpenUTAU shows that Heki is specifically saying "dorare" here.](/assets/img/ongentoro/dorare.jpg)
+![OpenUTAU shows that Heki is specifically saying "dorare" here.](/assets/img/posts/ongentoro/dorare.jpg)
 
 <blockquote class="npf_color_rachel">
 3の機材 8のソフトに囲まれて<br>
@@ -463,7 +463,7 @@ Stay up and chant the spell</blockquote>
 
 <span class="npf_color_ross">録音リスト</span> <a href="https://en.wikipedia.org/wiki/Furigana#Other_effects">means "reclist," but it's pronounced like "spell"</a> (呪文, <i>jumon</i>) here. Normally, this would be pronounced <i>rokuon risuto</i>. Reclists are kind of written like incantations or spells; avogado6 uses a reclist a bit later into the song, so you'll see what I mean there.
 
-![Calogado with a heart ahoge. Heki looks at them, a little disturbed.](/assets/img/ongentoro/stayup.jpg)
+![Calogado with a heart ahoge. Heki looks at them, a little disturbed.](/assets/img/posts/ongentoro/stayup.jpg)
 
 Instead of its typical ア (*a*) for *a*vogado6, Calogado's ahoge is kinda shaped like a heart here. They're really happy! 
 
@@ -485,7 +485,7 @@ UTAU synthesis programs do not automatically know where one note starts and the 
 
 Every configuration is put on a separate line in the oto.ini, like this:
 
-![An example oto.ini configuration.](/assets/img/ongentoro/otoini.jpg)
+![An example oto.ini configuration.](/assets/img/posts/ongentoro/otoini.jpg)
 
 Each line is showing the .wav file name (first), the alias (second), and the parameters (third).
 
@@ -502,7 +502,7 @@ Text on Calogado's cape: <span style="color:var(--bq);">\*Performance may differ
 
 Calogado's wearing a cape, but they aren't the prince… once more, this is probably fine; Heki wears a witch outfit despite not being the sea witch.
 
-![Calogado dressed as a prince.](/assets/img/ongentoro/caloprince.jpg)
+![Calogado dressed as a prince.](/assets/img/posts/ongentoro/caloprince.jpg)
 
 <p class="npf_color_ross">
 は～い！<br>
@@ -536,7 +536,7 @@ Okay.</p>
 <p><span class="npf_color_ross">_おおんあおいおあ</span><br><span class="npf_color_rachel">_おおんあおいおあ</span></p>
 <p><i>_oonaoioa</i><br><br>
 
-![Calogado and Heki start recording](/assets/img/ongentoro/aaniauai.jpg)
+![Calogado and Heki start recording](/assets/img/posts/ongentoro/aaniauai.jpg)
 
 The writing at the bottom of the video says <span style="color:var(--bq);">\*using Kurosu's 8 morae list method</span> (※くろ州式８モーラリストを使用, *kuroshuu shiki hachi moora risuto o shiyou*). This is the reclist I was talking about earlier.
 
@@ -544,7 +544,7 @@ There's no need to translate this part; or, more, the romanization is the transl
 
 In the background is OREMO, the previously-mentioned UTAU recording software that avogado6 likes to use. Here's what the actual OREMO program looks like:
 
-![A screenshot of the OREMO program.](/assets/img/ongentoro/oremo.png)
+![A screenshot of the OREMO program.](/assets/img/posts/ongentoro/oremo.png)
 
 It's pretty similar to the video.
 
@@ -569,7 +569,7 @@ e</i></p>
 <p class="npf_color_rachel">
 What!?</p>
 
-![Calogado and Heki "finish recording"](/assets/img/ongentoro/rokuonkansei.jpg)
+![Calogado and Heki "finish recording"](/assets/img/posts/ongentoro/rokuonkansei.jpg)
 
 The writing at the bottom of the video is hard to read but (probably) says <span style="color:var(--bq);">\*If you want to implement [special phonemes](https://vocadb.net/T/9346/additional-voice-material), [multiple pitches](https://vocadb.net/T/3170/utau-multipitch), [appends](https://vocadb.net/T/24/append-voicebank), etc., recording could theoretically go on forever</span> (※特殊音素や多音階、表情音源を実装したい場合、収録が無限に増える可能性がある, *tokushu onso ya taonkai, hyoujou ongen o jissou shitai baai, shuuroku ga mugen ni fueru kanousei ga aru*).
 
@@ -600,7 +600,7 @@ Little Mermaid, please be tricked by me!<br>
 In 8 morae and around 200 lines,<br>
 I'll make it by following the recipe</p>
 
-![Calogado dressed as a butler, holding a plate of oto.ini.](/assets/img/ongentoro/calobutler.jpg)
+![Calogado dressed as a butler, holding a plate of oto.ini.](/assets/img/posts/ongentoro/calobutler.jpg)
 
 This time, Calogado dresses like a butler, serving you a plate of oto.ini. Luckily I've already explained what an oto.ini is, so you can get this one!
 
@@ -627,7 +627,7 @@ Rest in peace, Ongentoro!</p>
 
 <span class="npf_color_rachel">Rest in peace, Ongentoro!</span> is kind of an Americanization here because <a href="https://en.wiktionary.org/wiki/%E6%88%90%E4%BB%8F#Noun">成仏 is "gaining enlightenment"</a> like attaining nirvana and becoming a Buddha. However, in my defense, it also has a general meaning of <a href="https://jisho.org/word/%E6%88%90%E4%BB%8F">"dying peacefully"</a> i.e. resting in peace.</p>
 
-![Heki throws salt from a bag.](/assets/img/ongentoro/hekisalt.jpg)
+![Heki throws salt from a bag.](/assets/img/posts/ongentoro/hekisalt.jpg)
 
 After telling Calogado to rest in peace, Heki throws salt at them. The bag is labeled 食用塩ミネラル (*shokuyou shio mineraru*)—"edible salt mineral." Salt famously wards off evil spirits.
 
@@ -660,7 +660,7 @@ You're ripping them out!</blockquote>
 
 Once again, *torare* is pronounced like *dorare*.
 
-![Calogado holds a .wav file in their hands. Their ahoge turns into a heart (again). Heki prints a .wav file from his mouth.](/assets/img/ongentoro/wav%20file%20get.jpg)
+![Calogado holds a .wav file in their hands. Their ahoge turns into a heart (again). Heki prints a .wav file from his mouth.](/assets/img/posts/ongentoro/wav%20file%20get.jpg)
 
 Calogado's ahoge also becomes a heart again! OMG… this is too fucking cute. I love how Heki's printing out .wav files from his mouth.
 
@@ -696,7 +696,7 @@ After recording and otoing a voicebank, you might want to check for issues, make
 
 エンジン (*enjin*) means "engine," but here it refers to [different kinds of resamplers](https://w.atwiki.jp/utaou/pages/65.html). I know this because when I look up "エンジン UTAU" I get links to different kinds of resamplers. Also, resamplers show up in the video when Calogado's talking about this.
 
-![Calogado is surrounded by multiple resamplers.](/assets/img/ongentoro/caloengine.jpg)
+![Calogado is surrounded by multiple resamplers.](/assets/img/posts/ongentoro/caloengine.jpg)
 
 <p class="npf_color_ross">
 なら我々のUTAUフォルダにようこそ！<br>
@@ -751,7 +751,7 @@ shinu made issho da ne!</i></p>
 <p class="npf_color_ross">
 You'll be with me until you die!</p>
 
-![Calogado raises their hands and smiles while Heki cries.](/assets/img/ongentoro/shinumade.jpg)
+![Calogado raises their hands and smiles while Heki cries.](/assets/img/posts/ongentoro/shinumade.jpg)
 
 Looks like it would be read "until my PC breaks" (*PC ga kowareru made*) but is actually read "until you die." (*shinu made*)
 
@@ -872,8 +872,8 @@ The song, along with all of its assets (ustx, MV, stem, etc.), are available for
 
 There's two subfolders in Calogado's folder called "good boy hand 1" and "good boy hand 2." (いいこいいこハンド, *iiko iiko hando*)
 
-![Calogado's hand pets Heki.](/assets/img/ongentoro/iiko1.jpg)
-![Ditto, with Calogado's fingers spread out.](/assets/img/ongentoro/iiko2.jpg)
+![Calogado's hand pets Heki.](/assets/img/posts/ongentoro/iiko1.jpg)
+![Ditto, with Calogado's fingers spread out.](/assets/img/posts/ongentoro/iiko2.jpg)
 
 Yes, Calogado's petting Heki. I didn't move the hands; this is their default position. Petting Mayoi Heki. 
 
@@ -881,7 +881,7 @@ Yes, Calogado's petting Heki. I didn't move the hands; this is their default pos
 
 There's a subfolder in Calogado's folder that shows a scrapped drawing. The folder's called 没 (*botsu*), meaning rejected (manuscript, etc.).
 
-![Calogado's hand is held out, and they're smiling.](/assets/img/ongentoro/botsu.jpg)
+![Calogado's hand is held out, and they're smiling.](/assets/img/posts/ongentoro/botsu.jpg)
 
 I find this expression absolutely adorable, like Calogado's trying to get a high-five that never comes. What *actually* ended up in the MV looks quite similar to this. 
 

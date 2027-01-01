@@ -6,7 +6,7 @@ date: git Last Modified
 ---
 ## <ruby>花火<rt>はなび</rt></ruby>シロ / Hanabi Shiro</h2> 
 
-<img alt ="A reference image of my UTAU, Hanabi Shiro." src="/assets/img/shiroref.png">
+<img alt ="A reference image of my UTAU, Hanabi Shiro." src="/assets/img/utau/shiroref.png">
 
 ### Character Information
 * Birthday: March 14th
@@ -29,7 +29,7 @@ Please read and accept the <a href="tou.html">Terms of Use</a> before downloadin
 
 ### JA VCV
 
-<img class="side"  alt="Shiro's portrait for their VCV." src="/assets/img/vcv.png" >
+<img class="side"  alt="Shiro's portrait for their VCV." src="/assets/img/utau/vcv.jpg" >
 
 * Monopitch (F#3)
 * Recommended resampler: wn4u

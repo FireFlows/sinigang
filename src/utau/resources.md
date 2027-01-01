@@ -48,6 +48,7 @@ Links that work on your browser are marked with (browser). I've also **bolded** 
 
 ### Distribution
 * [Browsing Neocities by tag UTAU](https://neocities.org/browse?sort_by=last_updated&tag=utau)
+* [UTAUdb](https://utaudb.cc/search.php)
 * [UTAU Fandom Wiki](https://utau.fandom.com/wiki/UTAU_wiki)
 * [UTAU Wiki 2.0](http://utau.wikidot.com/)
 * [UTAU Wiki 3.0](https://utau.wiki/wiki/Main_Page)
@@ -57,3 +58,29 @@ Links that work on your browser are marked with (browser). I've also **bolded** 
 ### Discussion
 * [r/utau](https://www.reddit.com/r/utau/)
 * [UtaForum](https://utau.forum)
+
+### UTAU sites I like
+
+[avogado6's Temporary Warehouse](https://avogado6.wixsite.com/calogado) (in Japanese)
+: Calogado, Mayoi Heki ~~and Caloon but that one's private~~.
+
+<a href="https://piku.page/@eiri7hamono/home">Hakomonnoji</a> (in Japanese)
+: Imibe Kodzuka, Motu, Tiyo, Kappa
+
+<a href="https://kasaneteto.jp/utau">Kasane Teto</a> (in Japanese)
+: All Kasane Teto voicebanks
+
+<a href="https://krnr.top/">Kuranari Private Hospital</a> (in Japanese)
+: Nurse Robot Type T, Dr. Dareka, Inchou-san, etc.
+
+<a href="https://kurukuru2suuzi.wixsite.com/kuzutokaze">KUZUTOKAZE</a> (has an English version but it's machine translated)
+: Gekiyaku, Kazehiki, Kuzuda Yone, Kuzuda Rou, Namae Shirezu, Nedjem, Choubi Chii
+
+[Mechanical Girl](https://mechanicalgirl.jp) (in Japanese)
+: Adachi Rei, Tsukumo Shion
+
+<a href="https://satoishiyuka.wixsite.com/satoishi">Satoishi Yuka</a> (in Japanese)
+: All Satoishi Yuka voicebanks
+
+<a href="https://utaneuta.utau-synth.com/index.html">Utane Uta's website</a> (in Japanese)
+: Note that this is only for the character Utane Uta; you need to install UTAU (2008) for her voicebank.

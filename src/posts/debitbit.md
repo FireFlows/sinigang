@@ -76,7 +76,7 @@ The font in DebitBit is kind of strange, and it makes 歯 look like the [archaic
 
 Both are pronounced the same and mean the same thing (tooth). 齒 is still used in Chinese (both traditional and simplified; simplification is different in Japan and China).
 
-![Calogado inspects your mouth with the old teeth kanji visible in the background](/assets/img/debitbit/caloteeth.jpg)
+![Calogado inspects your mouth with the old teeth kanji visible in the background](/assets/img/posts/debitbit/caloteeth.jpg)
 
 This song is about bad habits/addictions. More specifically, it's about how they break down your body and mental state to the point of no return. Calogado's simultaneously your nurse and a representation of your addictions/bad habits taking control of your life.
 
@@ -88,7 +88,7 @@ Money is used as a metaphor for your health. So a "debit," here, is something th
 
 While the song has a sickness/illness theme, you aren't actually (that) sick. [As one commenter says](https://www.youtube.com/watch?v=7O9PFfabVkk&lc=UgwkLz_YSzbgFtz7yaN4AaABAg):
 
-![YouTube comment in Japanese](/assets/img/debitbit/comment1.jpg)
+![YouTube comment in Japanese](/assets/img/posts/debitbit/comment1.jpg)
 
 > <span lang="ja">ずっと病院のベッドにいる主人公に咳以外の病気要素？が見つからないのが、「些細なことで休む権利がほしい(または些細なことをおおごとにする)」みたいな感じがあって、個人的にはとても面白いなと感じた。</span>
 
@@ -110,7 +110,7 @@ You can't gaze at your pitiful reality, eh?</p>
 
 <p>The font makes 視 look like <span style="font-family:sans-serif;">視︀</span>. This is another older variant of the same kanji.</p>
 
-![Calogado points to a blurry "reality" with a pointer. Text above them shows the older variant kanji.](/assets/img/debitbit/caloreality.jpg)
+![Calogado points to a blurry "reality" with a pointer. Text above them shows the older variant kanji.](/assets/img/posts/debitbit/caloreality.jpg)
 
 If you can't make out the text on the eye test, it's 現実 (*genjitsu*, reality).
 
@@ -169,7 +169,7 @@ you like those, right? Hey. You like those, right?</p>
 
 I'm not sure if it's accidentally or on purpose, but the<span class="npf_color_ross"> </span><span class="npf_color_ross"><i>suki deshou? nee suki deshou?</i></span><i> </i>is similar to the <i><span class="npf_color_ross">ii desho? nee ii desho?</span></i> in Ongentoro. I've decided to translate them similarly, too. Not like there's many other directions you can go, though.
 
-![My Ongentoro translation which is translated similarly](/assets/img/debitbit/callback.jpg)
+![My Ongentoro translation which is translated similarly](/assets/img/posts/debitbit/callback.jpg)
 
 <p class="npf_color_ross" lang="ja">
 ポテチ　エナドリ　ラーメン　お酒<br>
@@ -195,7 +195,7 @@ suki deshou? nee suki deshou?</i></p>
 Video games, cigarettes, the internet, staying up late;<br>
 you like those, right? Hey. You like those, right?</p>
 
-![Calogado gets cut up](/assets/img/debitbit/cutup.png)
+![Calogado gets cut up](/assets/img/posts/debitbit/cutup.png)
 
 During this part of the song, Calogado gets torn apart. The words "video games, cigarettes, the internet, staying up late" are etched on the parts where they were cut. It's a super interesting visualization that I immediately fell in love with.
 
@@ -203,7 +203,7 @@ This is what happens every time Calogado's torn apart. They get torn apart so ma
 
 "SNS" (**s**ocial **n**etworking **s**ervice: social media) is actually [pronounced as "internet" (ネット, *netto*) here](https://en.wikipedia.org/wiki/Furigana#Other_effects). This change is kind of interesting to me since ネット could fit where "SNS" is on Calogado's torso.
 
-![Calogado's SNS torso](/assets/img/debitbit/sns.jpg)
+![Calogado's SNS torso](/assets/img/posts/debitbit/sns.jpg)
 
 To be fair, one of the first things you think when you think "internet" isn't Wikipedia, or online dictionaries, or Steam. Social media is basically what the internet is at this point… that's kinda dark. Or maybe it's just because *netto* sounds better than SNS.
 
@@ -287,7 +287,7 @@ Obviously, you can't get an "advance on your health." Calogado's teasing you for
 
 Here's [an interesting comment that I saw](https://www.youtube.com/watch?v=7O9PFfabVkk&lc=UgwVYXmg77IWE5whcpB4AaABAg&pp=0gcJCSIANpG00pGi):
 
-![YouTube comment in Japanese](/assets/img/debitbit/comment2.jpg)
+![YouTube comment in Japanese](/assets/img/posts/debitbit/comment2.jpg)
 
 > デビットは銀行口座などの「引き落とし」、ビットは「最小単位」を意味してて 「健康を前借して生きている状態がいずれ口座から引き落とされる」って感じで[1:05](https://www.youtube.com/watch?v=7O9PFfabVkk&t=65s)の歌詞にあってて好き
 
@@ -295,7 +295,7 @@ Here's [an interesting comment that I saw](https://www.youtube.com/watch?v=7O9PF
 
 Health is money, your account is your life… and "debt" is death. You'll die if you keep indulging yourself. Even small amounts add up. Something like that.
 
-![A still of 1:05 seconds into DebitBit; Calogado is pressing their finger against their head](/assets/img/debitbit/kangaete.jpg)
+![A still of 1:05 seconds into DebitBit; Calogado is pressing their finger against their head](/assets/img/posts/debitbit/kangaete.jpg)
 
 (This is 1:05, by the way.)
 
@@ -317,7 +317,7 @@ During this part in the MV, Calogado goes ahead and circles [ご欠席](https://
 
 I touched on it previously, but this is another social isolation thing. You can't attend weddings, nor can you be happy for others. 
 
-!["Not attending" circled on the RSVP](/assets/img/debitbit/wedding.jpg)
+!["Not attending" circled on the RSVP](/assets/img/posts/debitbit/wedding.jpg)
 
 
 <p class="npf_color_ross" lang="ja">
@@ -504,7 +504,7 @@ It really fucking is.
 
 Let me draw your attention to a YouTube comment I saw. (can't find the link RIP but it existed at some point please believe me)
 
-![YouTube comment in Japanese](/assets/img/debitbit/comment3.jpg)
+![YouTube comment in Japanese](/assets/img/posts/debitbit/comment3.jpg)
 
 >全体的に音がずっと絶えなくて画面も情報量が多いドパガキ向けの動画だから「この曲好きでしょう？」って言われてる気がして良き
 

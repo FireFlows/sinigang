@@ -4,11 +4,6 @@
 emdash code: alt + 0151 —
 ellipsis code alt + 0133 …
 
-## added
-- new post!
-- better ai protection (???)
-- new phone!
-
 ## Warnings
 * Please do not enable hotlink protection; it breaks some of your webrings
 * Please do not add the site last updated thing to the utau footer unless you would like that to show up on every neocities status update whatever grrr growlws
@@ -20,20 +15,26 @@ ellipsis code alt + 0133 …
 * buy custom domain sinigang.net ?
 * get custom domain utau.sinigang.net ?
 * # header links
-* post: pleccative numbers, pord, and other funny things like that
-* post: about how to make a website!
-* post: about really big numbers like TREE(3) and Graham's number etc.
-* post: guide to creating an utau
-* post: how to spot ai fanfiction
-* post: a different kind of accessibility (making webdev accessible for everyone)
-* post: about quitting spotify + stress with last.fn
-* post: new phone, who dis?
-* post: how you did your footer!
-* post: idk something positive
-* post: conventions! talk about the conventions you went and the one you're going to
-    * side tangent about consumerism lowkey
 * mirror site to github pages
 * mirror site to... nekoweb!?
+
+## post ideas
+* pleccative numbers, pord, and other funny things like that
+* about how to make a website!
+* about really big numbers like TREE(3) and Graham's number etc.
+* guide to creating an utau
+* how to spot ai fanfiction
+* a different kind of accessibility (making webdev accessible for everyone)
+    * why i could choose to minimize my html/css but dont
+* about quitting spotify + stress with last.fn
+* new phone, who dis?
+* I HATE FANDOM
+* how you did your footer!
+* idk something positive
+* happy new year!
+* new favorite website alert?!
+* conventions! talk about the conventions you went and the one you're going to
+    * side tangent about consumerism lowkey
 
 ## Da Linky
 ### Sites I'm stalking
@@ -44,11 +45,8 @@ https://digishellvtuber.neocities.org/
 https://moogleboogles.neocities.org
 https://komaeda.neocities.org/
 https://shellsharks.com/
-
-### paracosm
 https://tofutush.neocities.org/about/
 https://numbersstory.com/
-
 https://colorworld.world  
 https://www.kingdomofloathing.com/
 
@@ -81,7 +79,10 @@ https://ranmpy.neocities.org/misc/urls
 https://www.boia.org/blog/no-you-dont-need-a-separate-accessible-version-of-your-website
 https://www.utctime.net/est-time-now
 https://en.wikipedia.org/wiki/Fork_bomb
-https://www.alexmolas.com/2023/07/13/ugly-blog.html
+
+### resource
+https://stackoverflow.com/questions/63647751/page-style-in-header-for-11ty
+
 
 ## to join:
 purple webring
@@ -96,15 +97,10 @@ https://astracelestine.nekoweb.org/webring/tropical-rice-bowl/
 artists online
 https://qtbeans.neocities.org/artistsonline
 
-menhera clique 
-https://frammyjammy.com/cliques/menhera
-adhd, autism, probably a bunch of shit they don't even know about yet
-
 wordy webring 
 https://wordywebring.neocities.org/
 
 ## whatever
-
 "It was also through npckc where I also discovered nomnomnami and through nami where I also just decided to make everything gay. That's how I got here."
 https://rylieeric.neocities.org/about
 

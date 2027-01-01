@@ -26,7 +26,7 @@ Kind of ties into the minimalist thing. This is mostly a challenge to myself to 
 
 ### Home page
 
-![UTAU zone home page](/assets/img/utauzone.png)
+![UTAU zone home page](/assets/img/posts/subsitedesign/utauzone.png)
 
 ### CSS
 
@@ -104,7 +104,7 @@ If you can't tell from my code, I absolutely love [semantic HTML](https://develo
 
 ### Page
 
-![Calzone page](/assets/img/calzone.png)
+![Calzone page](/assets/img/posts/subsitedesign/calzone.png)
 
 ### CSS
 <pre>

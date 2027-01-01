@@ -7,7 +7,7 @@ tags:
     - website
 ---
 
-I'm going to die. Not soon (hopefully!), but eventually. When the day finally comes, I want to be prepared, to make sure my [words truly live on forever](/posts/dying).
+Hi. I'm going to die. Not soon (hopefully!), but eventually. When the day finally comes, I want to be prepared, to make sure my [words truly live on forever](/posts/dying).
 
 Currently, I have no protection if my website goes down after my death (or if Neocities itself goes down!). I plan on creating a mirror site on GitHub and maybe even Nekoweb, but I'm having difficulty figuring the logistics of that out. 
 

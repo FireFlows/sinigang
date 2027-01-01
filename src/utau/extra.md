@@ -33,24 +33,24 @@ First, let me outline their design philosophy. I wanted their design to:
 
 The second requirement is there so I can sketch their design with a pencil accurately. I love doing pencil doodles when I'm bored. That's why the first iterations of their design were completely monochromatic.
 
-<img src="/assets/img/extra430.jpg" style="max-width:70%;">
+<img src="/assets/img/utau/extra430.jpg" style="max-width:70%;">
 
 This was drawn on April 30, 2026, my birthday! These are very early sketches, but a lot of the design still stayed — namely the heart ahoge (or as I've written, heart antenna).
 
 I don't remember how I came up with the heart ahoge. I probably just thought it was cute. And it is. My interpretation is that it's an exposed nerve (wire?) ending or an antenna that transmits subliminal messages to people.
 
-<img src="/assets/img/extra514.jpg" style="max-width:45%;">
+<img src="/assets/img/utau/extra514.jpg" style="max-width:45%;">
 
 This was drawn on May 14, 2026. They're supposed to be wearing a nightgown-esque thing. I'm in my pajamas like 99% of the time, so I wanted them to be in their jammies too. They are also wearing flip-flops because I like wearing flip-flops.
 
 Their original design has a mole on their left cheek, because I have a mole on my left cheek. Unfortunately I'm prone to forgetting to draw stuff like that, so I removed it.
 
-<img src="/assets/img/extra522.jpg" style="max-width:35%;">
+<img src="/assets/img/utau/extra522.jpg" style="max-width:35%;">
 
 May 22, 2026. This was supposed to be for my website! You can kind of make out their hands holding headphones… cute.
 
 
-<img src="/assets/img/extra531.jpg" style="max-width:35%;">
+<img src="/assets/img/utau/extra531.jpg" style="max-width:35%;">
 
 May 31, 2026. I thought of changing their iris shape for a little, but I decided I didn't like how it looked. So that's why it looks weird here. By the way, they're eating paper with a bunch of words on it to absorb the information.
 
@@ -68,13 +68,13 @@ When going outside, people probably just think they're really pale or painting t
 
 It is also kind of like Homestuck. They do that in Homestuck, yeah. Like the characters of Homestuck, they are aracial, so please feel free to interpret them however you want. 
 
-<img src="/assets/img/extra612.jpg" style="max-width:45%">
+<img src="/assets/img/utau/extra612.jpg" style="max-width:45%">
 
 June 12, 2026. This is a messier version of their reference on Art Fight. I liked this sketch so much I just decided to fix it up a little and use it for their reference. Additionally, their pen is on the wrong side of their ear. I realized it would probably be a pain in the ass to reach over to your left ear with your right hand, so I switched it. I also changed the hair direction.
 
 I don't wear socks and sandals but I thought it would be funny if they did. I often wear socks or sandals but never both.
 
-<img src="/assets/img/extra73.jpg" style="max-width:55%;">
+<img src="/assets/img/utau/extra73.jpg" style="max-width:55%;">
 
 The current design reference I have on Art Fight! From July 3, 2026. How cute.
 
